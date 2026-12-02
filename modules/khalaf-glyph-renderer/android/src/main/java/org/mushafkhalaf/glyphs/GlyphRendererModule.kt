@@ -12,9 +12,13 @@ import expo.modules.kotlin.functions.Coroutine
 import expo.modules.kotlin.modules.Module
 import expo.modules.kotlin.modules.ModuleDefinition
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 
 class GlyphRendererModule : Module() {
+  private val renderSlot = Semaphore(1)
+
   override fun definition() = ModuleDefinition {
     Name("KhalafGlyphRenderer")
 
@@ -24,19 +28,21 @@ class GlyphRendererModule : Module() {
         "Reading surface exceeds the pixel budget"
       }
       val bitmap = withContext(Dispatchers.Default) {
-        val svg = SVG.getFromString(document)
-        svg.documentWidth = width.toFloat()
-        svg.documentHeight = height.toFloat()
-        val surface = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-        surface.density = Bitmap.DENSITY_NONE
-        try {
-          val canvas = Canvas(surface)
-          canvas.drawFilter = PaintFlagsDrawFilter(0, Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
-          svg.renderToCanvas(canvas)
-          surface
-        } catch (error: Exception) {
-          surface.recycle()
-          throw error
+        renderSlot.withPermit {
+          val svg = SVG.getFromString(document)
+          svg.documentWidth = width.toFloat()
+          svg.documentHeight = height.toFloat()
+          val surface = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+          surface.density = Bitmap.DENSITY_NONE
+          try {
+            val canvas = Canvas(surface)
+            canvas.drawFilter = PaintFlagsDrawFilter(0, Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
+            svg.renderToCanvas(canvas)
+            surface
+          } catch (error: Exception) {
+            surface.recycle()
+            throw error
+          }
         }
       }
       Image(BitmapDrawable(context.resources, bitmap))
