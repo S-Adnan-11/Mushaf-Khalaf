@@ -58,3 +58,20 @@ test('body text flows across printed line breaks while centred headings stay sep
   assert.deepEqual(rows[0]!.words.map(item => item.word), [heading]);
   assert.deepEqual(rows[2]!.words.map(item => item.word), [heading]);
 });
+
+test('chapter-count lines retain source punctuation positions and fit intact on narrow screens', () => {
+  const title = { ...word('title', 120), x: 260 };
+  const count = { ...word('meta-digits', 80), x: 130 };
+  const punctuation = { ...word('punctuation', 40), x: 70 };
+  const body = word('body', 30);
+  const rows = layoutPage({ page: 2, lines: [
+    { y: 10, centered: true, words: [title, count, punctuation] },
+    { y: 30, centered: false, words: [body] },
+  ] }, 288, 56, 'meta-');
+  assert.equal(rows.length, 2);
+  assert.deepEqual(rows[0]!.words.map(item => item.word), [title, count, punctuation]);
+  const first = rows[0]!.words[0]!; const last = rows[0]!.words[2]!;
+  assert.ok(Math.abs((first.x - last.x) / first.scale - (title.x - punctuation.x)) < .001);
+  assert.equal(rows[1]!.words[0]!.scale, 56 / 13.98);
+  for (const item of rows[0]!.words) assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= 288.001);
+});

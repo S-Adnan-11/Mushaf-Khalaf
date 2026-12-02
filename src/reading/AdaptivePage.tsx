@@ -2,7 +2,7 @@ import React, { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, 
 import { AccessibilityInfo, ActivityIndicator, FlatList, Pressable, View } from 'react-native';
 import Svg, { Defs, G, Path, Use } from 'react-native-svg';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
-import { getGlyphPage, glyphDictionary } from './edition';
+import { getGlyphPage, glyphDictionary, metadataFontPrefix } from './edition';
 import { layoutPage, type GlyphPage, type GlyphWord, type ReadingRow } from './layout';
 import { Button, Txt } from '../ui';
 import { useReading } from '../store';
@@ -22,7 +22,7 @@ function LoadedPage({ page, width, size, onTurn, onFocus }: {
   page: GlyphPage; width: number; size: number; onTurn: (direction: number) => void; onFocus: () => void;
 }) {
   const contentWidth = Math.max(1, Math.min(760, width - 32));
-  const rows = useMemo(() => layoutPage(page, contentWidth, size), [contentWidth, page, size]);
+  const rows = useMemo(() => layoutPage(page, contentWidth, size, metadataFontPrefix), [contentWidth, page, size]);
   const list = useRef<FlatList<ReadingRow>>(null);
   const anchor = useRef<GlyphWord | null>(null);
   const viewability = useMemo(() => ({ itemVisiblePercentThreshold: 25, minimumViewTime: 100 }), []);

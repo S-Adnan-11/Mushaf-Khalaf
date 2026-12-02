@@ -6,6 +6,8 @@ import type { GlyphDictionary, GlyphPage } from './layout';
 import { validatePage } from './validate';
 
 export const glyphDictionary = require('../../assets/edition/glyphs.json') as GlyphDictionary;
+const manifest = require('../../assets/edition/manifest.json') as { metadataFontSha256: string };
+export const metadataFontPrefix = `${manifest.metadataFontSha256.slice(0, 16)}-`;
 
 export const getGlyphPage = createPageCache(async page => {
   const assetId = glyphPageAssets[page];

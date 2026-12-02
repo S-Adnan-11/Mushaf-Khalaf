@@ -13,7 +13,7 @@ export const MIN_READING_SIZE = 24;
 export const MAX_READING_SIZE = 56;
 export const DEFAULT_READING_SIZE = 32;
 
-export function layoutPage(page: GlyphPage, width: number, size: number): ReadingRow[] {
+export function layoutPage(page: GlyphPage, width: number, size: number, metadataFontPrefix?: string): ReadingRow[] {
   if (!Number.isFinite(width) || width < 1 || !Number.isFinite(size) || size <= 0) {
     throw Error('A positive viewport and reading size are required');
   }
@@ -21,13 +21,25 @@ export function layoutPage(page: GlyphPage, width: number, size: number): Readin
   const gap = size * .23;
   const padding = Math.max(3, size * .1);
   const rows: ReadingRow[] = [];
-  const blocks: { centered: boolean; words: GlyphWord[] }[] = [];
+  const blocks: { centered: boolean; fixed: boolean; words: GlyphWord[] }[] = [];
   for (const line of page.lines) {
+    const fixed = !!metadataFontPrefix && line.words.some(word => word.g.some(glyph => glyph[0].startsWith(metadataFontPrefix)));
     const previous = blocks.at(-1);
-    if (!line.centered && previous && !previous.centered) previous.words.push(...line.words);
-    else blocks.push({ centered: line.centered, words: [...line.words] });
+    if (!fixed && !line.centered && previous && !previous.centered && !previous.fixed) previous.words.push(...line.words);
+    else blocks.push({ centered: line.centered, fixed, words: [...line.words] });
   }
   for (const [lineIndex, line] of blocks.entries()) {
+    if (line.fixed) {
+      const left = Math.min(...line.words.map(word => word.x));
+      const span = Math.max(...line.words.map(word => word.x + word.w)) - left;
+      const fitted = Math.min(scale, width / span);
+      const top = Math.min(...line.words.map(word => word.t * fitted));
+      const bottom = Math.max(...line.words.map(word => word.b * fitted));
+      rows.push({ key: `${page.page}:${lineIndex}:0`, width,
+        height: Math.ceil(bottom - top + padding * 2 + size * .32), baseline: padding - top,
+        words: line.words.map(word => ({ word, scale: fitted, x: (width - span * fitted) / 2 + (word.x - left) * fitted })) });
+      continue;
+    }
     let pending: { word: GlyphWord; scale: number }[] = [];
     let used = 0;
     let rowIndex = 0;

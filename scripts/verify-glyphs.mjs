@@ -34,7 +34,7 @@ for (const [i, entry] of manifest.pages.entries()) {
   const count = page.lines.reduce((total, line) => total + line.words.reduce((sum, word) => sum + word.g.length, 0), 0);
   assert.equal(count, entry.glyphs);
   assert.ok(references.includes(`${entry.page}: require('../../assets/edition/${entry.file}')`));
-  const rows = layoutPage(page, 288, 56);
+  const rows = layoutPage(page, 288, 56, `${manifest.metadataFontSha256.slice(0, 16)}-`);
   assert.equal(rows.reduce((sum, row) => sum + row.words.reduce((n, item) => n + item.word.g.length, 0), 0), count);
   for (const row of rows) for (const item of row.words) {
     assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= 288.001);
