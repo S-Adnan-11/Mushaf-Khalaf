@@ -31,8 +31,19 @@ async function waitFor(label, timeout = 45000) {
   throw Error(`UI label not found: ${label}`);
 }
 async function tap(label) {
-  const item = await waitFor(label);
-  const b = item.bounds.match(/\d+/g).map(Number);
+  let item = await waitFor(label);
+  let b = item.bounds.match(/-?\d+/g).map(Number);
+  for (let attempt = 0; b[3] - b[1] < 32 && attempt < 6; attempt++) {
+    const scroll = (await nodes()).filter(n => n.scrollable === 'true')
+      .map(n => n.bounds.match(/-?\d+/g).map(Number)).find(r => r[3] - r[1] > 100);
+    assert.ok(scroll, `No scrollable view can reveal ${label}`);
+    const x = Math.round((scroll[0] + scroll[2]) / 2);
+    const nearTop = scroll[1] + 100; const nearBottom = scroll[3] - 100;
+    const below = b[1] >= scroll[3];
+    shell('input', 'swipe', String(x), String(below ? nearBottom : nearTop), String(x), String(below ? nearTop : nearBottom), '400');
+    item = await waitFor(label); b = item.bounds.match(/-?\d+/g).map(Number);
+  }
+  assert.ok(b[2] > b[0] && b[3] - b[1] >= 32, `${label} must be visible before tapping`);
   shell('input', 'tap', String(Math.round((b[0] + b[2]) / 2)), String(Math.round((b[1] + b[3]) / 2)));
   await pause(350);
 }
@@ -59,6 +70,27 @@ try {
   await tap('Go to a page'); await tap('Page number'); shell('input', 'text', '604'); await screenshot('00-keyboard-sheet'); await tap('Open page');
   await waitFor('Bookmark page 604');
   assert.equal((await waitFor('Next page')).enabled, 'false');
+  await waitFor('Adaptive reading, page 604');
+  await screenshot('02-adaptive-final-page');
+  await tap('Increase reading size'); await tap('Increase reading size');
+  await screenshot('02-adaptive-large');
+  const reading = await waitFor('Adaptive reading, page 604');
+  const rb = reading.bounds.match(/\d+/g).map(Number);
+  const rx = Math.round((rb[0] + rb[2]) / 2);
+  shell('input', 'swipe', String(rx), String(rb[3] - 70), String(rx), String(rb[1] + 70), '500');
+  await waitFor('Bookmark page 604');
+  await screenshot('02-adaptive-scrolled');
+  await tap('Decrease reading size'); await screenshot('02-adaptive-resized-position');
+  await tap('Enter focus mode'); await waitFor('Show reading controls');
+  await screenshot('02-adaptive-focus'); await tap('Show reading controls');
+  pass('Offline adaptive glyphs, reading size, vertical scrolling and focus');
+  await tap('Previous page'); await waitFor('Adaptive reading, page 603');
+  const ar = (await waitFor('Adaptive reading, page 603')).bounds.match(/\d+/g).map(Number);
+  const ay = Math.round((ar[1] + ar[3]) / 2);
+  shell('input', 'swipe', String(ar[0] + 45), String(ay), String(ar[2] - 45), String(ay), '350');
+  await waitFor('Adaptive reading, page 604');
+  pass('Adaptive right-to-left page swipe');
+  await tap('Show original page');
   await screenshot('02-reader-final-page'); pass('Page jump and last-page boundary');
   await tap('Bookmark page 604'); await waitFor('Remove bookmark from page 604');
   await tap('Previous page'); await waitFor('Bookmark page 603');
@@ -80,6 +112,7 @@ try {
   await waitFor('Continue your recitation'); await tap('Saved'); await waitFor('Evening recitation');
   await tap('Settings'); assert.equal((await waitFor('dark appearance')).checked, 'true');
   assert.equal((await waitFor('Turn pages left to right')).checked, 'true'); pass('Cold-start persistence of page, bookmark, label, theme and direction');
+  assert.equal((await waitFor('original reading view')).checked, 'true');
   await tap('Mushaf'); await tap('Search surahs by name or number'); shell('input', 'text', 'Ghafir');
   await waitFor('The Forgiver'); await screenshot('07-surah-search'); pass('Surah search and corrected chapter metadata');
   await tap('Clear search'); shell('input', 'keyevent', 'KEYCODE_BACK');
@@ -95,6 +128,12 @@ try {
   shell('input', 'swipe', String(lx), String(Math.round(lb[1] + (lb[3] - lb[1]) * 0.8)), String(lx), String(Math.round(lb[1] + (lb[3] - lb[1]) * 0.2)), '400');
   await waitFor('Close reader'); await screenshot('09-landscape-reading');
   shell('settings', 'put', 'system', 'user_rotation', '0'); await pause(1000);
+  await tap('Use adaptive reading'); await waitFor('Adaptive reading, page 2');
+  await screenshot('09-adaptive-page-two');
+  shell('settings', 'put', 'system', 'user_rotation', '1'); await pause(1400);
+  await waitFor('Adaptive reading, page 2'); await screenshot('09-adaptive-landscape');
+  shell('settings', 'put', 'system', 'user_rotation', '0'); await pause(1000);
+  pass('Adaptive rotation and original-page switching');
   await tap('Close reader'); shell('settings', 'put', 'system', 'font_scale', '1.3');
   shell('am', 'force-stop', pkg); shell('am', 'start', '-n', `${pkg}/.MainActivity`);
   await waitFor('Go to a page'); await screenshot('10-large-text'); pass('Rotation, landscape panning and large-font rendering');

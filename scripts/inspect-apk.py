@@ -10,6 +10,9 @@ apk = Path(sys.argv[1])
 libraries = []
 manifest = json.loads((Path(__file__).resolve().parents[1] / 'src/data/content-manifest.json').read_text(encoding='utf-8'))
 expected_pages = {page['sha256']: page['page'] for page in manifest['pages']}
+edition_root = Path(__file__).resolve().parents[1] / 'assets/edition'
+edition = json.loads((edition_root / 'manifest.json').read_text(encoding='utf-8'))
+expected_glyph_pages = {page['sha256']: page['page'] for page in edition['pages']}
 with apk.open('rb') as raw, zipfile.ZipFile(apk) as archive:
     entries = archive.infolist()
     pages = [expected_pages[digest] for entry in entries if entry.filename.endswith('.webp')
@@ -17,6 +20,9 @@ with apk.open('rb') as raw, zipfile.ZipFile(apk) as archive:
     assert len(pages) == 604, f'Expected 604 offline pages, got {len(pages)}'
     assert sorted(pages) == list(range(1, 605)), 'Offline page set is incomplete or duplicated'
     assert not any(entry.filename.endswith('.jpg') for entry in entries), 'Duplicate original JPEGs bundled'
+    glyph_pages = [expected_glyph_pages[digest] for entry in entries if entry.filename.endswith('.qpg')
+                   if (digest := hashlib.sha256(archive.read(entry)).hexdigest()) in expected_glyph_pages]
+    assert sorted(glyph_pages) == list(range(1, 605)), 'Offline glyph pages are incomplete or duplicated'
     assert archive.getinfo('assets/index.android.bundle').file_size > 100_000, 'Missing standalone JS bundle'
     assert sum(entry.filename.endswith('.ttf') for entry in entries) == 5, 'Expected five bundled interface fonts'
     for entry in entries:
@@ -41,5 +47,5 @@ with apk.open('rb') as raw, zipfile.ZipFile(apk) as archive:
         if entry.compress_type == zipfile.ZIP_STORED:
             assert data_offset % 16384 == 0, f'{entry.filename}: APK offset {data_offset} is not 16 KiB aligned'
         libraries.append({'file': entry.filename, 'elfAlignments': alignments, 'zipOffset': data_offset})
-report = {'apk': apk.name, 'bytes': apk.stat().st_size, 'sha256': hashlib.file_digest(apk.open('rb'), 'sha256').hexdigest(), 'pages': len(pages), 'nativeLibraries': libraries}
+report = {'apk': apk.name, 'bytes': apk.stat().st_size, 'sha256': hashlib.file_digest(apk.open('rb'), 'sha256').hexdigest(), 'pages': len(pages), 'glyphPages': len(glyph_pages), 'nativeLibraries': libraries}
 print(json.dumps(report, indent=2))
