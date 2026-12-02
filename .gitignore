@@ -36,3 +36,10 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+
+# Build caches and generated outputs
+.local/
+artifacts/
+android/
+ios/
+.idea/
