@@ -10,22 +10,28 @@ const pkg = 'org.mushafkhalaf.app';
 const output = process.env.MUSHAF_REVIEW_OUTPUT
   ? path.resolve(process.env.MUSHAF_REVIEW_OUTPUT)
   : await fs.mkdtemp(path.join(os.tmpdir(), 'mushaf-android-'));
-const call = (...args) => execFileSync(adb, ['-s', serial, ...args], { timeout: 60000, maxBuffer: 8 * 1024 * 1024 });
+const call = (...args) => execFileSync(adb, ['-s', serial, ...args], { timeout: 60000, maxBuffer: 8 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
 const shell = (...args) => call('shell', ...args).toString();
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 const decode = s => s.replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 let lastXml = '';
+class HierarchyUnavailable extends Error {}
 async function nodes() {
+  shell('rm', '-f', '/sdcard/mushaf-review.xml');
   shell('uiautomator', 'dump', '/sdcard/mushaf-review.xml');
-  lastXml = shell('cat', '/sdcard/mushaf-review.xml');
+  try { lastXml = shell('cat', '/sdcard/mushaf-review.xml'); }
+  catch { throw new HierarchyUnavailable('Android did not produce a fresh hierarchy'); }
+  if (!lastXml.includes('<hierarchy') || !lastXml.includes('</hierarchy>')) throw new HierarchyUnavailable('Invalid Android hierarchy');
   return [...lastXml.matchAll(/<node\b([^>]+)>/g)].map(match => Object.fromEntries([...match[1].matchAll(/([\w-]+)="([^"]*)"/g)].map(a => [a[1], decode(a[2])])));
 }
 const matching = (items, label) => items.find(n => n['content-desc'] === label || n.text === label);
 async function waitFor(label, timeout = 45000) {
   const until = Date.now() + timeout;
   do {
-    const item = matching(await nodes(), label);
-    if (item) return item;
+    try {
+      const item = matching(await nodes(), label);
+      if (item) return item;
+    } catch (error) { if (!(error instanceof HierarchyUnavailable)) throw error; }
     await pause(500);
   } while (Date.now() < until);
   throw Error(`UI label not found: ${label}`);
