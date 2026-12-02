@@ -17,7 +17,7 @@ The source SHA-256 is `332f7c051172158d4ab03e93b09f1d3a9b7d0dd15b37c0aa625cc5143
 - `assets/edition/manifest.json`: provenance and integrity checks.
 - `src/data/glyphPageAssets.ts`: static Metro asset references.
 
-Groups break only at source spaces that do not cross drawn ink. Some source ligatures contain several words; these stay intact and fit to the viewport. The glyph IDs provide drawing identity, not surah/ayah/word semantics. Reading size changes wrapping within the original page boundaries.
+Groups break only at source spaces that do not cross drawn ink. Some source ligatures contain several words; these stay intact and fit to the viewport. The glyph IDs provide drawing identity, not surah/ayah/word semantics. Consecutive body lines flow together when resized; centred source lines remain separate. Wrapping stays within the original page boundaries.
 
 Qur'anic letterforms come from the embedded source outlines. Unembedded ASCII chapter-count punctuation and digits use the existing SIL-licensed Noto Naskh Arabic font. They are metadata; the extractor refuses to substitute that font for Quranic letters or recitation marks. Original font software is not included as new application fonts.
 

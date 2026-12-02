@@ -21,7 +21,13 @@ export function layoutPage(page: GlyphPage, width: number, size: number): Readin
   const gap = size * .23;
   const padding = Math.max(3, size * .1);
   const rows: ReadingRow[] = [];
-  for (const [lineIndex, line] of page.lines.entries()) {
+  const blocks: { centered: boolean; words: GlyphWord[] }[] = [];
+  for (const line of page.lines) {
+    const previous = blocks.at(-1);
+    if (!line.centered && previous && !previous.centered) previous.words.push(...line.words);
+    else blocks.push({ centered: line.centered, words: [...line.words] });
+  }
+  for (const [lineIndex, line] of blocks.entries()) {
     let pending: { word: GlyphWord; scale: number }[] = [];
     let used = 0;
     let rowIndex = 0;

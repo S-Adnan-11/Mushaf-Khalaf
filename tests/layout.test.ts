@@ -43,3 +43,18 @@ test('resizing and rotation change wrapping while preserving every source group'
   for (const width of [NaN, 0, -1, Infinity]) assert.throws(() => layoutPage(page, width, 32));
   assert.throws(() => layoutPage(page, 320, NaN));
 });
+
+test('body text flows across printed line breaks while centred headings stay separate', () => {
+  const heading = word('heading', 20);
+  const a = word('a', 30); const b = word('b', 30); const c = word('c', 30);
+  const rows = layoutPage({ page: 1, lines: [
+    { y: 10, centered: true, words: [heading] },
+    { y: 30, centered: false, words: [a] },
+    { y: 50, centered: false, words: [b, c] },
+    { y: 70, centered: true, words: [heading] },
+  ] }, 320, 32);
+  assert.equal(rows.length, 3);
+  assert.deepEqual(rows[1]!.words.map(item => item.word), [a, b, c]);
+  assert.deepEqual(rows[0]!.words.map(item => item.word), [heading]);
+  assert.deepEqual(rows[2]!.words.map(item => item.word), [heading]);
+});
