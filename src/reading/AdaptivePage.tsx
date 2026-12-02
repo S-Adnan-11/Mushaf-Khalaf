@@ -1,19 +1,18 @@
-import React, { memo, useCallback, useLayoutEffect, useMemo, useRef } from 'react';
+import React, { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, FlatList, Pressable, View } from 'react-native';
-import Svg from 'react-native-svg';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
-import { metadataFontPrefix } from './edition';
+import { getGlyphPage, metadataFontPrefix } from './edition';
 import { layoutPage, type GlyphPage, type GlyphWord, type ReadingRow } from './layout';
 import { Button, Txt } from '../ui';
 import { useReading } from '../store';
-import { GlyphDefinitions, GlyphDrawing } from './GlyphDrawing';
 import { useGlyphPage } from './useGlyphPage';
+import { READING_PAPER } from './svg';
+import { GlyphImage } from './GlyphImage';
 
 const Row = memo(function Row({ row, onFocus }: { row: ReadingRow; onFocus: () => void }) {
+  const rows = useMemo(() => [row], [row]);
   return <Pressable onPress={onFocus} accessible={false} style={{ width: row.width, height: row.height }}>
-    <Svg width={row.width} height={row.height} viewBox={`0 0 ${row.width} ${row.height}`} accessible={false}>
-      <GlyphDefinitions rows={[row]} /><GlyphDrawing row={row} />
-    </Svg>
+    <GlyphImage rows={rows} width={row.width} height={row.height} />
   </Pressable>;
 });
 
@@ -55,12 +54,16 @@ function LoadedPage({ page, width, size, onTurn, onFocus }: {
   </View></GestureDetector>;
 }
 
-export function AdaptivePage({ page, width, size, onTurn, onFocus, showOriginal }: {
-  page: number; width: number; size: number; onTurn: (direction: number) => void; onFocus: () => void; showOriginal: () => void;
+export function AdaptivePage({ page, width, size, onTurn, onFocus }: {
+  page: number; width: number; size: number; onTurn: (direction: number) => void; onFocus: () => void;
 }) {
   const { theme } = useReading();
-  const { data: loaded, failed } = useGlyphPage(page);
-  if (failed) return <View style={{ flex: 1, justifyContent: 'center', padding: 28, gap: 20 }}><Txt>This reading view could not be opened.</Txt><Button label="Open original page" onPress={showOriginal} /></View>;
+  const [attempt, setAttempt] = useState(0);
+  const { data: loaded, failed } = useGlyphPage(page, true, attempt);
+  useEffect(() => {
+    for (const number of [page - 1, page + 1]) if (number >= 1 && number <= 604) void getGlyphPage(number).catch(() => {});
+  }, [page]);
+  if (failed) return <View style={{ flex: 1, justifyContent: 'center', padding: 28, gap: 20 }}><Txt style={{ color: '#163D33' }}>This reading view could not be opened.</Txt><Button label="Try opening this page again" onPress={() => setAttempt(n => n + 1)} /></View>;
   if (!loaded || loaded.page !== page) return <ActivityIndicator accessibilityLabel="Opening reading page" color={theme.accent} />;
-  return <View style={{ flex: 1, width, backgroundColor: '#FFF' }}><LoadedPage page={loaded} width={width} size={size} onTurn={onTurn} onFocus={onFocus} /></View>;
+  return <View style={{ flex: 1, width, backgroundColor: READING_PAPER }}><LoadedPage page={loaded} width={width} size={size} onTurn={onTurn} onFocus={onFocus} /></View>;
 }

@@ -20,4 +20,4 @@ export const getGlyphPage = createPageCache(async page => {
   const value: unknown = JSON.parse(raw);
   validatePage(value, page, glyphDictionary);
   return value as GlyphPage;
-});
+}, 5);
