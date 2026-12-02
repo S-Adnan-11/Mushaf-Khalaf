@@ -28,9 +28,8 @@ export function MushafScreen({ openPage, jump }: { openPage: (page: number) => v
           <Txt numberOfLines={1} style={{ color: '#D5DFCA', fontSize: 13, marginTop: 6, marginBottom: 24 }}>{last ? `${pageTitle(last)}  ·  Page ${last}` : 'Al-Fatihah  ·  The Opening'}</Txt>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', borderTopWidth: 1, borderColor: '#53745C', paddingTop: 17 }}><Txt style={{ color: theme.brass, fontSize: 13, fontFamily: fonts.bold }}>{last ? 'Return to your page' : 'Open the Mushaf'}</Txt><Icon name="arrow" color={theme.brass} size={20} /></View>
         </Pressable>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 7, alignItems: 'center', paddingVertical: 20 }}><Icon name="check" size={13} color={theme.muted} /><Txt style={{ fontSize: 11, color: theme.muted }}>604 pages, always available offline</Txt></View>
       </>}
-      <View style={{ marginHorizontal: 26, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 15, borderRadius: 14, backgroundColor: theme.surface, borderWidth: 1, borderColor: theme.line }}>
+      <View style={{ marginHorizontal: 26, marginTop: query ? 0 : 20, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 15, borderRadius: 14, backgroundColor: theme.surface, borderWidth: 1, borderColor: theme.line }}>
         <Icon name="search" size={19} color={theme.muted} /><TextInput ref={input} accessibilityLabel="Search surahs by name or number" placeholder="Find a surah · ابحث عن سورة" placeholderTextColor={theme.muted} value={query} onChangeText={setQuery} autoCorrect={false} autoCapitalize="none" returnKeyType="search" style={{ color: theme.ink, fontFamily: fonts.body, fontSize: 14, flex: 1, minHeight: 53, paddingVertical: 12 }} />
         {query !== '' && <IconButton icon="close" label="Clear search" onPress={() => { setQuery(''); input.current?.focus(); }} style={{ width: 36, height: 44 }} />}
       </View>

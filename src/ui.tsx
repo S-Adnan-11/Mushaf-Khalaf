@@ -52,7 +52,7 @@ export function Pattern({ size = 220, color = '#E3CD91', opacity = 0.15 }: { siz
 }
 export function PageHeader({ title, subtitle, trailing }: { title: string; subtitle: string; trailing?: React.ReactNode }) {
   return <View style={{ paddingHorizontal: 26, paddingTop: 24, paddingBottom: 22, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-    <View style={{ flex: 1 }}><Eyebrow>{subtitle}</Eyebrow><Txt accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 42, lineHeight: 50, marginTop: 3 }}>{title}</Txt></View>{trailing}
+    <View style={{ flex: 1 }}>{!!subtitle && <Eyebrow>{subtitle}</Eyebrow>}{!!title && <Txt accessibilityRole="header" style={{ fontFamily: fonts.display, fontSize: 42, lineHeight: 50, marginTop: 3 }}>{title}</Txt>}</View>{trailing}
   </View>;
 }
 export function Sheet({ title, visible, onClose, children }: { title: string; visible: boolean; onClose: () => void; children: React.ReactNode }) {
