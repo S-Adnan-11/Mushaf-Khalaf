@@ -11,3 +11,4 @@
 *.webp binary
 *.png binary
 *.ttf binary
+assets/fonts/licenses/*.txt whitespace=-blank-at-eol
