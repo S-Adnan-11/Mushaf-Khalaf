@@ -49,8 +49,17 @@ try {
         # A store candidate until secure production signing is configured.
         $gradleArgs += ':app:bundleRelease'
     }
-    & .\android\gradlew.bat @gradleArgs
-    if ($LASTEXITCODE -ne 0) { throw 'Android compilation failed.' }
+    # Windows PowerShell turns redirected native stderr notes into errors.
+    # Let Gradle finish before releasing the drive mapping; its exit code decides success.
+    $previousErrorPreference = $ErrorActionPreference
+    try {
+        $ErrorActionPreference = 'Continue'
+        & .\android\gradlew.bat @gradleArgs 2>&1 | ForEach-Object { "$_" }
+        $gradleExit = $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previousErrorPreference
+    }
+    if ($gradleExit -ne 0) { throw 'Android compilation failed.' }
 } finally {
     $env:MUSHAF_NATIVE_BUILD_ROOT = $previousBuildRoot
     $env:MUSHAF_NINJA_PATH = $previousNinja
