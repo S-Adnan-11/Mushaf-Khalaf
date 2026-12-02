@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# Mushaf Khalaf
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An offline Qur'an reader for Khalaf 'an Hamzah, built for Android and iOS with Expo and React Native.
 
-## Get started
+- All 604 scanned pages included, with the original recitation markings.
+- Arabic and English surah index; search names, meanings, or chapter numbers.
+- Continuous page navigation, pinch/pan, double-tap zoom, accessible zoom controls, and focus mode.
+- Automatic reading-place restore and saved pages with personal labels.
+- Light, dark, and system appearance; configurable page-turning direction and screen wake behavior.
+- No account, advertisements, analytics, backend, or runtime downloads.
 
-1. Install dependencies
+## Development
 
-   ```bash
-   npm install
-   ```
+Use Node.js 26+ and npm. Android builds need JDK 17+ and an Android SDK; the current native foundation uses compile SDK 37 and target SDK 36. iOS builds need macOS and Xcode.
 
-2. Start the app
-
-   ```bash
-    npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+npm ci
+npm run check
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+The Android release blocks internet permission and includes the JavaScript bundle, fonts, and pages. Use a standalone build for offline acceptance; a Metro-connected development session requires a development-only permission change.
 
-## Learn more
+## Android preview
 
-To learn more about developing your project with Expo, look at the following resources:
+Set JAVA_HOME and ANDROID_HOME, then on Windows:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```powershell
+npm run build:android
+```
 
-## Join the community
+The installable preview appears in the ignored artifacts directory. It supports arm64 phones and x86_64 emulators. It uses a development signing key. See [build instructions](docs/BUILDING.md) for App Bundle and iOS builds and production signing.
 
-Join our community of developers creating universal apps.
+## Content
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+The original JPEG scans are retained in quran_pages. The runtime packages one optimized WebP per page, about 151 MiB in total. The content manifest records original and packaged SHA-256 hashes, image dimensions, and scan numbering. Regenerate assets with `node scripts/prepare-content.mjs`; validate them with `npm run content:verify`.
+
+The scans identify Khalaf 'an Hamzah and include attribution to Islamweb (islamweb.net). Their original filenames identify Noor Book as the download source. Automated checks verify page integrity and ordering; they do not certify the text or recitation markings.
+
+Search operates on chapter metadata. The reader does not include verse text search, audio, or translation.
+
+## Structure
+
+- src/screens: index, reader, saved pages, and preferences.
+- src/model.ts: validated reading state, search normalization, and ordered persistence writes.
+- src/store.tsx: local state, lifecycle persistence, and appearance.
+- src/data: chapter index, content manifest, and generated asset references.
+- assets/pages: packaged offline pages.
+- scripts: content, branding, verification, and Android builds.
+
+[Privacy policy](docs/PRIVACY.md) · [Build instructions](docs/BUILDING.md)

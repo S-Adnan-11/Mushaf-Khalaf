@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import sharp from 'sharp';
+import { verifyOriginals } from './lib/verify-originals.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = p => fs.readFile(new URL(p, root));
@@ -32,25 +33,7 @@ for (const [i, chapter] of chapters.entries()) {
 }
 assert.equal(chapters[39].name, 'Ghafir'); assert.equal(chapters[40].arabic, 'فصلت'); assert.equal(chapters[73].arabic, 'المدثر');
 const originals = new URL('quran_pages/', root);
-try {
-  await fs.access(originals);
-  for (const chapter of chapters) {
-    const directory = new URL(`${chapter.number}/`, originals);
-    const pages = [];
-    for (const name of await fs.readdir(directory)) {
-      const match = name.match(/-(\d+)\.jpg$/);
-      if (!match) continue;
-      const page = Number(match[1]) + 1;
-      pages.push(page);
-      const original = await fs.readFile(new URL(encodeURIComponent(name), directory));
-      assert.equal(crypto.createHash('sha256').update(original).digest('hex'), manifest.pages[page - 1].sourceSha256, `Original scan ${page}`);
-    }
-    assert.equal(Math.min(...pages), chapter.startPage);
-    assert.equal(Math.max(...pages), chapter.endPage);
-  }
-} catch (error) {
-  if (error.code !== 'ENOENT') throw error;
-  // Store build archives intentionally exclude the original, unoptimized copies.
+if (!await verifyOriginals(originals, chapters, manifest.pages)) {
   console.log('Original scan directory absent; packaged assets verified independently.');
 }
 console.log(`Verified 114 chapters and all 604 assets, checksums, image dimensions, and page references (${(bytes / 1024 / 1024).toFixed(1)} MiB).`);
