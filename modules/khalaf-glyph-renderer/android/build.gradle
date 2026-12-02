@@ -1,0 +1,21 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'org.mushafkhalaf.glyphs'
+version = '1.0.0'
+
+android {
+  namespace 'org.mushafkhalaf.glyphs'
+}
+
+dependencies {
+  def imageProject = rootProject.findProject(':expo-image')
+  if (imageProject != null) {
+    implementation imageProject
+  } else {
+    def imagePackage = new groovy.json.JsonSlurper().parse(file('../../../node_modules/expo-image/package.json'))
+    implementation "expo.modules.image:expo.modules.image:${imagePackage.version}"
+  }
+}
