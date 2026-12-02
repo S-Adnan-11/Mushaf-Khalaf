@@ -16,7 +16,8 @@
     "content:verify": "node scripts/verify-content.mjs",
     "check": "npm run typecheck && npm run lint && npm test && npm run content:verify",
     "prebuild": "expo prebuild",
-    "build:android": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-android.ps1"
+    "build:android": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-android.ps1",
+    "test:android": "node scripts/test-android.mjs"
   },
   "dependencies": {
     "@expo-google-fonts/cormorant-garamond": "^0.4.1",
