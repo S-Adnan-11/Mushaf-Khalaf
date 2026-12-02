@@ -5,8 +5,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useReading } from './store';
 import { fonts } from './theme';
 
-export type IconName = 'book' | 'bookmark' | 'settings' | 'search' | 'left' | 'right' | 'close' | 'check' | 'sun' | 'moon' | 'expand' | 'plus' | 'minus' | 'grid' | 'info' | 'edit' | 'arrow' | 'leaf';
+export type IconName = 'book' | 'bookmark' | 'settings' | 'search' | 'left' | 'right' | 'close' | 'check' | 'sun' | 'moon' | 'expand' | 'plus' | 'minus' | 'grid' | 'info' | 'edit' | 'arrow' | 'leaf' | 'type';
 const paths: Record<IconName, string> = {
+  type: 'M3 19 9 5l6 14M5 14h8M17 11h5M19.5 11v8',
   book: 'M12 5C9 3 5.5 2.8 2 3.5v15C5.5 17.8 9 18 12 20c3-2 6.5-2.2 10-1.5v-15C18.5 2.8 15 3 12 5Zm0 0v15M5 7c1.5 0 3 .3 4 1M15 8c1-.7 2.5-1 4-1',
   bookmark: 'M6 3h12v18l-6-4-6 4V3Z',
   settings: 'M10 3h4l.6 3 2.4 1.4 2.9-1 2 3.4-2.3 2v2.8l2.3 2-2 3.4-2.9-1-2.4 1.4-.6 3h-4l-.6-3L7 19l-2.9 1-2-3.4 2.3-2v-2.8l-2.3-2 2-3.4 2.9 1L9.4 6 10 3Z',
