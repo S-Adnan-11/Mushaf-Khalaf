@@ -1,0 +1,4247 @@
+{
+  "version": 1,
+  "edition": "Khalaf 'an Hamzah",
+  "representation": "positioned-glyphs",
+  "unicodeText": false,
+  "baseSize": 13.98,
+  "source": {
+    "url": "https://archive.org/download/khotba015414422/%D9%85%D8%B5%D8%AD%D9%81%20%D8%AE%D9%84%D9%81%20%D8%B9%D9%86%20%D8%AD%D9%85%D8%B2%D8%A9.pdf",
+    "sha256": "332f7c051172158d4ab03e93b09f1d3a9b7d0dd15b37c0aa625cc514357a619d"
+  },
+  "metadataFontSha256": "706b4580c025f6c75ec1c06013e17f00a23ec1780091b77a5a5b339469bda94d",
+  "glyphDictionary": {
+    "file": "glyphs.json",
+    "sha256": "c083b0ce870ca5001c983cfe31e597856373b386f49d76bc16bf260f5942129e",
+    "entries": 722
+  },
+  "pages": [
+    {
+      "page": 1,
+      "file": "pages/001.qpg",
+      "sha256": "2b450b9bdb85c6a2bd0e5edc45d12203a95140da5d1bdc3c0c7af0cbe1732476",
+      "glyphs": 338,
+      "groups": 43
+    },
+    {
+      "page": 2,
+      "file": "pages/002.qpg",
+      "sha256": "8774ec0d15e4b4d3b8c36cc2eb638b6ce040b81ef390144f70c4e8baf98a7511",
+      "glyphs": 381,
+      "groups": 52
+    },
+    {
+      "page": 3,
+      "file": "pages/003.qpg",
+      "sha256": "448dbec74744a4d98a007032b92074c3b27531abca0250b59de454ff765100cf",
+      "glyphs": 1064,
+      "groups": 138
+    },
+    {
+      "page": 4,
+      "file": "pages/004.qpg",
+      "sha256": "1df546a53e216313dacaf643e0bc86ae06d47957ca00d2878d3d0b54eaa932d1",
+      "glyphs": 1092,
+      "groups": 140
+    },
+    {
+      "page": 5,
+      "file": "pages/005.qpg",
+      "sha256": "3bed7302eb4c376d991a67af66dd06a4264a986c27d37bc36890de9fe9436bf5",
+      "glyphs": 965,
+      "groups": 131
+    },
+    {
+      "page": 6,
+      "file": "pages/006.qpg",
+      "sha256": "5485f0206d3297ee6c12373f8f4f94c02aa409fb213adfa8158d2d776a2a8eea",
+      "glyphs": 1174,
+      "groups": 140
+    },
+    {
+      "page": 7,
+      "file": "pages/007.qpg",
+      "sha256": "acd0712b8611beb4760fdd865489c6b2697a1295e861fb7484c9c73f1c614147",
+      "glyphs": 1178,
+      "groups": 141
+    },
+    {
+      "page": 8,
+      "file": "pages/008.qpg",
+      "sha256": "1a3376db3bb1a1936b4c86666ae476a72ca5e8ffa56fc297cbd2296079c007ff",
+      "glyphs": 1103,
+      "groups": 128
+    },
+    {
+      "page": 9,
+      "file": "pages/009.qpg",
+      "sha256": "a7a6be6ceb57657d5e295e5765909c859a1dc90f30d5cceed2e91d003fc16882",
+      "glyphs": 1058,
+      "groups": 128
+    },
+    {
+      "page": 10,
+      "file": "pages/010.qpg",
+      "sha256": "f7921691316795844cc8671d86c6cbaecefedb28bffb13d521348eb758e14c58",
+      "glyphs": 1077,
+      "groups": 142
+    },
+    {
+      "page": 11,
+      "file": "pages/011.qpg",
+      "sha256": "f6e30e644d919661da7cf2c3bf4249c7e4336963cc249c9b1e7acaa347e92bde",
+      "glyphs": 1107,
+      "groups": 147
+    },
+    {
+      "page": 12,
+      "file": "pages/012.qpg",
+      "sha256": "4140635531bb6cc64bfef3d81b8ae25f5e717a47deb4030786fd758d6f5e51f8",
+      "glyphs": 993,
+      "groups": 124
+    },
+    {
+      "page": 13,
+      "file": "pages/013.qpg",
+      "sha256": "2651ba1c0ce2ed63eb58e6db99fb970108709ac2533da8f736a032068775d179",
+      "glyphs": 1056,
+      "groups": 120
+    },
+    {
+      "page": 14,
+      "file": "pages/014.qpg",
+      "sha256": "f609dabe8cfd1b938d14c17688939717cae174ee191a28ee23b1a2a857fc5f09",
+      "glyphs": 991,
+      "groups": 127
+    },
+    {
+      "page": 15,
+      "file": "pages/015.qpg",
+      "sha256": "5cc1a71bc2a0b778252bf0303ace9706437be33191a7394263fcfdd40d9752ac",
+      "glyphs": 1010,
+      "groups": 131
+    },
+    {
+      "page": 16,
+      "file": "pages/016.qpg",
+      "sha256": "726aa5f6ce470d31acd85a7aac249c9239914434b0cfbe8c507f5485dcc58387",
+      "glyphs": 992,
+      "groups": 127
+    },
+    {
+      "page": 17,
+      "file": "pages/017.qpg",
+      "sha256": "a0b8283bce69c6520fce008a16fba23549c1a018e89f44075115a4a95adc4247",
+      "glyphs": 1019,
+      "groups": 144
+    },
+    {
+      "page": 18,
+      "file": "pages/018.qpg",
+      "sha256": "1a42f9a289ec637497888f26be620ca6d07f25b8a1a04ff95afcb5b93c8547a3",
+      "glyphs": 1085,
+      "groups": 138
+    },
+    {
+      "page": 19,
+      "file": "pages/019.qpg",
+      "sha256": "6e521fdcd4984d871b643645b402d19d33d78e6e353ca856c66bb193672264e0",
+      "glyphs": 1231,
+      "groups": 149
+    },
+    {
+      "page": 20,
+      "file": "pages/020.qpg",
+      "sha256": "2e422342db21ebb8bff6b5ecd426c2cf346cce0e03015b7150156252f322eaf6",
+      "glyphs": 1126,
+      "groups": 139
+    },
+    {
+      "page": 21,
+      "file": "pages/021.qpg",
+      "sha256": "991882857f5b7d3afd6428e29deede108463629a6de378cb2ae7688179e33a79",
+      "glyphs": 1076,
+      "groups": 138
+    },
+    {
+      "page": 22,
+      "file": "pages/022.qpg",
+      "sha256": "0fc07f371162ce8205fa5ec61860cc38f0b92e2b632508a7ef736f5feb5e21b8",
+      "glyphs": 1093,
+      "groups": 138
+    },
+    {
+      "page": 23,
+      "file": "pages/023.qpg",
+      "sha256": "b11e7236e455c00e55693779692802d2eea1946226e29140a61fb854eb5bff18",
+      "glyphs": 1075,
+      "groups": 127
+    },
+    {
+      "page": 24,
+      "file": "pages/024.qpg",
+      "sha256": "5a91b42a00b7ff7712302d8a6623294793cccae7f64673d72b5a0f48509bc33c",
+      "glyphs": 1121,
+      "groups": 138
+    },
+    {
+      "page": 25,
+      "file": "pages/025.qpg",
+      "sha256": "f5331be438e9a684d8489302fef43f36a3eb0da6b617009adae5167a0c5c0a92",
+      "glyphs": 1063,
+      "groups": 142
+    },
+    {
+      "page": 26,
+      "file": "pages/026.qpg",
+      "sha256": "9344dc223d9739f88c7801b039a6b365696977d4dd1c74703994300ba4698b30",
+      "glyphs": 1044,
+      "groups": 142
+    },
+    {
+      "page": 27,
+      "file": "pages/027.qpg",
+      "sha256": "96998a7c05f5850b172a21ef879504d7139fde0bb6c6619ad4d4020715b2323b",
+      "glyphs": 1196,
+      "groups": 131
+    },
+    {
+      "page": 28,
+      "file": "pages/028.qpg",
+      "sha256": "c93a453b7b231736c0d5cbdbb578add154e9539c770002d4bbc07136dba9887b",
+      "glyphs": 980,
+      "groups": 126
+    },
+    {
+      "page": 29,
+      "file": "pages/029.qpg",
+      "sha256": "f15f678c7bbe00bb6e7b8ce8b93d0e9e5778f5744f336501c93c34d177e3f127",
+      "glyphs": 1029,
+      "groups": 124
+    },
+    {
+      "page": 30,
+      "file": "pages/030.qpg",
+      "sha256": "8796cb2ad0249448e5acdc8a7aebe7523c88c521c1b9703716737fd39d479aea",
+      "glyphs": 1309,
+      "groups": 160
+    },
+    {
+      "page": 31,
+      "file": "pages/031.qpg",
+      "sha256": "7d32dbd14c89e1a950e19fb861201e4f70c3889d99c4ad9ce211a6cc5773a225",
+      "glyphs": 900,
+      "groups": 115
+    },
+    {
+      "page": 32,
+      "file": "pages/032.qpg",
+      "sha256": "40bd6777aff3178bcf03b7774f60802f807ef5253446721995ca90864a830016",
+      "glyphs": 1009,
+      "groups": 129
+    },
+    {
+      "page": 33,
+      "file": "pages/033.qpg",
+      "sha256": "64a2f3c3c5fdba4a33b9a2ea0423831b54661cd670dcb22cf1c6039fbb41e1d8",
+      "glyphs": 1193,
+      "groups": 141
+    },
+    {
+      "page": 34,
+      "file": "pages/034.qpg",
+      "sha256": "c7c09ae217ebf27fbc963afb56561efaede86cee2efa18f4245d2f256bdd52ee",
+      "glyphs": 1029,
+      "groups": 127
+    },
+    {
+      "page": 35,
+      "file": "pages/035.qpg",
+      "sha256": "c73465a062648929643c2adf538426f0647a621c40fa5a60b870dd4ce620cef9",
+      "glyphs": 1116,
+      "groups": 128
+    },
+    {
+      "page": 36,
+      "file": "pages/036.qpg",
+      "sha256": "dcfe3c3cffe7d0c6813bf277782ca5a7660983f8590471961da15ac91aa70625",
+      "glyphs": 1165,
+      "groups": 153
+    },
+    {
+      "page": 37,
+      "file": "pages/037.qpg",
+      "sha256": "081ca2decf208dc711ccf2d5fd1c3f5d4a9c2cafab9d48bdb019903933805f65",
+      "glyphs": 1206,
+      "groups": 141
+    },
+    {
+      "page": 38,
+      "file": "pages/038.qpg",
+      "sha256": "19d77ec106bd6838e0d1a07ad1bb41c6a4984ec43b55a65c4d83746b22619983",
+      "glyphs": 1101,
+      "groups": 134
+    },
+    {
+      "page": 39,
+      "file": "pages/039.qpg",
+      "sha256": "49e5a7a9f07a890314ff7a5dc7088d2b4afeb4404f36256aeeda29299f775b1a",
+      "glyphs": 943,
+      "groups": 125
+    },
+    {
+      "page": 40,
+      "file": "pages/040.qpg",
+      "sha256": "99a12262b6efb0c4fc4d38b0fdfdf727782531e14692e954e8f2931d80f3187b",
+      "glyphs": 961,
+      "groups": 128
+    },
+    {
+      "page": 41,
+      "file": "pages/041.qpg",
+      "sha256": "413bd2b804ffc4bddd3a763a0e9e00483b4fd8b5fe98af8b500fc9846465bc86",
+      "glyphs": 898,
+      "groups": 115
+    },
+    {
+      "page": 42,
+      "file": "pages/042.qpg",
+      "sha256": "edf3a75a90de93ca8e8db66fcd1ba55f32a8a7941f7455a7878bf2b3d4ccec96",
+      "glyphs": 1137,
+      "groups": 148
+    },
+    {
+      "page": 43,
+      "file": "pages/043.qpg",
+      "sha256": "b4b0c50c530f1bb50e28cac0b1474a5208bc3d20b979eee2d0f50986c2718a49",
+      "glyphs": 1017,
+      "groups": 134
+    },
+    {
+      "page": 44,
+      "file": "pages/044.qpg",
+      "sha256": "c334219483a7dd66c76dcf59f1356ffc59e58c250d2f8760b6cbf823c972137b",
+      "glyphs": 1065,
+      "groups": 142
+    },
+    {
+      "page": 45,
+      "file": "pages/045.qpg",
+      "sha256": "708522225df502fa8e14c38190885d10fe0273dfd3b89034ddd64a98b11f60bf",
+      "glyphs": 1000,
+      "groups": 125
+    },
+    {
+      "page": 46,
+      "file": "pages/046.qpg",
+      "sha256": "802fa252f86833e55b600aafbfd5e78ff6d3991e0d9826b9b5d6436b77109f8a",
+      "glyphs": 883,
+      "groups": 114
+    },
+    {
+      "page": 47,
+      "file": "pages/047.qpg",
+      "sha256": "d626f257d60490561f1c1473e5e6f89181197d265fbb954a3d1773debae9e41e",
+      "glyphs": 1104,
+      "groups": 138
+    },
+    {
+      "page": 48,
+      "file": "pages/048.qpg",
+      "sha256": "53f1ce00b561d77e78aed5df8ddb0681cc0826b79e7763c4cfb37338b462366d",
+      "glyphs": 1034,
+      "groups": 128
+    },
+    {
+      "page": 49,
+      "file": "pages/049.qpg",
+      "sha256": "0962ee29f40c0ca318ae76712f162c0ea41478ede7914114e7999a032b7568c8",
+      "glyphs": 1052,
+      "groups": 140
+    },
+    {
+      "page": 50,
+      "file": "pages/050.qpg",
+      "sha256": "7214c65d66d087e5d6e57cb55d41612b74bf0e60ec4869736ed24aa04a107043",
+      "glyphs": 1062,
+      "groups": 150
+    },
+    {
+      "page": 51,
+      "file": "pages/051.qpg",
+      "sha256": "d12a0857921a9c0c52b43e6943b6b28a1be10f5c19fa94e4b2dc698a151a3095",
+      "glyphs": 1015,
+      "groups": 121
+    },
+    {
+      "page": 52,
+      "file": "pages/052.qpg",
+      "sha256": "a8c05c5e124ff34d541d03762acf90a380420dd5dcc7ecbd89d0026572391ae9",
+      "glyphs": 1027,
+      "groups": 123
+    },
+    {
+      "page": 53,
+      "file": "pages/053.qpg",
+      "sha256": "49c2c14963a51b47aadd3c8b5ae78acde113852648d5db54d9ce0073f1748043",
+      "glyphs": 1084,
+      "groups": 151
+    },
+    {
+      "page": 54,
+      "file": "pages/054.qpg",
+      "sha256": "f63ada8da43f9cbe4974c5cc4d56a6f9450a161adde3133d1058a6e856fc9d47",
+      "glyphs": 1137,
+      "groups": 149
+    },
+    {
+      "page": 55,
+      "file": "pages/055.qpg",
+      "sha256": "ec0dc917e744cfde848d7fd8c3fdff98e2863cdb51dc410664e1cb5b959ff587",
+      "glyphs": 1115,
+      "groups": 139
+    },
+    {
+      "page": 56,
+      "file": "pages/056.qpg",
+      "sha256": "cb81020ab69afdf3c7d291803698086b75a13e60e10dc28010bc51f83572d4bc",
+      "glyphs": 1031,
+      "groups": 134
+    },
+    {
+      "page": 57,
+      "file": "pages/057.qpg",
+      "sha256": "fdfcf9a715fb0964fcd90a6363cd7e0c883dd2a7a5e9c7c1f518aa8c7d114359",
+      "glyphs": 1056,
+      "groups": 132
+    },
+    {
+      "page": 58,
+      "file": "pages/058.qpg",
+      "sha256": "004c30123070fdf4de14ae4beeb8ee821edf42e2756772c0f92a3f6a0ddb65b6",
+      "glyphs": 1075,
+      "groups": 143
+    },
+    {
+      "page": 59,
+      "file": "pages/059.qpg",
+      "sha256": "5e6ed1eb3b040e0b3616753569d63b1b116e594730920331fab2a19af3ceb01b",
+      "glyphs": 1112,
+      "groups": 147
+    },
+    {
+      "page": 60,
+      "file": "pages/060.qpg",
+      "sha256": "7d912369dbe8dde6d93f347de825b59b9bbf224e394b5698ce162d6b12749da7",
+      "glyphs": 1030,
+      "groups": 130
+    },
+    {
+      "page": 61,
+      "file": "pages/061.qpg",
+      "sha256": "792b8799571cbfb9d25e7940f1ad512ae19af1399c6ee4025889893cd9ae0858",
+      "glyphs": 1039,
+      "groups": 135
+    },
+    {
+      "page": 62,
+      "file": "pages/062.qpg",
+      "sha256": "df3d8722bb5ca41335d2fd2e492e1b2c734c5c33cfae764da7f8750830590b1d",
+      "glyphs": 1088,
+      "groups": 150
+    },
+    {
+      "page": 63,
+      "file": "pages/063.qpg",
+      "sha256": "5d72387dfb3fcfb2218c9e131295e9dab094cd05ca15ee34bb03e29f35d2fa6f",
+      "glyphs": 1141,
+      "groups": 135
+    },
+    {
+      "page": 64,
+      "file": "pages/064.qpg",
+      "sha256": "0a36907d5eea0f35110d89deb0413910d0a2f4cd4c0893811200ce6c36dd60d6",
+      "glyphs": 1020,
+      "groups": 125
+    },
+    {
+      "page": 65,
+      "file": "pages/065.qpg",
+      "sha256": "093e662fe783822ca6106b53072f467b1515c40ef08f0217fbebfce2a996f417",
+      "glyphs": 1069,
+      "groups": 136
+    },
+    {
+      "page": 66,
+      "file": "pages/066.qpg",
+      "sha256": "c223ff8ca314199d7273f38758ad8e95b4c835e2c780df599ccf45a721844c76",
+      "glyphs": 1109,
+      "groups": 136
+    },
+    {
+      "page": 67,
+      "file": "pages/067.qpg",
+      "sha256": "a132aaf4ebde12560d09a7ab7e33766f41dcda8102a3050829144c693695c5d4",
+      "glyphs": 1000,
+      "groups": 123
+    },
+    {
+      "page": 68,
+      "file": "pages/068.qpg",
+      "sha256": "acddddd281481c9dd78e06f42bcdeea5ee936bf5ee7d27efb98154929ff3b544",
+      "glyphs": 1077,
+      "groups": 137
+    },
+    {
+      "page": 69,
+      "file": "pages/069.qpg",
+      "sha256": "38e6e2354dd815e82692fe8a9182663dc264f4178771488e85ffc3c12c9e3477",
+      "glyphs": 852,
+      "groups": 106
+    },
+    {
+      "page": 70,
+      "file": "pages/070.qpg",
+      "sha256": "15c5069bbff4ba852bfd080f82d3300e46383458da254395934eb31e6738668e",
+      "glyphs": 1088,
+      "groups": 147
+    },
+    {
+      "page": 71,
+      "file": "pages/071.qpg",
+      "sha256": "c77833d68fff6130b5d798dfc742302c4cca66f5a5205a4667fb0356934224f6",
+      "glyphs": 1081,
+      "groups": 149
+    },
+    {
+      "page": 72,
+      "file": "pages/072.qpg",
+      "sha256": "1fb837e1b7f20e74f66effd3b04246946bc1f10ef755a562b86ae4d4642a0be2",
+      "glyphs": 1117,
+      "groups": 142
+    },
+    {
+      "page": 73,
+      "file": "pages/073.qpg",
+      "sha256": "9649ddb0224b5341328a1034d4df7ac6a8549a7d03de05dd23bffb3875c28e41",
+      "glyphs": 1130,
+      "groups": 149
+    },
+    {
+      "page": 74,
+      "file": "pages/074.qpg",
+      "sha256": "2a14ae07f64171887734183a90062f0df1b5779dcd70181b7ddb4cb4580115af",
+      "glyphs": 998,
+      "groups": 123
+    },
+    {
+      "page": 75,
+      "file": "pages/075.qpg",
+      "sha256": "6584511c076f53199c24de268c78f0dbd2783f4d26b21570f7b5ee330cad5bbd",
+      "glyphs": 1070,
+      "groups": 132
+    },
+    {
+      "page": 76,
+      "file": "pages/076.qpg",
+      "sha256": "27a93193f99d65677188a756716b177555d49ca53804712eb0eed6ba34235bc2",
+      "glyphs": 944,
+      "groups": 124
+    },
+    {
+      "page": 77,
+      "file": "pages/077.qpg",
+      "sha256": "5d1a3e83fceeccef87d034a3592489cbbd3c0feb05abfc10c9b35715b7457c36",
+      "glyphs": 1299,
+      "groups": 155
+    },
+    {
+      "page": 78,
+      "file": "pages/078.qpg",
+      "sha256": "8028b914d3c96e186ac6222866d3942ddc986b71e6795a318b8bbeb350f9f208",
+      "glyphs": 1089,
+      "groups": 135
+    },
+    {
+      "page": 79,
+      "file": "pages/079.qpg",
+      "sha256": "0dbdf4c555564dc80279c9cb9974278fab7a3382b547b359430a705b2ad82670",
+      "glyphs": 823,
+      "groups": 121
+    },
+    {
+      "page": 80,
+      "file": "pages/080.qpg",
+      "sha256": "b74aa806b7a870d66d59588084200c597fa19883dd56412b75aa60706958e139",
+      "glyphs": 992,
+      "groups": 118
+    },
+    {
+      "page": 81,
+      "file": "pages/081.qpg",
+      "sha256": "caa8efcc44897d8c108091320365942681d305e5cbfa3e89001bca04ef62e4fa",
+      "glyphs": 861,
+      "groups": 100
+    },
+    {
+      "page": 82,
+      "file": "pages/082.qpg",
+      "sha256": "1b5affb86cb98c41748e4cd4054c50ed6cc96a9f443dc078774fe1ef2be87cbc",
+      "glyphs": 953,
+      "groups": 117
+    },
+    {
+      "page": 83,
+      "file": "pages/083.qpg",
+      "sha256": "2537a6672b69555ad0e7a17d41372996df3f14c83cdfaf7547654a0dac2d2510",
+      "glyphs": 920,
+      "groups": 122
+    },
+    {
+      "page": 84,
+      "file": "pages/084.qpg",
+      "sha256": "9061683bea5a9e48ed5ec571366710629334c7b3b911b5d16c43e010b4f2f176",
+      "glyphs": 963,
+      "groups": 113
+    },
+    {
+      "page": 85,
+      "file": "pages/085.qpg",
+      "sha256": "83f0271a32f2a868ff172fb4e95d78d5842458145beaa3c352b9209413560846",
+      "glyphs": 1081,
+      "groups": 142
+    },
+    {
+      "page": 86,
+      "file": "pages/086.qpg",
+      "sha256": "0484f06772493f7506541e03079a106692d9c3b159b2a019993e8ecb46a6809d",
+      "glyphs": 1121,
+      "groups": 144
+    },
+    {
+      "page": 87,
+      "file": "pages/087.qpg",
+      "sha256": "6a9a080d7e60f20e5e7faf45d0574b806e11e82f067c279363fa4e79f1137463",
+      "glyphs": 1156,
+      "groups": 149
+    },
+    {
+      "page": 88,
+      "file": "pages/088.qpg",
+      "sha256": "605547786032cd2e73687a63b3b9cc7a9b73a50398b7d9dac65afd44daafd69c",
+      "glyphs": 946,
+      "groups": 125
+    },
+    {
+      "page": 89,
+      "file": "pages/089.qpg",
+      "sha256": "5a9a9269cf3e174877a7cdacf99986f32d3e0def45e6bfb6cda40a2d732b8e61",
+      "glyphs": 1055,
+      "groups": 137
+    },
+    {
+      "page": 90,
+      "file": "pages/090.qpg",
+      "sha256": "7713c0ee0850949f0e57b821d0473bbf49a9bcbe167fa8a65b75684900e76575",
+      "glyphs": 1225,
+      "groups": 156
+    },
+    {
+      "page": 91,
+      "file": "pages/091.qpg",
+      "sha256": "6b25edbc2bfd623d63e712ca557dda18082ba32cf866e0e4115b66bfa1a6d570",
+      "glyphs": 1054,
+      "groups": 144
+    },
+    {
+      "page": 92,
+      "file": "pages/092.qpg",
+      "sha256": "4ce70eb6cefe4017b8542aaec72cafc64275cfd81ceeff6a03ce3b9b07205030",
+      "glyphs": 1131,
+      "groups": 139
+    },
+    {
+      "page": 93,
+      "file": "pages/093.qpg",
+      "sha256": "0fdd39aa579c59c4efb006f210781f56a9ff66d0f61b1ceb0bfd11a212703437",
+      "glyphs": 900,
+      "groups": 118
+    },
+    {
+      "page": 94,
+      "file": "pages/094.qpg",
+      "sha256": "ca9b135d9bd223b1900b86a04b4a4b857a7e7e3fdd41eab6302e040f81492ab8",
+      "glyphs": 1217,
+      "groups": 150
+    },
+    {
+      "page": 95,
+      "file": "pages/095.qpg",
+      "sha256": "6be437373fa672faab1463bf63d3ca4bf599e5cdbb4c7b34682ebc8d1344a9dc",
+      "glyphs": 1036,
+      "groups": 122
+    },
+    {
+      "page": 96,
+      "file": "pages/096.qpg",
+      "sha256": "121213e6a40c3898059712685dc09729fe6f5c0a4254c0234c825f7a38da7336",
+      "glyphs": 984,
+      "groups": 138
+    },
+    {
+      "page": 97,
+      "file": "pages/097.qpg",
+      "sha256": "5fd4733f6198c5e5a39a37cb895c4b54a78255660c8a1a582273234a8dbe173b",
+      "glyphs": 956,
+      "groups": 128
+    },
+    {
+      "page": 98,
+      "file": "pages/098.qpg",
+      "sha256": "450ed56ea2fdad6d5c675c76852190b36811d05ccfc3db365f1116a2f348e823",
+      "glyphs": 976,
+      "groups": 132
+    },
+    {
+      "page": 99,
+      "file": "pages/099.qpg",
+      "sha256": "f4e1c6a88b6cb978bc4a4d86bf6dead7c92f1b1a62a130091b3c8af99f30a607",
+      "glyphs": 997,
+      "groups": 137
+    },
+    {
+      "page": 100,
+      "file": "pages/100.qpg",
+      "sha256": "f23b139d89a6b6d6140c19d1888d2fa8014d2deb0f5d3452cef428c7df75b8e3",
+      "glyphs": 1142,
+      "groups": 144
+    },
+    {
+      "page": 101,
+      "file": "pages/101.qpg",
+      "sha256": "8d56ab4edb8228f47195ec3aad974c5e5fd79cd918fda24b6146db381d195c1d",
+      "glyphs": 1056,
+      "groups": 135
+    },
+    {
+      "page": 102,
+      "file": "pages/102.qpg",
+      "sha256": "b81f0c51d3d62ff39c15c3923bcaa9ff806711b5847e00b8556ca163595fbb95",
+      "glyphs": 1089,
+      "groups": 138
+    },
+    {
+      "page": 103,
+      "file": "pages/103.qpg",
+      "sha256": "8fd22500827d2bd03a30d23177908c0008de35189d41c323a9e9b1b8e3e5364a",
+      "glyphs": 1188,
+      "groups": 146
+    },
+    {
+      "page": 104,
+      "file": "pages/104.qpg",
+      "sha256": "ace2cf2f0e65d59287cfb5795162fa470adc0ab77c0c67630195980f5d791499",
+      "glyphs": 1036,
+      "groups": 133
+    },
+    {
+      "page": 105,
+      "file": "pages/105.qpg",
+      "sha256": "e310ac23702892f4f8fb201a1cd8cdc2b05a21d69c85321c5a6ff51c95d048d5",
+      "glyphs": 1041,
+      "groups": 127
+    },
+    {
+      "page": 106,
+      "file": "pages/106.qpg",
+      "sha256": "33779295c6931f9ca6b3718307bfc9f41c5539dd932f487b26f10ddc9ac7138f",
+      "glyphs": 1054,
+      "groups": 138
+    },
+    {
+      "page": 107,
+      "file": "pages/107.qpg",
+      "sha256": "c4eccf233767b0adce526f0ad61dd3c5371d7ca780946908bea4878a04fe9e3c",
+      "glyphs": 1157,
+      "groups": 138
+    },
+    {
+      "page": 108,
+      "file": "pages/108.qpg",
+      "sha256": "0d9e41b40a92811293f3e6938dfcdc349cd2331b588ced1396fb141e63ecc5e4",
+      "glyphs": 1011,
+      "groups": 116
+    },
+    {
+      "page": 109,
+      "file": "pages/109.qpg",
+      "sha256": "a673493163afb0bbeba89baf4fba98db4ca9bbbaa47d0e03564fa931447afd97",
+      "glyphs": 935,
+      "groups": 113
+    },
+    {
+      "page": 110,
+      "file": "pages/110.qpg",
+      "sha256": "73f3b3469d0593d974f4b8aeb672eb352dbdc3a8d24bef31e93fe97a2a954ff9",
+      "glyphs": 849,
+      "groups": 111
+    },
+    {
+      "page": 111,
+      "file": "pages/111.qpg",
+      "sha256": "62fa377efd9a0b0422c65a599ecc91baae86ee93b60c70b5382cedb799114fa2",
+      "glyphs": 1107,
+      "groups": 136
+    },
+    {
+      "page": 112,
+      "file": "pages/112.qpg",
+      "sha256": "42fa7e231fe589b7d0007884a5ae563da865cba7b3e26792ac4d6761d764e364",
+      "glyphs": 1050,
+      "groups": 140
+    },
+    {
+      "page": 113,
+      "file": "pages/113.qpg",
+      "sha256": "cbf745221c539cbccc76f508ff448100e8056f37854a2685dc39e7ef6f494009",
+      "glyphs": 968,
+      "groups": 125
+    },
+    {
+      "page": 114,
+      "file": "pages/114.qpg",
+      "sha256": "457324982de4d0a3bf8a5331dfb5a4c062f1e91f0948d80f6d08bbf1174f961f",
+      "glyphs": 959,
+      "groups": 132
+    },
+    {
+      "page": 115,
+      "file": "pages/115.qpg",
+      "sha256": "4899376cb95c80da91c0b58d55832d123a5d1b35974904460f2685c9985e3995",
+      "glyphs": 964,
+      "groups": 116
+    },
+    {
+      "page": 116,
+      "file": "pages/116.qpg",
+      "sha256": "f2ff3df8aec959af1f54cc93dd280c54fe75e3e1b30f82750873f31cf567d9e2",
+      "glyphs": 1130,
+      "groups": 141
+    },
+    {
+      "page": 117,
+      "file": "pages/117.qpg",
+      "sha256": "3604f7d64d7551d722ee02a1ddf81c83c1e6f5f67146e8907427c5593e5da2c0",
+      "glyphs": 1272,
+      "groups": 156
+    },
+    {
+      "page": 118,
+      "file": "pages/118.qpg",
+      "sha256": "c72595bf3c1f41ad0ead16c65bb6b2897f17e330e4ead9fb80212a4498ca0e0c",
+      "glyphs": 1244,
+      "groups": 153
+    },
+    {
+      "page": 119,
+      "file": "pages/119.qpg",
+      "sha256": "565fab9db953baf768801cc9d4655e0f99547f6183b96f1c204b912fd91f096a",
+      "glyphs": 1082,
+      "groups": 136
+    },
+    {
+      "page": 120,
+      "file": "pages/120.qpg",
+      "sha256": "55b67a9d2462129bcdcfe12eed492aa3b0c6f4c8ae3fa5bda611839989cf9c82",
+      "glyphs": 938,
+      "groups": 131
+    },
+    {
+      "page": 121,
+      "file": "pages/121.qpg",
+      "sha256": "8d7c5de2359634dba36caf6a86b7f58f9081393af70a237a1ba937aa1945664a",
+      "glyphs": 913,
+      "groups": 117
+    },
+    {
+      "page": 122,
+      "file": "pages/122.qpg",
+      "sha256": "0d823efb050409165e0afbb31e49a0d1d779916d31d781d9ee1f5f96517a46cd",
+      "glyphs": 1099,
+      "groups": 138
+    },
+    {
+      "page": 123,
+      "file": "pages/123.qpg",
+      "sha256": "a3d42bd66984781a761f0c7b4fa8f8d4dbf2796f5688cb728086e0c24cd41c6e",
+      "glyphs": 1240,
+      "groups": 149
+    },
+    {
+      "page": 124,
+      "file": "pages/124.qpg",
+      "sha256": "6b439b3ae8e8410eadb85d389f07eeb43170120ea66118659bd4ccf8007a8976",
+      "glyphs": 1075,
+      "groups": 144
+    },
+    {
+      "page": 125,
+      "file": "pages/125.qpg",
+      "sha256": "98b1a6174694d8d0b9c9bb186659fa4d3babd59122565c3e0a9ed531bb6b8953",
+      "glyphs": 1167,
+      "groups": 147
+    },
+    {
+      "page": 126,
+      "file": "pages/126.qpg",
+      "sha256": "63d7890e99756974e870dd861b8c41a8cd00040c98788b8c38ee1fba53b9f471",
+      "glyphs": 1045,
+      "groups": 133
+    },
+    {
+      "page": 127,
+      "file": "pages/127.qpg",
+      "sha256": "7acb298bd2453c4057737abbf22383dfd70b9fb7f7da81061e97619a7e7b5b4e",
+      "glyphs": 1170,
+      "groups": 165
+    },
+    {
+      "page": 128,
+      "file": "pages/128.qpg",
+      "sha256": "fd71356a387121da770da9339c376913ae402be3b344ecfc39ca71b404cabd32",
+      "glyphs": 1049,
+      "groups": 139
+    },
+    {
+      "page": 129,
+      "file": "pages/129.qpg",
+      "sha256": "3a78ecb35bfc5c0523eff5588a32b3d27fd7daca768e6f6c32ecc45046f1eec7",
+      "glyphs": 1014,
+      "groups": 138
+    },
+    {
+      "page": 130,
+      "file": "pages/130.qpg",
+      "sha256": "bd6e35d2cfe7bad682910f6dc67d74ff680e32c1a807f783029508ada20c1e8c",
+      "glyphs": 1257,
+      "groups": 166
+    },
+    {
+      "page": 131,
+      "file": "pages/131.qpg",
+      "sha256": "6c0db46d657960c7ddd04d8e6988e550f661f0d0a32babed64f7b2c5d2c7017a",
+      "glyphs": 1201,
+      "groups": 153
+    },
+    {
+      "page": 132,
+      "file": "pages/132.qpg",
+      "sha256": "4f969f3d63d078d133ff82761a53345f652006ed283dcfdb575c4b70ce8c3c87",
+      "glyphs": 1115,
+      "groups": 147
+    },
+    {
+      "page": 133,
+      "file": "pages/133.qpg",
+      "sha256": "81c6ad2b9c0d84b74747840a376eff4242d15000b8d5da263287652df82d0987",
+      "glyphs": 1087,
+      "groups": 148
+    },
+    {
+      "page": 134,
+      "file": "pages/134.qpg",
+      "sha256": "ae339c8ac7984f96c74a0a4a54e12415b61bb5b72fffffdaefa30d333d4abf85",
+      "glyphs": 1031,
+      "groups": 143
+    },
+    {
+      "page": 135,
+      "file": "pages/135.qpg",
+      "sha256": "e81990ef851190752097b0950ab82fafe31180bdf55bf35b0e7eb2b5bab57b88",
+      "glyphs": 1168,
+      "groups": 150
+    },
+    {
+      "page": 136,
+      "file": "pages/136.qpg",
+      "sha256": "042a5ba7e7401e40e7fe01471e9a82fab7da8a28bbda5347e614ee994003aaee",
+      "glyphs": 1008,
+      "groups": 132
+    },
+    {
+      "page": 137,
+      "file": "pages/137.qpg",
+      "sha256": "f674772db0975bec3f56401a483d9141a80eb5ecb352d4fdff7e827a70c697cd",
+      "glyphs": 1048,
+      "groups": 136
+    },
+    {
+      "page": 138,
+      "file": "pages/138.qpg",
+      "sha256": "a5ba72052725f8b6d3e05194eb286b9e58ddfaeb335ec10d6d0efc79053d3b39",
+      "glyphs": 1085,
+      "groups": 126
+    },
+    {
+      "page": 139,
+      "file": "pages/139.qpg",
+      "sha256": "bdc2b1e910ec1b799cde48b749aaf3796719532989fcbba67fdfa8db5dd93c1f",
+      "glyphs": 1157,
+      "groups": 146
+    },
+    {
+      "page": 140,
+      "file": "pages/140.qpg",
+      "sha256": "6dfd7e5b71b8b51d664af1a25416f463aed83f1fff2fab99bb246e09d83dac94",
+      "glyphs": 1146,
+      "groups": 140
+    },
+    {
+      "page": 141,
+      "file": "pages/141.qpg",
+      "sha256": "2db7e2614e0007bd810daf242ce306f2485e0a429913ea4cb3cd98abdf90c7a2",
+      "glyphs": 1089,
+      "groups": 138
+    },
+    {
+      "page": 142,
+      "file": "pages/142.qpg",
+      "sha256": "39d06650413037a03db82c3bd9d3dd8e76bf71cf4274b3be471c510229285bf2",
+      "glyphs": 1074,
+      "groups": 138
+    },
+    {
+      "page": 143,
+      "file": "pages/143.qpg",
+      "sha256": "6031c52d2cdaf2f7fd37cb5dfc3d1dc01e85896511275372b54d6fde2b7a93df",
+      "glyphs": 1065,
+      "groups": 135
+    },
+    {
+      "page": 144,
+      "file": "pages/144.qpg",
+      "sha256": "263f415eca3b8eb1ebc309298e447f65fc054b977acb1785b64d30b881ae27e2",
+      "glyphs": 1074,
+      "groups": 135
+    },
+    {
+      "page": 145,
+      "file": "pages/145.qpg",
+      "sha256": "1910a2d1aaec15d9d810911e73c30ee9d30e06795d882ed30eb56b13ca3ce4a0",
+      "glyphs": 833,
+      "groups": 107
+    },
+    {
+      "page": 146,
+      "file": "pages/146.qpg",
+      "sha256": "21fb78e7af1785e244c5f767b5042b958863c365752b3f59f748278357909456",
+      "glyphs": 967,
+      "groups": 121
+    },
+    {
+      "page": 147,
+      "file": "pages/147.qpg",
+      "sha256": "1f0c24469d1bd1b9bdd9ad2829601915a32e70147cd1fc93c46171d0b76c2686",
+      "glyphs": 1004,
+      "groups": 132
+    },
+    {
+      "page": 148,
+      "file": "pages/148.qpg",
+      "sha256": "edbb2be250c0bea1ca12245079d9f496728af89e6c373b98f380e311c1d882c7",
+      "glyphs": 1014,
+      "groups": 132
+    },
+    {
+      "page": 149,
+      "file": "pages/149.qpg",
+      "sha256": "5e7aa837cff111e5d0fe6566fa3cbbc3e6dbb67f8a8d95235dc80fa3799d4239",
+      "glyphs": 1077,
+      "groups": 132
+    },
+    {
+      "page": 150,
+      "file": "pages/150.qpg",
+      "sha256": "e978250700603e9d6dc539009601fab1c59aafe1b2fe05a7756cc53d9046713f",
+      "glyphs": 1190,
+      "groups": 160
+    },
+    {
+      "page": 151,
+      "file": "pages/151.qpg",
+      "sha256": "e0777db4ff0691299f24bf17cc4af660ef9b20ad24a2082d43b0e2e5c26546b1",
+      "glyphs": 1002,
+      "groups": 130
+    },
+    {
+      "page": 152,
+      "file": "pages/152.qpg",
+      "sha256": "701e8e278af623ef7b8149b88663aa13af0c379b87bf1a136ef8abc7d01cf14f",
+      "glyphs": 1209,
+      "groups": 156
+    },
+    {
+      "page": 153,
+      "file": "pages/153.qpg",
+      "sha256": "0b3b973be11bc2ab4eddf8931665c2eaf7b11e9ad9c5fe57dda4dc2ee0bb1d0d",
+      "glyphs": 1138,
+      "groups": 140
+    },
+    {
+      "page": 154,
+      "file": "pages/154.qpg",
+      "sha256": "d70a16396707faf36de17bd754dfe144e2e14a061bf9a436bd028a078cb3ca5b",
+      "glyphs": 1204,
+      "groups": 153
+    },
+    {
+      "page": 155,
+      "file": "pages/155.qpg",
+      "sha256": "418b2fd1d2fd18276752ea413f0f08f79bb1a90ae28dfcfb25cbe75c66422118",
+      "glyphs": 1124,
+      "groups": 142
+    },
+    {
+      "page": 156,
+      "file": "pages/156.qpg",
+      "sha256": "25fd93b8039c2651485b13871865b296abd1fd10659f78e860caa9893dc6f555",
+      "glyphs": 1188,
+      "groups": 146
+    },
+    {
+      "page": 157,
+      "file": "pages/157.qpg",
+      "sha256": "d43635c1e8eb663e36c757e6f9c54621a58a257b08758753cf761219b2a1c580",
+      "glyphs": 1077,
+      "groups": 137
+    },
+    {
+      "page": 158,
+      "file": "pages/158.qpg",
+      "sha256": "9869cf0c4c9cdaa2ec98bbae08b9a897b71c440d2c91b581d9bf0496cb8cadeb",
+      "glyphs": 1069,
+      "groups": 138
+    },
+    {
+      "page": 159,
+      "file": "pages/159.qpg",
+      "sha256": "0e1f300788d1cdbd9a74a36c118f4b03fb15aa5df5659e559bc613bc729db320",
+      "glyphs": 1010,
+      "groups": 126
+    },
+    {
+      "page": 160,
+      "file": "pages/160.qpg",
+      "sha256": "0559a168813d999f744b4fdc181d0a636584c9531809f8bcb30012026dbf4605",
+      "glyphs": 980,
+      "groups": 123
+    },
+    {
+      "page": 161,
+      "file": "pages/161.qpg",
+      "sha256": "9a41dbfe989d77ba822782981d27493f1bd05bc43b6099410d1728afa0d5b7ee",
+      "glyphs": 913,
+      "groups": 113
+    },
+    {
+      "page": 162,
+      "file": "pages/162.qpg",
+      "sha256": "12f62b3bc34f1dad4dcf7182558224ddc2a3492935baebf2b59f7d4ccb7d0b26",
+      "glyphs": 1151,
+      "groups": 148
+    },
+    {
+      "page": 163,
+      "file": "pages/163.qpg",
+      "sha256": "507f4676c367dd0b0bc44c1671b57bf57af959ed734bb2e6aec5a21e547cfb69",
+      "glyphs": 1061,
+      "groups": 130
+    },
+    {
+      "page": 164,
+      "file": "pages/164.qpg",
+      "sha256": "d49b4af8738727a69cca63428cf8c56be0e5a7451a84ad410861c925954b16da",
+      "glyphs": 1086,
+      "groups": 146
+    },
+    {
+      "page": 165,
+      "file": "pages/165.qpg",
+      "sha256": "c6f580d4ac07268bee1b764db8165f0eb167f990ca882262793ee6a9a08795ac",
+      "glyphs": 1106,
+      "groups": 132
+    },
+    {
+      "page": 166,
+      "file": "pages/166.qpg",
+      "sha256": "15f46bd9f5872374d753a74e01ddce17e8612357eb111ee5fbdd77e4f4860b97",
+      "glyphs": 1069,
+      "groups": 124
+    },
+    {
+      "page": 167,
+      "file": "pages/167.qpg",
+      "sha256": "8dfc364dfc1e008487a997609e34f82988c04cf8d2aff753583b4818f744a6f7",
+      "glyphs": 1069,
+      "groups": 131
+    },
+    {
+      "page": 168,
+      "file": "pages/168.qpg",
+      "sha256": "1d30f8b63706928e7213dd5cb7194b9a03d927e4605cf098bd312a9349973bef",
+      "glyphs": 1020,
+      "groups": 127
+    },
+    {
+      "page": 169,
+      "file": "pages/169.qpg",
+      "sha256": "fcc9ab6dd47f08f323a55709cc8ebd17bfcea9387b34f0e0cbe842e899dfacd6",
+      "glyphs": 1124,
+      "groups": 138
+    },
+    {
+      "page": 170,
+      "file": "pages/170.qpg",
+      "sha256": "5aeb629b439f3270450fba952b87d08d85df87fe7613dda5442fbb4c6123a47a",
+      "glyphs": 1003,
+      "groups": 116
+    },
+    {
+      "page": 171,
+      "file": "pages/171.qpg",
+      "sha256": "29171aa0fb9a78b4bf1f453ebd39ecb0b6a403f369051dc1135a12c9c5041309",
+      "glyphs": 938,
+      "groups": 112
+    },
+    {
+      "page": 172,
+      "file": "pages/172.qpg",
+      "sha256": "391565c199df0959b62016e2928b68825b30d4c4a0d28178d3a0ee5c48ff750a",
+      "glyphs": 1115,
+      "groups": 137
+    },
+    {
+      "page": 173,
+      "file": "pages/173.qpg",
+      "sha256": "f58cf08d5b8f5c6c0cbd9a88bdb04af903e6a97a7874d68f323d5749c8d5d2e3",
+      "glyphs": 1118,
+      "groups": 138
+    },
+    {
+      "page": 174,
+      "file": "pages/174.qpg",
+      "sha256": "e921d8d89674fc75e33244ae26f47c0a7997b6507fbeaf647d3d878a9d795049",
+      "glyphs": 1160,
+      "groups": 151
+    },
+    {
+      "page": 175,
+      "file": "pages/175.qpg",
+      "sha256": "d437b99e7be6ec874f1bd0f1128c411e8e06d636b2aad4694a8f8aff5fc08c76",
+      "glyphs": 1080,
+      "groups": 137
+    },
+    {
+      "page": 176,
+      "file": "pages/176.qpg",
+      "sha256": "6c870323c997dea2fa39901f9b7fc63c1aac3edecfefc4aeb17493c5df89191b",
+      "glyphs": 1072,
+      "groups": 136
+    },
+    {
+      "page": 177,
+      "file": "pages/177.qpg",
+      "sha256": "8fbf15d616519f3b7b74e8907045a4461ac3db78fb0539da84de12dc868d01fd",
+      "glyphs": 967,
+      "groups": 124
+    },
+    {
+      "page": 178,
+      "file": "pages/178.qpg",
+      "sha256": "e3f0c8717efa69fd8b8c2ed01416b1f9dd2f825840634bcb857798436f34a10a",
+      "glyphs": 1045,
+      "groups": 130
+    },
+    {
+      "page": 179,
+      "file": "pages/179.qpg",
+      "sha256": "0fad43eb7da27715dcb67f59bd1bd507671373706ad1e5e5f3d7671dfabe6b4c",
+      "glyphs": 1030,
+      "groups": 134
+    },
+    {
+      "page": 180,
+      "file": "pages/180.qpg",
+      "sha256": "624b38e5523295a5fe29ceed88569dec8f4cfa35fa8187db25c848bd5037c311",
+      "glyphs": 1046,
+      "groups": 129
+    },
+    {
+      "page": 181,
+      "file": "pages/181.qpg",
+      "sha256": "634d4bc5260534df8b2fff40bd6731037b8b08fc6dc8442bbf4aeb6352bf331a",
+      "glyphs": 966,
+      "groups": 120
+    },
+    {
+      "page": 182,
+      "file": "pages/182.qpg",
+      "sha256": "a1dcc84bd3628aae29200f933a1d12caf8de33fd0b524e04e773c7ca734785da",
+      "glyphs": 1009,
+      "groups": 126
+    },
+    {
+      "page": 183,
+      "file": "pages/183.qpg",
+      "sha256": "51b6d3be640a2cb441929aacc08afddd2e76fe060b6760aa8843a5df7f0de951",
+      "glyphs": 990,
+      "groups": 131
+    },
+    {
+      "page": 184,
+      "file": "pages/184.qpg",
+      "sha256": "79155dec10aa7f43c74f3acab3d352233f01c44ec46f7fba731e8379db98a388",
+      "glyphs": 1043,
+      "groups": 144
+    },
+    {
+      "page": 185,
+      "file": "pages/185.qpg",
+      "sha256": "4cf8e49d805b666810eca5f2196b29f3fe9b83d8a59a4e2c7dc3a0eaad6efdab",
+      "glyphs": 1040,
+      "groups": 141
+    },
+    {
+      "page": 186,
+      "file": "pages/186.qpg",
+      "sha256": "2e3f2c90b7128e0828f3c09e8d8f91f6b9367efdb2a81b891835c681cf09b312",
+      "glyphs": 1116,
+      "groups": 139
+    },
+    {
+      "page": 187,
+      "file": "pages/187.qpg",
+      "sha256": "b01dc1db548bb5ffa0285f3ace3860036326ac8f6ad8dedc096898152f75e433",
+      "glyphs": 1076,
+      "groups": 138
+    },
+    {
+      "page": 188,
+      "file": "pages/188.qpg",
+      "sha256": "8a088cc564072e8acc8b574dd1b100491a738ae6042eda9289072e356e7e4758",
+      "glyphs": 965,
+      "groups": 121
+    },
+    {
+      "page": 189,
+      "file": "pages/189.qpg",
+      "sha256": "b37d81e7f415e6545d609cf0f4c6d8a1d2434851eeedd7b7c6abf0d2e41c0b63",
+      "glyphs": 1055,
+      "groups": 132
+    },
+    {
+      "page": 190,
+      "file": "pages/190.qpg",
+      "sha256": "8ca647e0ba8c6030acef7b6c96e450110057efac6e211ecb579694a214d9f4a0",
+      "glyphs": 992,
+      "groups": 117
+    },
+    {
+      "page": 191,
+      "file": "pages/191.qpg",
+      "sha256": "b990ff449a6ec1df4d79613d954c4411b4b12b387362e0ba924a1869af2f101d",
+      "glyphs": 899,
+      "groups": 119
+    },
+    {
+      "page": 192,
+      "file": "pages/192.qpg",
+      "sha256": "792db50c415974f44ca1d20e39e2a2c015e57282495d6358da29885de7261731",
+      "glyphs": 948,
+      "groups": 117
+    },
+    {
+      "page": 193,
+      "file": "pages/193.qpg",
+      "sha256": "bba63d4c8a00c8ae40766433708754a8f689576fe1eb33c567fd6397d37b8007",
+      "glyphs": 923,
+      "groups": 121
+    },
+    {
+      "page": 194,
+      "file": "pages/194.qpg",
+      "sha256": "7032155de342f1e66b60194cdcee171702101e824b65ea60546ceb201dbe649c",
+      "glyphs": 985,
+      "groups": 117
+    },
+    {
+      "page": 195,
+      "file": "pages/195.qpg",
+      "sha256": "368b0af466e48fc8c61f44a9ea9678db7aa97d18ab7803fc4a07ab523652195c",
+      "glyphs": 915,
+      "groups": 124
+    },
+    {
+      "page": 196,
+      "file": "pages/196.qpg",
+      "sha256": "4a1beedc9eff0fbb59cd7b1282e2aa8f51de3a2be3fc941562b163bc2b45d790",
+      "glyphs": 1017,
+      "groups": 127
+    },
+    {
+      "page": 197,
+      "file": "pages/197.qpg",
+      "sha256": "3915450b3aa7cfaa9cca1fe6f27d94f3fefdf3e6374d2fb470c095aea3d298ca",
+      "glyphs": 958,
+      "groups": 115
+    },
+    {
+      "page": 198,
+      "file": "pages/198.qpg",
+      "sha256": "dc050fb6e8df506da431e1007666a23289fe880652014337369dd875d715694b",
+      "glyphs": 1004,
+      "groups": 106
+    },
+    {
+      "page": 199,
+      "file": "pages/199.qpg",
+      "sha256": "d87ded4e9b5df063b09bcac0e150c7a35211698c251153b6c21fd18af65b2dcd",
+      "glyphs": 1044,
+      "groups": 132
+    },
+    {
+      "page": 200,
+      "file": "pages/200.qpg",
+      "sha256": "e3d52564371612f2f135c89307962ecea61c3577c52ce60808515ebe4c06d057",
+      "glyphs": 1119,
+      "groups": 144
+    },
+    {
+      "page": 201,
+      "file": "pages/201.qpg",
+      "sha256": "978a493e8375368e20a128aead13e958d1a6e720d70952375ff8e3827341e0b5",
+      "glyphs": 1011,
+      "groups": 129
+    },
+    {
+      "page": 202,
+      "file": "pages/202.qpg",
+      "sha256": "48525aba7f2031f35882a19bf5716c39e5c0115702706b6aba3e4aa0bb3f5fde",
+      "glyphs": 989,
+      "groups": 126
+    },
+    {
+      "page": 203,
+      "file": "pages/203.qpg",
+      "sha256": "5a30a450ba6bb4f4cf078d17df75e0b95b2d78c1b17b91db9687b435a97ab202",
+      "glyphs": 1073,
+      "groups": 128
+    },
+    {
+      "page": 204,
+      "file": "pages/204.qpg",
+      "sha256": "6efa6d1ee646fce94801cecc5f3737e92471f5bffe74d76481746cffcf4f93c3",
+      "glyphs": 1027,
+      "groups": 128
+    },
+    {
+      "page": 205,
+      "file": "pages/205.qpg",
+      "sha256": "2da84e7dd04e711ea0a5ad860faae913ef437c261f2aa70a99a182320378da9e",
+      "glyphs": 950,
+      "groups": 122
+    },
+    {
+      "page": 206,
+      "file": "pages/206.qpg",
+      "sha256": "bb18ba53ae3a0a6326a930569341ea7e2514bb72ff06075db9e16ba56d627b95",
+      "glyphs": 1000,
+      "groups": 137
+    },
+    {
+      "page": 207,
+      "file": "pages/207.qpg",
+      "sha256": "471e80798e2fc3ca453b0365b896140233faa83cc12d7ee77d85fc000a64bb8c",
+      "glyphs": 904,
+      "groups": 116
+    },
+    {
+      "page": 208,
+      "file": "pages/208.qpg",
+      "sha256": "e14765d23c93b598fbb04157d9c4e1e4af215fff1d34c875ce4d8b2576b916ce",
+      "glyphs": 1047,
+      "groups": 137
+    },
+    {
+      "page": 209,
+      "file": "pages/209.qpg",
+      "sha256": "5733e82bc1e4caf5a6363093f9808caed3dd2040b7e6b25c0d1a6a092f6775ab",
+      "glyphs": 1078,
+      "groups": 131
+    },
+    {
+      "page": 210,
+      "file": "pages/210.qpg",
+      "sha256": "a8088e63670e3311588bbb96d6956525f8d1eb17740392df65d1fc5f0fb61db6",
+      "glyphs": 1007,
+      "groups": 140
+    },
+    {
+      "page": 211,
+      "file": "pages/211.qpg",
+      "sha256": "2f3ebd69c0827fe6215c1cf59653b814e2800330c392daeb2e1d6378e18df094",
+      "glyphs": 1167,
+      "groups": 147
+    },
+    {
+      "page": 212,
+      "file": "pages/212.qpg",
+      "sha256": "39ffe4013bee80b21fd730b0cf4cdf64f8d5017d4e5e090775eb671096e70c9a",
+      "glyphs": 1144,
+      "groups": 141
+    },
+    {
+      "page": 213,
+      "file": "pages/213.qpg",
+      "sha256": "1f74976c724f7f74075f2384004e1656d40137201a297dba53e250c5e1d02710",
+      "glyphs": 1170,
+      "groups": 164
+    },
+    {
+      "page": 214,
+      "file": "pages/214.qpg",
+      "sha256": "21d1e626481082514d57feb81c8f12afe5626cabbb9dc17745697fc8ffc5ac54",
+      "glyphs": 1136,
+      "groups": 155
+    },
+    {
+      "page": 215,
+      "file": "pages/215.qpg",
+      "sha256": "3e0e2340550a68e76326adfcdafcc7e8b024978e4fd4589503a7d081c9154934",
+      "glyphs": 1051,
+      "groups": 155
+    },
+    {
+      "page": 216,
+      "file": "pages/216.qpg",
+      "sha256": "02d222d27f96d840753bf8200cbb7a17796990bc08beeccc71e45dcc45678756",
+      "glyphs": 931,
+      "groups": 135
+    },
+    {
+      "page": 217,
+      "file": "pages/217.qpg",
+      "sha256": "1204772f5ce704b810cf10a186814411351422ed083fff9850963d29b04d6cd2",
+      "glyphs": 1177,
+      "groups": 148
+    },
+    {
+      "page": 218,
+      "file": "pages/218.qpg",
+      "sha256": "1d175eab3e26ef73ce2eb6e80e2a6134ab959f223191c4ff589c89f243b406f8",
+      "glyphs": 1149,
+      "groups": 144
+    },
+    {
+      "page": 219,
+      "file": "pages/219.qpg",
+      "sha256": "d01cf708497af5aea3066c7fbee61491d4c9f65efe7e5f731d6aec66f0683240",
+      "glyphs": 1104,
+      "groups": 141
+    },
+    {
+      "page": 220,
+      "file": "pages/220.qpg",
+      "sha256": "5dfd2224211b631d0c17b36d6dc98bd70597abda123bb98a62821855031153e2",
+      "glyphs": 1081,
+      "groups": 149
+    },
+    {
+      "page": 221,
+      "file": "pages/221.qpg",
+      "sha256": "75f443be9a38448e31f6cb7b396b62044780ca18763a205bf1e873b6f52d6069",
+      "glyphs": 1038,
+      "groups": 139
+    },
+    {
+      "page": 222,
+      "file": "pages/222.qpg",
+      "sha256": "775bc5889bb0320b26cbb7b166f6b3991b885bdc3bc1784b14af485a57e2312b",
+      "glyphs": 1025,
+      "groups": 138
+    },
+    {
+      "page": 223,
+      "file": "pages/223.qpg",
+      "sha256": "a4c89f5aa066e6cbf6ddcfa12833b3c3e5a5150b0d80357b1c7f305bf47ff743",
+      "glyphs": 1072,
+      "groups": 141
+    },
+    {
+      "page": 224,
+      "file": "pages/224.qpg",
+      "sha256": "c74db825e1389df8e5e0cb1824939a378ab5021ad767ddfc9cfa552441dc842a",
+      "glyphs": 1090,
+      "groups": 140
+    },
+    {
+      "page": 225,
+      "file": "pages/225.qpg",
+      "sha256": "a98d0e5af75eb2611ba0cab31701b5082e188ba917ca3b01ebd6115def482437",
+      "glyphs": 1093,
+      "groups": 146
+    },
+    {
+      "page": 226,
+      "file": "pages/226.qpg",
+      "sha256": "d531a83153bf5d474b2fdb1df7d25b0acfbc51afe987d629dd18f5c587594a9b",
+      "glyphs": 1094,
+      "groups": 149
+    },
+    {
+      "page": 227,
+      "file": "pages/227.qpg",
+      "sha256": "94d9e8bd52d3934c96c7d16771a2a1f6e17cbbfd267810e82eff1e688463dffa",
+      "glyphs": 1062,
+      "groups": 144
+    },
+    {
+      "page": 228,
+      "file": "pages/228.qpg",
+      "sha256": "002cfc57ab2eaa7ec6a06a6345d017db76a4c18ac0e561926dd682703148c8c3",
+      "glyphs": 1202,
+      "groups": 163
+    },
+    {
+      "page": 229,
+      "file": "pages/229.qpg",
+      "sha256": "e80880f629ca0ead460dd90b6af8001d69e8a0305d7cf9d7c9afe3eae2bcdd62",
+      "glyphs": 1074,
+      "groups": 134
+    },
+    {
+      "page": 230,
+      "file": "pages/230.qpg",
+      "sha256": "1ca55a0fc88ad675b626d9087974957914b9f34d863f44874759d80c28c6af27",
+      "glyphs": 1167,
+      "groups": 157
+    },
+    {
+      "page": 231,
+      "file": "pages/231.qpg",
+      "sha256": "71a42db593c0273d1fcd14770f03d34a7123052bf6b647a8c4e3d08d06d891af",
+      "glyphs": 1021,
+      "groups": 133
+    },
+    {
+      "page": 232,
+      "file": "pages/232.qpg",
+      "sha256": "e43667c2144c76d4c3eb9f4e7dfe82ee4a1d16b53402fdfa60c3e2d573e6af8b",
+      "glyphs": 1053,
+      "groups": 132
+    },
+    {
+      "page": 233,
+      "file": "pages/233.qpg",
+      "sha256": "21fb67581ce9eb3f071646cae52dfb7c73d6dc7ce772ec67e06fc18adbf2ec35",
+      "glyphs": 1108,
+      "groups": 145
+    },
+    {
+      "page": 234,
+      "file": "pages/234.qpg",
+      "sha256": "294bd814715c7e03002bbe0ec37e9646f21cc733d898bb5520473e3dad3791b6",
+      "glyphs": 1063,
+      "groups": 138
+    },
+    {
+      "page": 235,
+      "file": "pages/235.qpg",
+      "sha256": "fa4c88f5d4e73937ff2981e3b6cfc5dc91ce3c036a2fd215160430c4a9e0baba",
+      "glyphs": 1021,
+      "groups": 132
+    },
+    {
+      "page": 236,
+      "file": "pages/236.qpg",
+      "sha256": "1ce680eaafe23b7dfc66f841913abb1f74779bd41d9d9274092e5759dad72a67",
+      "glyphs": 1057,
+      "groups": 144
+    },
+    {
+      "page": 237,
+      "file": "pages/237.qpg",
+      "sha256": "12ed9ef8d6e02d03548eddd05efc9cf93d1d756968fb9e8eeb60b8a218e31893",
+      "glyphs": 1095,
+      "groups": 127
+    },
+    {
+      "page": 238,
+      "file": "pages/238.qpg",
+      "sha256": "7bb127c41c819c541aa845ddeed7a8f3ec7ccd4e406d75ea1eb06a99945ab03f",
+      "glyphs": 1046,
+      "groups": 138
+    },
+    {
+      "page": 239,
+      "file": "pages/239.qpg",
+      "sha256": "9a02ad009db13d33539bc94c5d1652f40ad88a5510822c7a0b3a34c92a58f0f8",
+      "glyphs": 1166,
+      "groups": 151
+    },
+    {
+      "page": 240,
+      "file": "pages/240.qpg",
+      "sha256": "475f4da1bde01be4b6b1bf127c39004bdb10d919ef10a200eac15dadce5b173c",
+      "glyphs": 1019,
+      "groups": 134
+    },
+    {
+      "page": 241,
+      "file": "pages/241.qpg",
+      "sha256": "c4e2d1111f64af29eb575a63b37f62f0ba0d385f40cf77e737db15371e540c2d",
+      "glyphs": 1125,
+      "groups": 152
+    },
+    {
+      "page": 242,
+      "file": "pages/242.qpg",
+      "sha256": "919b3a530c2e4fe9a2241da83c890e846a5a80b6ada555840e6ffba01d534ca5",
+      "glyphs": 1119,
+      "groups": 144
+    },
+    {
+      "page": 243,
+      "file": "pages/243.qpg",
+      "sha256": "eebfc1def78d9e911f1200668eb8dd036e7d5486781752a5b2b93a2506ec6b37",
+      "glyphs": 1045,
+      "groups": 144
+    },
+    {
+      "page": 244,
+      "file": "pages/244.qpg",
+      "sha256": "c5b4179169f82baa51af5169900320e980cf031ca0a5333388a74775d78de054",
+      "glyphs": 1011,
+      "groups": 140
+    },
+    {
+      "page": 245,
+      "file": "pages/245.qpg",
+      "sha256": "3d8a7c251c11e5afdc43f825b2dc80112960761dd2ece9749f190e68c995a756",
+      "glyphs": 1000,
+      "groups": 141
+    },
+    {
+      "page": 246,
+      "file": "pages/246.qpg",
+      "sha256": "96d77b9d8edc02b788d96389049a516219086fb3459111f60a3bb5ce48455940",
+      "glyphs": 967,
+      "groups": 131
+    },
+    {
+      "page": 247,
+      "file": "pages/247.qpg",
+      "sha256": "25c1a0daa381114e471fd4e7711ee64c91b828d6e49379478856d16f0cc59fbd",
+      "glyphs": 1103,
+      "groups": 144
+    },
+    {
+      "page": 248,
+      "file": "pages/248.qpg",
+      "sha256": "86737f0f0235202170f3b660d703f954b68bed3280501829a96e83e8f6466177",
+      "glyphs": 1053,
+      "groups": 136
+    },
+    {
+      "page": 249,
+      "file": "pages/249.qpg",
+      "sha256": "0599877b00fc76db5175be22e8aa7803634ffe44070f9037d387abd11185504d",
+      "glyphs": 1025,
+      "groups": 128
+    },
+    {
+      "page": 250,
+      "file": "pages/250.qpg",
+      "sha256": "0485bfdb159a667ee20c441e25576d0f93c67196a8eb855ef601226f94d5f8cf",
+      "glyphs": 1038,
+      "groups": 137
+    },
+    {
+      "page": 251,
+      "file": "pages/251.qpg",
+      "sha256": "868637cff7e4c34d0b594b61f2ff63d9821adb07e8101990f05c206632097775",
+      "glyphs": 1225,
+      "groups": 157
+    },
+    {
+      "page": 252,
+      "file": "pages/252.qpg",
+      "sha256": "509f9c9c51acf2316a7391b59ca721329f070705c91dadfad3e6489afb17bb0f",
+      "glyphs": 1221,
+      "groups": 157
+    },
+    {
+      "page": 253,
+      "file": "pages/253.qpg",
+      "sha256": "525f17d79e46fa5aeff921768429398a6f17398511bb1fe8e7c7498ddb88f772",
+      "glyphs": 1125,
+      "groups": 159
+    },
+    {
+      "page": 254,
+      "file": "pages/254.qpg",
+      "sha256": "e19062d0b414568d9966796a33d96dd5a0d366870e2154421a0a72580f3f7a6f",
+      "glyphs": 1115,
+      "groups": 145
+    },
+    {
+      "page": 255,
+      "file": "pages/255.qpg",
+      "sha256": "992a21ae3d4165d511d68c2c3d7453922a05f572e122f95bedd137e85b220c2a",
+      "glyphs": 870,
+      "groups": 116
+    },
+    {
+      "page": 256,
+      "file": "pages/256.qpg",
+      "sha256": "d6f09cbf31e0f0d5da5fb36a26b0742ebb367401d37ba70d77ccd1dc9a125b5b",
+      "glyphs": 983,
+      "groups": 127
+    },
+    {
+      "page": 257,
+      "file": "pages/257.qpg",
+      "sha256": "383cd1040973585a656b088d09188cb403798b5229e839c0f28da65639e96117",
+      "glyphs": 1008,
+      "groups": 130
+    },
+    {
+      "page": 258,
+      "file": "pages/258.qpg",
+      "sha256": "aef41bbe36ef7ba89ce995a5e757cf70e4dcea699e46cd3f26f8652d2a64e43a",
+      "glyphs": 1010,
+      "groups": 129
+    },
+    {
+      "page": 259,
+      "file": "pages/259.qpg",
+      "sha256": "ae6eb5395deef1515a38325caa0929a0a3f077bc2533db4a01ad8f39a361dd80",
+      "glyphs": 1034,
+      "groups": 135
+    },
+    {
+      "page": 260,
+      "file": "pages/260.qpg",
+      "sha256": "b286da812d64953a1c149f1c05abae26be1b71acc4e12e36ca71162436eda05d",
+      "glyphs": 1035,
+      "groups": 137
+    },
+    {
+      "page": 261,
+      "file": "pages/261.qpg",
+      "sha256": "59d9595e83fb757ea19c33b76f5c6541a8ec76cb4d9bbfa557e6c97d0846fea7",
+      "glyphs": 998,
+      "groups": 124
+    },
+    {
+      "page": 262,
+      "file": "pages/262.qpg",
+      "sha256": "757a28c419d234f0ec18fc267d127312d730e8ce763a2909e48b4e2ef2dccdd9",
+      "glyphs": 995,
+      "groups": 135
+    },
+    {
+      "page": 263,
+      "file": "pages/263.qpg",
+      "sha256": "3ff0005cdc134d04995da799492677682099ae8d0210e455d9eabc0062c9fe45",
+      "glyphs": 1102,
+      "groups": 143
+    },
+    {
+      "page": 264,
+      "file": "pages/264.qpg",
+      "sha256": "55df047a5e7b46a58663e9271cb1feaee8eb74a79d548cc36972a7a517eb96ee",
+      "glyphs": 1046,
+      "groups": 147
+    },
+    {
+      "page": 265,
+      "file": "pages/265.qpg",
+      "sha256": "314d6cfc2ea933052afb273c959b607119d121669250c2883a1b2bd41e523c05",
+      "glyphs": 1075,
+      "groups": 144
+    },
+    {
+      "page": 266,
+      "file": "pages/266.qpg",
+      "sha256": "ea86f9a788b083b3a49e0accdbfe607442ec853ed6654de829f567d440795710",
+      "glyphs": 1144,
+      "groups": 138
+    },
+    {
+      "page": 267,
+      "file": "pages/267.qpg",
+      "sha256": "84ef7af054fca8bbdf97d741a29bffe16cbea3f5b0c5d93afd4c0e19db8bd450",
+      "glyphs": 965,
+      "groups": 127
+    },
+    {
+      "page": 268,
+      "file": "pages/268.qpg",
+      "sha256": "e8865dd4d4d1b6aa2e7864c74a45ed873b2307c836061de9245639f7e80fa360",
+      "glyphs": 949,
+      "groups": 119
+    },
+    {
+      "page": 269,
+      "file": "pages/269.qpg",
+      "sha256": "e249fc6bad85b1fe8cfee8ffe88efce181d77caaf0ce57340113794e32555654",
+      "glyphs": 1009,
+      "groups": 137
+    },
+    {
+      "page": 270,
+      "file": "pages/270.qpg",
+      "sha256": "8e3266fc5336577614c05850a990d8d964b814f9a94f7d0a488ba67898cbd425",
+      "glyphs": 1127,
+      "groups": 137
+    },
+    {
+      "page": 271,
+      "file": "pages/271.qpg",
+      "sha256": "3bcb65cf2576dcd9e8293c36231c623d29e02ccd4c4ce3ebc95473c24c284b03",
+      "glyphs": 1035,
+      "groups": 146
+    },
+    {
+      "page": 272,
+      "file": "pages/272.qpg",
+      "sha256": "14bf5f61b1f2020da5d272789b278239b4ea85096dca26d3aaa469c5118447e6",
+      "glyphs": 1123,
+      "groups": 154
+    },
+    {
+      "page": 273,
+      "file": "pages/273.qpg",
+      "sha256": "89b7fec509b9257e08a99a161c7da9e506709644591d6cfcdd9534ec0cdccd46",
+      "glyphs": 1148,
+      "groups": 144
+    },
+    {
+      "page": 274,
+      "file": "pages/274.qpg",
+      "sha256": "d54c56c1e4607b6c78fcd53fdb3317100be6ffa0cec1ac79dbae603dae377349",
+      "glyphs": 1158,
+      "groups": 154
+    },
+    {
+      "page": 275,
+      "file": "pages/275.qpg",
+      "sha256": "b29ff322dcc45a51b2feb1131a1f79c19874839142825e2c5b8b7e1d841376aa",
+      "glyphs": 977,
+      "groups": 141
+    },
+    {
+      "page": 276,
+      "file": "pages/276.qpg",
+      "sha256": "7876c490798fcaf65f56dbccf25c97ea16e0fcd7feb476d792742dcec0319b49",
+      "glyphs": 1000,
+      "groups": 122
+    },
+    {
+      "page": 277,
+      "file": "pages/277.qpg",
+      "sha256": "354fbfb8e6495bae8d8efe8cacfb1f15dfe6fcd1609877a2833a321d46ea158b",
+      "glyphs": 1011,
+      "groups": 127
+    },
+    {
+      "page": 278,
+      "file": "pages/278.qpg",
+      "sha256": "d57edc257772e628fb564097e10726a7a81162f48e870a130ee3fb4e367c15ef",
+      "glyphs": 1017,
+      "groups": 135
+    },
+    {
+      "page": 279,
+      "file": "pages/279.qpg",
+      "sha256": "11768bcd262cb4add25b55ad3b7d7f25a5fab38b4f748cfd6e4add3d83ba2d0a",
+      "glyphs": 909,
+      "groups": 120
+    },
+    {
+      "page": 280,
+      "file": "pages/280.qpg",
+      "sha256": "70e77f5c2d0b83e3df6a112dae09e45dd25f705309bf7e1d3f297c29738894b9",
+      "glyphs": 990,
+      "groups": 131
+    },
+    {
+      "page": 281,
+      "file": "pages/281.qpg",
+      "sha256": "5ce2578e3ab1ed0a2c99e58a73f1c493c5a4a825e32791ec9904115093d7dbf2",
+      "glyphs": 1064,
+      "groups": 138
+    },
+    {
+      "page": 282,
+      "file": "pages/282.qpg",
+      "sha256": "a987e12ab0fb1f41bbaf3c9308f7c0f2fd909210ea0bffd61196ff34dd0e9308",
+      "glyphs": 989,
+      "groups": 122
+    },
+    {
+      "page": 283,
+      "file": "pages/283.qpg",
+      "sha256": "f27c17edc08efac35ab8fe0251c1886318f885078c4497b160e02e35574062bb",
+      "glyphs": 1209,
+      "groups": 143
+    },
+    {
+      "page": 284,
+      "file": "pages/284.qpg",
+      "sha256": "d92ae122b5f20e1296ca7a1cfdeda1c366fe19c462d09b55eab6096537910af4",
+      "glyphs": 1722,
+      "groups": 229
+    },
+    {
+      "page": 285,
+      "file": "pages/285.qpg",
+      "sha256": "edeae581466525c6635d4acbddbbed059b569f7a5dd60a9dec87d287e3e2ef75",
+      "glyphs": 498,
+      "groups": 69
+    },
+    {
+      "page": 286,
+      "file": "pages/286.qpg",
+      "sha256": "231be95bfae590f6b43efc227eab0936d35811b8c28b8ca206f7cb1cc0ee8363",
+      "glyphs": 1226,
+      "groups": 159
+    },
+    {
+      "page": 287,
+      "file": "pages/287.qpg",
+      "sha256": "e90300b002b4510ba08cdbe8ed07e48bdfe86578276a85621f30930c7cbfe8ae",
+      "glyphs": 1090,
+      "groups": 140
+    },
+    {
+      "page": 288,
+      "file": "pages/288.qpg",
+      "sha256": "a8ba134b385cf39c54e73cbbc024209c196f557e2a74efd8d880a49fd6ee0f16",
+      "glyphs": 1053,
+      "groups": 133
+    },
+    {
+      "page": 289,
+      "file": "pages/289.qpg",
+      "sha256": "133f7f239dd4c4d40702228e59eaabf5de40494daedb45cd2eb16c7e414a2be9",
+      "glyphs": 1081,
+      "groups": 141
+    },
+    {
+      "page": 290,
+      "file": "pages/290.qpg",
+      "sha256": "3856003e36eee3a3831f8c801963aa00f3f5693464b998f13b143ed23d567437",
+      "glyphs": 1071,
+      "groups": 147
+    },
+    {
+      "page": 291,
+      "file": "pages/291.qpg",
+      "sha256": "ca074144fa9aa4d674a56d3e690efc17299aa4e633e61fc786cf1836ced657d4",
+      "glyphs": 1064,
+      "groups": 150
+    },
+    {
+      "page": 292,
+      "file": "pages/292.qpg",
+      "sha256": "2b875899d9a7ad24a2751b6763835773aa23c8fa6f63b145ae819d8c21cfd917",
+      "glyphs": 1124,
+      "groups": 141
+    },
+    {
+      "page": 293,
+      "file": "pages/293.qpg",
+      "sha256": "fb19a83646fbfe40137d5ea7ca8c7c980574cdd2891ba24cc60af8f6c390d6fa",
+      "glyphs": 1097,
+      "groups": 147
+    },
+    {
+      "page": 294,
+      "file": "pages/294.qpg",
+      "sha256": "1d2a40bbdac921efd876cb2851cc1a40ef7361a91c34e2b1bd89c80c83ad81d9",
+      "glyphs": 1067,
+      "groups": 144
+    },
+    {
+      "page": 295,
+      "file": "pages/295.qpg",
+      "sha256": "1fa2cb98efadb1858a1dc91a6fcfaa8b0d258430c87aa59739a6c51635b59e02",
+      "glyphs": 1052,
+      "groups": 131
+    },
+    {
+      "page": 296,
+      "file": "pages/296.qpg",
+      "sha256": "3885eb3328e541cc3f7886760ceecfbed7e9351a861c94f6585f5a1ca2d131d6",
+      "glyphs": 1048,
+      "groups": 140
+    },
+    {
+      "page": 297,
+      "file": "pages/297.qpg",
+      "sha256": "1d9d4312044d0f815d5114181d39e3948d6d66c91c206b47622fef4622a8329d",
+      "glyphs": 1154,
+      "groups": 144
+    },
+    {
+      "page": 298,
+      "file": "pages/298.qpg",
+      "sha256": "1385f27d3048499223c116333602c8d899172bd8dc17b134c07491690d778250",
+      "glyphs": 1140,
+      "groups": 164
+    },
+    {
+      "page": 299,
+      "file": "pages/299.qpg",
+      "sha256": "b5b0fa561156f72fbb38b7f4d3941ee23813778f75f068372ee98eefcdc1af0e",
+      "glyphs": 1130,
+      "groups": 137
+    },
+    {
+      "page": 300,
+      "file": "pages/300.qpg",
+      "sha256": "1cbed83dfca2151287a01277761d28bb7a984a811508b54694c93b13a60bd1cf",
+      "glyphs": 1103,
+      "groups": 141
+    },
+    {
+      "page": 301,
+      "file": "pages/301.qpg",
+      "sha256": "cdb6bfe3e2d8df23a7f97d9b8401b3df07cd5234186ee203914d2fe1a50f959d",
+      "glyphs": 1119,
+      "groups": 161
+    },
+    {
+      "page": 302,
+      "file": "pages/302.qpg",
+      "sha256": "2bb441f330e7c6a2a1b393c0769601083a571b4b77858d1e52de5db4c5e98095",
+      "glyphs": 1108,
+      "groups": 147
+    },
+    {
+      "page": 303,
+      "file": "pages/303.qpg",
+      "sha256": "d86e74425bab15052849c61f207cb45364c27c804f5496ec9de32790437f098d",
+      "glyphs": 1219,
+      "groups": 171
+    },
+    {
+      "page": 304,
+      "file": "pages/304.qpg",
+      "sha256": "2974be9ab42a6e8b9bf6245e26098ec17e7e5a95a9c15358e20bc052c4c179f4",
+      "glyphs": 1293,
+      "groups": 162
+    },
+    {
+      "page": 305,
+      "file": "pages/305.qpg",
+      "sha256": "478872c14f9b178f4165fe76aaf363f83413dcd5c537557ba8b3c7a19ceb6085",
+      "glyphs": 902,
+      "groups": 131
+    },
+    {
+      "page": 306,
+      "file": "pages/306.qpg",
+      "sha256": "52d09e1fc53dfbd73433ba5622a8d344230feb6cead10a45fd37c8080c3c0c0d",
+      "glyphs": 1051,
+      "groups": 143
+    },
+    {
+      "page": 307,
+      "file": "pages/307.qpg",
+      "sha256": "52e4d012f2a6f18e332f1ac1b93f47a25930b9e4ed103661c62e4b08c11e743d",
+      "glyphs": 1095,
+      "groups": 141
+    },
+    {
+      "page": 308,
+      "file": "pages/308.qpg",
+      "sha256": "e3be432e96cac0ffd53c7e097de107cc352302d84025d74c8f92aed4b304138f",
+      "glyphs": 1134,
+      "groups": 154
+    },
+    {
+      "page": 309,
+      "file": "pages/309.qpg",
+      "sha256": "e12c41d216e56cb2f0f265ac47a708c762bd62ded80ba11d008eb84862700bd1",
+      "glyphs": 1212,
+      "groups": 160
+    },
+    {
+      "page": 310,
+      "file": "pages/310.qpg",
+      "sha256": "4247ebeaf416c461ceacc46f74617ff57cb0044cb99487a31423656cdecc9ed7",
+      "glyphs": 1106,
+      "groups": 147
+    },
+    {
+      "page": 311,
+      "file": "pages/311.qpg",
+      "sha256": "e3fedc7e3aa26b635e3bcc1df7befaa2f8252cb5d232379e1b80c8ac478e4fb0",
+      "glyphs": 1058,
+      "groups": 143
+    },
+    {
+      "page": 312,
+      "file": "pages/312.qpg",
+      "sha256": "c44226817400e3715e3134521fde757b6d2d6cdf51f16badcbd20c3c33c577a9",
+      "glyphs": 1037,
+      "groups": 136
+    },
+    {
+      "page": 313,
+      "file": "pages/313.qpg",
+      "sha256": "dda027fcda03899d650f20c3f725ceae8db88083cff032655cd0b57dd98e5a4f",
+      "glyphs": 1135,
+      "groups": 160
+    },
+    {
+      "page": 314,
+      "file": "pages/314.qpg",
+      "sha256": "130d2e9cc99f291ff5c45574982029592bbdf2f36cda251a39b2bdb2f72824bb",
+      "glyphs": 1216,
+      "groups": 165
+    },
+    {
+      "page": 315,
+      "file": "pages/315.qpg",
+      "sha256": "4d5e169614c8242b2d8ad58d5d156559bd2aafc40dd0c2a3dc6d6ec18ebea472",
+      "glyphs": 1151,
+      "groups": 145
+    },
+    {
+      "page": 316,
+      "file": "pages/316.qpg",
+      "sha256": "9f6d9f85e07f8c12843fd5680c578232d7fd44f7e79c7b8d968e47060e5676cc",
+      "glyphs": 1263,
+      "groups": 165
+    },
+    {
+      "page": 317,
+      "file": "pages/317.qpg",
+      "sha256": "9324f1a6da81e9d21333aef8c770470f2d64d1a1e34b0c553f12973e7a6fcce6",
+      "glyphs": 1153,
+      "groups": 146
+    },
+    {
+      "page": 318,
+      "file": "pages/318.qpg",
+      "sha256": "cbe4d31af8fe197dfd975e5fa8f2c7509bd803b7c6948f59fe7f5134f4c3bb59",
+      "glyphs": 1049,
+      "groups": 149
+    },
+    {
+      "page": 319,
+      "file": "pages/319.qpg",
+      "sha256": "1f06ff8e98cb2a499fe80a2fbfca08b7730914ed0a2d47d1578c4a81c81e36d3",
+      "glyphs": 1104,
+      "groups": 156
+    },
+    {
+      "page": 320,
+      "file": "pages/320.qpg",
+      "sha256": "92e6c01c051a7c3b87e38722aff81766ca20272a160c851a2169f9f98c54d010",
+      "glyphs": 1094,
+      "groups": 144
+    },
+    {
+      "page": 321,
+      "file": "pages/321.qpg",
+      "sha256": "d9aabb8a215ff31b092d49326829b953494735d1bdb003de288cc6f85b024b26",
+      "glyphs": 1219,
+      "groups": 143
+    },
+    {
+      "page": 322,
+      "file": "pages/322.qpg",
+      "sha256": "46a0c307c3c7f64e05186cc069e08d453f15a3d350ce38c8e749cd835e88293a",
+      "glyphs": 951,
+      "groups": 124
+    },
+    {
+      "page": 323,
+      "file": "pages/323.qpg",
+      "sha256": "7fa21adddee6df21eb0ca2077add9545436ef3902434bb43bdd17778aa795418",
+      "glyphs": 1115,
+      "groups": 151
+    },
+    {
+      "page": 324,
+      "file": "pages/324.qpg",
+      "sha256": "e22f072f2273e814a12144f7b97572b12a308210117d94b4c508150aee6eca1f",
+      "glyphs": 1063,
+      "groups": 133
+    },
+    {
+      "page": 325,
+      "file": "pages/325.qpg",
+      "sha256": "71d3151e3995c6b69799c4669d58e30a4d9fa88445363790973b037fa6d3c2a0",
+      "glyphs": 950,
+      "groups": 125
+    },
+    {
+      "page": 326,
+      "file": "pages/326.qpg",
+      "sha256": "421fef328a36b3fa4ce99904571efd232a56be56226feef8004cc6540e0f8a8b",
+      "glyphs": 1067,
+      "groups": 137
+    },
+    {
+      "page": 327,
+      "file": "pages/327.qpg",
+      "sha256": "c03d734309ce340c2657ae5453cf58d0b0ab9e5b67f76dd1df0d192b586eef7e",
+      "glyphs": 1026,
+      "groups": 131
+    },
+    {
+      "page": 328,
+      "file": "pages/328.qpg",
+      "sha256": "1ef62c2d939b3ed3eb155d01c990076836576083a13a32acf07b29f2d63b5dd8",
+      "glyphs": 1054,
+      "groups": 120
+    },
+    {
+      "page": 329,
+      "file": "pages/329.qpg",
+      "sha256": "a122725e46e71b2fe30e5339438f870ea412e6e6b86fd8586159631dba48b042",
+      "glyphs": 957,
+      "groups": 122
+    },
+    {
+      "page": 330,
+      "file": "pages/330.qpg",
+      "sha256": "e0f6cdbcf215f630b923899b1604155bfb8d79bdaebb75f83e12a8d6da0e850a",
+      "glyphs": 888,
+      "groups": 120
+    },
+    {
+      "page": 331,
+      "file": "pages/331.qpg",
+      "sha256": "d63dea7ebfce75746d918d961435ef01c5d5571216be58042f6263a78c5eb22e",
+      "glyphs": 920,
+      "groups": 120
+    },
+    {
+      "page": 332,
+      "file": "pages/332.qpg",
+      "sha256": "aa3fe123de9e372ce07b9775b3b2b96eb0e602be7f3e09a5f9690e445f3820bd",
+      "glyphs": 970,
+      "groups": 136
+    },
+    {
+      "page": 333,
+      "file": "pages/333.qpg",
+      "sha256": "ac56932ba650987ea03864bf409dd961ea76aac090ab1cd687ac810404ffc240",
+      "glyphs": 1106,
+      "groups": 159
+    },
+    {
+      "page": 334,
+      "file": "pages/334.qpg",
+      "sha256": "3ba9b10975f9a5946f58d81de0a405958170f193773fcdefdf427bbb3ce7b58e",
+      "glyphs": 1017,
+      "groups": 137
+    },
+    {
+      "page": 335,
+      "file": "pages/335.qpg",
+      "sha256": "c18775188dfa2999cb553c9c710181bedc1c3129f02472856ab81121dc07fc9a",
+      "glyphs": 974,
+      "groups": 122
+    },
+    {
+      "page": 336,
+      "file": "pages/336.qpg",
+      "sha256": "3485a46e2c0aa70f7fabf85ccd089fd78ba0d90edfc0f822e41ab8617df6e4b4",
+      "glyphs": 1111,
+      "groups": 142
+    },
+    {
+      "page": 337,
+      "file": "pages/337.qpg",
+      "sha256": "95c13a3edb23f5ce879b5acedc93eefc261904824dd01430e2e194087637e45a",
+      "glyphs": 1011,
+      "groups": 129
+    },
+    {
+      "page": 338,
+      "file": "pages/338.qpg",
+      "sha256": "2b72f89e9b10e7d07afb7e65fe8aadc6541f149f2eecf5353dcbd6fd55c662c8",
+      "glyphs": 1058,
+      "groups": 135
+    },
+    {
+      "page": 339,
+      "file": "pages/339.qpg",
+      "sha256": "288a729a1fde38eade9072cbd2c28f32d529c2739542a1bd373e402d76feeaa4",
+      "glyphs": 900,
+      "groups": 129
+    },
+    {
+      "page": 340,
+      "file": "pages/340.qpg",
+      "sha256": "dff4611c946d0479fb43dad82a5edc03972ae7aa2e9ba88895834db7b2b5f1e1",
+      "glyphs": 1018,
+      "groups": 141
+    },
+    {
+      "page": 341,
+      "file": "pages/341.qpg",
+      "sha256": "7e4159925e47c1edaa6b991e906b69895a17cf295b61c16ccb0958de473f0fb4",
+      "glyphs": 952,
+      "groups": 118
+    },
+    {
+      "page": 342,
+      "file": "pages/342.qpg",
+      "sha256": "50c94082c6dd3f6b9abd693a5fa54b3aa9e0607169f39f31d38fadeefee313a3",
+      "glyphs": 1047,
+      "groups": 133
+    },
+    {
+      "page": 343,
+      "file": "pages/343.qpg",
+      "sha256": "31ed8c21f5840eb3c0b7dfecba0e05ea92120921dc8ac3ed269963e502521d8c",
+      "glyphs": 1149,
+      "groups": 156
+    },
+    {
+      "page": 344,
+      "file": "pages/344.qpg",
+      "sha256": "071aba8aa80d2b99ad48a44c8994a9f34718ac6591798e747878a9fe87e28e1f",
+      "glyphs": 1182,
+      "groups": 159
+    },
+    {
+      "page": 345,
+      "file": "pages/345.qpg",
+      "sha256": "49003f79bf3f96dd49f601c23ce88ddc0fe7ef0efd656f69e01650caaaed9beb",
+      "glyphs": 1198,
+      "groups": 149
+    },
+    {
+      "page": 346,
+      "file": "pages/346.qpg",
+      "sha256": "142acb5722708548607ac274f9a8fe9322be23f6e898f227e01d73c0743f5d75",
+      "glyphs": 1165,
+      "groups": 146
+    },
+    {
+      "page": 347,
+      "file": "pages/347.qpg",
+      "sha256": "1c352f61d86b223d7ca1ad1d4e333ff02ec96c80cd30c3bc0e30044a324d2e4c",
+      "glyphs": 1032,
+      "groups": 147
+    },
+    {
+      "page": 348,
+      "file": "pages/348.qpg",
+      "sha256": "e141a12e240db63ef205b4384fb6751d563cdee3852ba9397bca68377ab27311",
+      "glyphs": 1062,
+      "groups": 146
+    },
+    {
+      "page": 349,
+      "file": "pages/349.qpg",
+      "sha256": "05f0d54e75a26b8c713d138cdf6af5794b4d039a048a6ec2331b6c9b627a4d5e",
+      "glyphs": 1050,
+      "groups": 139
+    },
+    {
+      "page": 350,
+      "file": "pages/350.qpg",
+      "sha256": "a8f83a0aeb9d665eaaa08f849142c4d90371df48752502b78bfda9de577afbe8",
+      "glyphs": 1208,
+      "groups": 158
+    },
+    {
+      "page": 351,
+      "file": "pages/351.qpg",
+      "sha256": "94333536e41136473f022916d6f4920aa1f4cbfd6815069884879ec8168739b1",
+      "glyphs": 1155,
+      "groups": 150
+    },
+    {
+      "page": 352,
+      "file": "pages/352.qpg",
+      "sha256": "b7385ab94940a1d46fe337536f7b4753de1af27d2f1fcbffb51afde6f8f0e470",
+      "glyphs": 1178,
+      "groups": 133
+    },
+    {
+      "page": 353,
+      "file": "pages/353.qpg",
+      "sha256": "828958126d8a8f6da850ba22c6bcd6fa3bb1cf5eeb5ff217d37992a64225de1e",
+      "glyphs": 1087,
+      "groups": 135
+    },
+    {
+      "page": 354,
+      "file": "pages/354.qpg",
+      "sha256": "1e1bb500244f4f2b33bf5cad6b6fac453ce2211bea8b07a4394b013da71d4736",
+      "glyphs": 1159,
+      "groups": 140
+    },
+    {
+      "page": 355,
+      "file": "pages/355.qpg",
+      "sha256": "0ba52ddd0feb465d3691da067f52e869de0bea92f2aa0ee32aa248a7766c0402",
+      "glyphs": 1158,
+      "groups": 160
+    },
+    {
+      "page": 356,
+      "file": "pages/356.qpg",
+      "sha256": "8a171e5e2b82feaab1cc95a23d579075fac9632b12e77a4d55a62d3389186070",
+      "glyphs": 1178,
+      "groups": 152
+    },
+    {
+      "page": 357,
+      "file": "pages/357.qpg",
+      "sha256": "4b0fd7a3c285fc729ad7a30f33547be9036b78a026bd8d49cc214aa2e01d220f",
+      "glyphs": 1129,
+      "groups": 134
+    },
+    {
+      "page": 358,
+      "file": "pages/358.qpg",
+      "sha256": "675b3a97ab08291312ae3ba02943f395e18f292aa2dec194d4e61e0bfb418696",
+      "glyphs": 944,
+      "groups": 121
+    },
+    {
+      "page": 359,
+      "file": "pages/359.qpg",
+      "sha256": "26235eda8112d14ce33d68b3ca7765150be97d7b4c04400b175bb36fa8c05f92",
+      "glyphs": 999,
+      "groups": 125
+    },
+    {
+      "page": 360,
+      "file": "pages/360.qpg",
+      "sha256": "e6ba0d03df1c9a5709bb0d704862680096d777ce7a3539291aec4f56bfd75414",
+      "glyphs": 998,
+      "groups": 135
+    },
+    {
+      "page": 361,
+      "file": "pages/361.qpg",
+      "sha256": "0a135876acea8ca63e50e6106833eb2aa7754ae146266b3e307fc270c72a07d6",
+      "glyphs": 981,
+      "groups": 130
+    },
+    {
+      "page": 362,
+      "file": "pages/362.qpg",
+      "sha256": "b5f04fe49ca4fc6117c1d4d207b853eb6d84bead533b3ec5afcc82b9225475dc",
+      "glyphs": 1124,
+      "groups": 137
+    },
+    {
+      "page": 363,
+      "file": "pages/363.qpg",
+      "sha256": "0f9f01863ea68fba3f18ea0c62fb7a432eaf94377848a29000addd0053e68e66",
+      "glyphs": 1013,
+      "groups": 128
+    },
+    {
+      "page": 364,
+      "file": "pages/364.qpg",
+      "sha256": "e19bfe733d40b8c05c99aa8a81bf34e0d4a991b93857e29893eba7c38b77f63b",
+      "glyphs": 1074,
+      "groups": 147
+    },
+    {
+      "page": 365,
+      "file": "pages/365.qpg",
+      "sha256": "66229d0f86bd2ef0b4d4af29ac62168cdf5aa00320af347095a4b1e2bcf15122",
+      "glyphs": 1070,
+      "groups": 140
+    },
+    {
+      "page": 366,
+      "file": "pages/366.qpg",
+      "sha256": "3701daf630169f0100d96905c9ea94ff7983014d8ee0837f7fecb1f4091c6a3c",
+      "glyphs": 926,
+      "groups": 121
+    },
+    {
+      "page": 367,
+      "file": "pages/367.qpg",
+      "sha256": "f5437c0d3db412627d280ad91eda26a1a573b1114b8bee3a3dd4348e186462d8",
+      "glyphs": 1144,
+      "groups": 159
+    },
+    {
+      "page": 368,
+      "file": "pages/368.qpg",
+      "sha256": "4c159b90dc937495ea819ae935add376ce470902e874e8f44044e49fb056a6af",
+      "glyphs": 1125,
+      "groups": 152
+    },
+    {
+      "page": 369,
+      "file": "pages/369.qpg",
+      "sha256": "3280e44236166a731eff86833b424875ee73fe4f0ff747346a62c3f8a96e547b",
+      "glyphs": 1243,
+      "groups": 156
+    },
+    {
+      "page": 370,
+      "file": "pages/370.qpg",
+      "sha256": "ac2f5d54047ee227e5512237b4596e603e1c335ed0639e0320356983b142df15",
+      "glyphs": 1106,
+      "groups": 150
+    },
+    {
+      "page": 371,
+      "file": "pages/371.qpg",
+      "sha256": "211401e92cf5c581c4603a41bef12b005f68e5b9d491b5852f6d9e493f657197",
+      "glyphs": 1166,
+      "groups": 168
+    },
+    {
+      "page": 372,
+      "file": "pages/372.qpg",
+      "sha256": "796724273fba9adc263ece0ec73280690bec8c7bfaa9950bf73a147bc61fed24",
+      "glyphs": 1176,
+      "groups": 159
+    },
+    {
+      "page": 373,
+      "file": "pages/373.qpg",
+      "sha256": "a0fc81812e2d789672e9debcf88d9cb5e89b5b4ce613c30ad95346c31a0bd389",
+      "glyphs": 1123,
+      "groups": 156
+    },
+    {
+      "page": 374,
+      "file": "pages/374.qpg",
+      "sha256": "526fcbe866e7f2245c520a61c89d46c90e5f3fcf98f3c2c67cb3a66f42b60bc3",
+      "glyphs": 1196,
+      "groups": 162
+    },
+    {
+      "page": 375,
+      "file": "pages/375.qpg",
+      "sha256": "31b5b7eb43b9ae5b9d42a367d48e35441d586a18e6cbcf50577b4091bb7d5d13",
+      "glyphs": 1149,
+      "groups": 152
+    },
+    {
+      "page": 376,
+      "file": "pages/376.qpg",
+      "sha256": "d406c892222f10668e97228361d4bd47a275334956bcbdddfb7656dc47f1fa0e",
+      "glyphs": 1064,
+      "groups": 139
+    },
+    {
+      "page": 377,
+      "file": "pages/377.qpg",
+      "sha256": "6f147ad7a1c3f3ba6d8f2e9fdcdcf7416d655c6da7e646ca67498ffb3077fde0",
+      "glyphs": 1211,
+      "groups": 155
+    },
+    {
+      "page": 378,
+      "file": "pages/378.qpg",
+      "sha256": "79906afb6212086745001a3c4a90ccfde4f7586656c7eaa93c66da515ee6f9f3",
+      "glyphs": 1106,
+      "groups": 139
+    },
+    {
+      "page": 379,
+      "file": "pages/379.qpg",
+      "sha256": "03c8faf2c58f492bd85c2e7898936beb4d3b71476b74819bb06a21f14deb557a",
+      "glyphs": 1109,
+      "groups": 148
+    },
+    {
+      "page": 380,
+      "file": "pages/380.qpg",
+      "sha256": "103163d790f39abc4a468346d7f2256bec2b0770685a6d546d6492e047d26637",
+      "glyphs": 1250,
+      "groups": 167
+    },
+    {
+      "page": 381,
+      "file": "pages/381.qpg",
+      "sha256": "cbd46c651c6f411ebc51ac77d5c361dafb042bafc278d32e8de6cea689b0a182",
+      "glyphs": 987,
+      "groups": 123
+    },
+    {
+      "page": 382,
+      "file": "pages/382.qpg",
+      "sha256": "4f5a444c32fa1667c62a229a84b360f8cf1aa6c1805af7246edd313c9701d2c1",
+      "glyphs": 1001,
+      "groups": 131
+    },
+    {
+      "page": 383,
+      "file": "pages/383.qpg",
+      "sha256": "72e1ee59d9fb1b7d517e1cf5e9c6b1ef03389e43e3a70ca231c7e98a4a7e1b76",
+      "glyphs": 1073,
+      "groups": 155
+    },
+    {
+      "page": 384,
+      "file": "pages/384.qpg",
+      "sha256": "2bbd9ce8cc39ec5c509367b470063e468d5c5d44603d55c19aeab2e5ad348036",
+      "glyphs": 1134,
+      "groups": 152
+    },
+    {
+      "page": 385,
+      "file": "pages/385.qpg",
+      "sha256": "7ba471a17294f878eb7f36b36e8ec6e7903c53ea8dcfea66b0ba92d36eece817",
+      "glyphs": 1018,
+      "groups": 129
+    },
+    {
+      "page": 386,
+      "file": "pages/386.qpg",
+      "sha256": "29c2dcd42872b255e0ed9438e7a9ccfb8f38e31dad6c7d78fc747ca934d64b7d",
+      "glyphs": 1001,
+      "groups": 131
+    },
+    {
+      "page": 387,
+      "file": "pages/387.qpg",
+      "sha256": "41100781b935f56b9f50390273be6e3e1fec5c3ab10262bcc150da31f9c227a8",
+      "glyphs": 1180,
+      "groups": 153
+    },
+    {
+      "page": 388,
+      "file": "pages/388.qpg",
+      "sha256": "ea674155db693f0118f6d975ea0fc93ae07c5521214ac55d66f75bb34d10cbe5",
+      "glyphs": 1045,
+      "groups": 138
+    },
+    {
+      "page": 389,
+      "file": "pages/389.qpg",
+      "sha256": "6a8f802086d64cf200b5989f7f78842293a5d467a8953091efb06098f7c22f00",
+      "glyphs": 1049,
+      "groups": 136
+    },
+    {
+      "page": 390,
+      "file": "pages/390.qpg",
+      "sha256": "4412eea3c80fe4761ca7c689be5c2a2e55a5adb1d803d8c963db0049979babba",
+      "glyphs": 1033,
+      "groups": 125
+    },
+    {
+      "page": 391,
+      "file": "pages/391.qpg",
+      "sha256": "794f572a740dc9629ed593840afe6bd6aa3905a17e79db5b7dfc9330ccb435d2",
+      "glyphs": 1037,
+      "groups": 138
+    },
+    {
+      "page": 392,
+      "file": "pages/392.qpg",
+      "sha256": "12a5c6ff98957df03529a0c8c7972da3ff111dc337e65618b0e024121814fda7",
+      "glyphs": 1111,
+      "groups": 141
+    },
+    {
+      "page": 393,
+      "file": "pages/393.qpg",
+      "sha256": "beee0328a3632cb3d6aa8f83d250345038f3bc690cff9fdb0b590e61f6b2ea20",
+      "glyphs": 1141,
+      "groups": 142
+    },
+    {
+      "page": 394,
+      "file": "pages/394.qpg",
+      "sha256": "7a78dc0ffe3a0d0a508d86e738046a15f58b26abab719992be5d6460271d32bb",
+      "glyphs": 1041,
+      "groups": 139
+    },
+    {
+      "page": 395,
+      "file": "pages/395.qpg",
+      "sha256": "50c94cddafa54540ade5f3d94bfdfcb79d8461e68c0dd5761c956c462da3aaea",
+      "glyphs": 1080,
+      "groups": 144
+    },
+    {
+      "page": 396,
+      "file": "pages/396.qpg",
+      "sha256": "b711f7bcec9e40332bd81da5677afa47c53f3ac6312d3b083beb11d5842e2a5c",
+      "glyphs": 980,
+      "groups": 138
+    },
+    {
+      "page": 397,
+      "file": "pages/397.qpg",
+      "sha256": "7c1d6489e3adf6e9fedecb334e8a39edef3bf0a810032730297227466f1d6a9e",
+      "glyphs": 1074,
+      "groups": 129
+    },
+    {
+      "page": 398,
+      "file": "pages/398.qpg",
+      "sha256": "bb65a6c4d9e72e21e6fc36e31f09fba9a4a7ed7071cdcdf2f96fa231b1e0ad98",
+      "glyphs": 1008,
+      "groups": 136
+    },
+    {
+      "page": 399,
+      "file": "pages/399.qpg",
+      "sha256": "220c5baa3f8f0716922d78c7db62d00e72589bbc379c211b03240c6cd75eb2d8",
+      "glyphs": 985,
+      "groups": 128
+    },
+    {
+      "page": 400,
+      "file": "pages/400.qpg",
+      "sha256": "11a87bae6d7eccb98ee9b526ddc973b4f6a5e7099bcf737b61e7c98bbcadbfaf",
+      "glyphs": 961,
+      "groups": 120
+    },
+    {
+      "page": 401,
+      "file": "pages/401.qpg",
+      "sha256": "73b0f72b04f802c4f18d41ff4555b46018af43776dd5561c82e663571d9bedde",
+      "glyphs": 952,
+      "groups": 118
+    },
+    {
+      "page": 402,
+      "file": "pages/402.qpg",
+      "sha256": "5cc43ddf1e2716fe5de5f94f30b855d82dfb0b4ea36963c57a0430aa26505dbe",
+      "glyphs": 1026,
+      "groups": 129
+    },
+    {
+      "page": 403,
+      "file": "pages/403.qpg",
+      "sha256": "cb0e8d838cbb7621d712c3bcf54fe017036cf6c9f2c56caf62d059bafa3e8ce7",
+      "glyphs": 1138,
+      "groups": 141
+    },
+    {
+      "page": 404,
+      "file": "pages/404.qpg",
+      "sha256": "b171a7a444ae1a2260c0d1e190c13965a0d397168039c4b9a023f0935d9c7a02",
+      "glyphs": 979,
+      "groups": 126
+    },
+    {
+      "page": 405,
+      "file": "pages/405.qpg",
+      "sha256": "b14a2d43b7cd6073420259a05c58350dbc2df59226c3b6047b3bce8afa7c64c6",
+      "glyphs": 1081,
+      "groups": 131
+    },
+    {
+      "page": 406,
+      "file": "pages/406.qpg",
+      "sha256": "e71ad4da86b0afbab449eb50e697d15913df8fb12a87ce8b431b3160f0c601b4",
+      "glyphs": 1029,
+      "groups": 123
+    },
+    {
+      "page": 407,
+      "file": "pages/407.qpg",
+      "sha256": "5930eabd2fd81c2813e9f8889d75cc44eebb58f26c30db9a088c44d1720a1900",
+      "glyphs": 1023,
+      "groups": 134
+    },
+    {
+      "page": 408,
+      "file": "pages/408.qpg",
+      "sha256": "156cd8a9ee316fa3f92e109176ed65fe70bcc8c79c011eef32ff39e954241c62",
+      "glyphs": 1133,
+      "groups": 144
+    },
+    {
+      "page": 409,
+      "file": "pages/409.qpg",
+      "sha256": "09e1c7b6e15306b2c3f401d849cbd3ad1ee6143e71e5276c99de6767bec60d5c",
+      "glyphs": 1162,
+      "groups": 148
+    },
+    {
+      "page": 410,
+      "file": "pages/410.qpg",
+      "sha256": "eaf2dc82e76ef67d71219f149c768a2c92e7ebfd57014d229b712fa9503a3f98",
+      "glyphs": 1061,
+      "groups": 144
+    },
+    {
+      "page": 411,
+      "file": "pages/411.qpg",
+      "sha256": "f28aa5e463f4d2cdafa0e59e6300d5d72eb6e7cf2407d7f385210d97111a4154",
+      "glyphs": 1004,
+      "groups": 130
+    },
+    {
+      "page": 412,
+      "file": "pages/412.qpg",
+      "sha256": "ba0274724d7e2511164f0c0bb2cd5b5f93296491f5705faa51c22fe662a625b4",
+      "glyphs": 1070,
+      "groups": 150
+    },
+    {
+      "page": 413,
+      "file": "pages/413.qpg",
+      "sha256": "f1a538fa1b810f9b54a6978375103c6a78223f06fedddc2b8ddd802ccadf2714",
+      "glyphs": 1074,
+      "groups": 153
+    },
+    {
+      "page": 414,
+      "file": "pages/414.qpg",
+      "sha256": "3596eb867891759b6ece6111910e6299fbe721005ca0869347187d50a8ccfe55",
+      "glyphs": 999,
+      "groups": 142
+    },
+    {
+      "page": 415,
+      "file": "pages/415.qpg",
+      "sha256": "e0528deefd79876f23a0cc2190b3401e6f62d0a6473149ef830ef2cf3d228a6c",
+      "glyphs": 1032,
+      "groups": 148
+    },
+    {
+      "page": 416,
+      "file": "pages/416.qpg",
+      "sha256": "61cdad0084d23baa6767857040be5f550f87047ec3c4c4601e1730f60d198554",
+      "glyphs": 1063,
+      "groups": 133
+    },
+    {
+      "page": 417,
+      "file": "pages/417.qpg",
+      "sha256": "64625ad71d01b413d7f6fb9b85c4c98487d9ce6457d16981e01d5692905eea76",
+      "glyphs": 971,
+      "groups": 124
+    },
+    {
+      "page": 418,
+      "file": "pages/418.qpg",
+      "sha256": "06574bd58dbaea9b2d2d2e09f2ac834643d36a10553b62332b1d7442f2e49f06",
+      "glyphs": 1038,
+      "groups": 131
+    },
+    {
+      "page": 419,
+      "file": "pages/419.qpg",
+      "sha256": "5f7aaf52a61f0a080ad17c771150b7afe23233570c86df4e6dafcc658feae992",
+      "glyphs": 1122,
+      "groups": 141
+    },
+    {
+      "page": 420,
+      "file": "pages/420.qpg",
+      "sha256": "b24f9c81f2d99c07e68514233b53a53b55c38144884c6be50d28ec124de6c0ba",
+      "glyphs": 1112,
+      "groups": 154
+    },
+    {
+      "page": 421,
+      "file": "pages/421.qpg",
+      "sha256": "548e1fbc9ba41b6a049079f966da6a3771844bc5e91bffe0e5cb924cce2a350c",
+      "glyphs": 1053,
+      "groups": 132
+    },
+    {
+      "page": 422,
+      "file": "pages/422.qpg",
+      "sha256": "f77360ac8ebff213988f9302b45eb3654ea8585fbc6ae90adc13cbea2fd40b60",
+      "glyphs": 1018,
+      "groups": 107
+    },
+    {
+      "page": 423,
+      "file": "pages/423.qpg",
+      "sha256": "4b94e00ee56dd7b51b8d9a523081e073c84263ed414e5e62789f9a984f92aa81",
+      "glyphs": 1115,
+      "groups": 155
+    },
+    {
+      "page": 424,
+      "file": "pages/424.qpg",
+      "sha256": "bb5e9247b8cbe1ddb62d853c90763d375fe3e28b72c22952bc44fdeb7e2c2dea",
+      "glyphs": 1056,
+      "groups": 130
+    },
+    {
+      "page": 425,
+      "file": "pages/425.qpg",
+      "sha256": "1779d0dbfaea639b5a7ebe73c66b1f2ad2d70d018059bd5233e0b67fd6c0422d",
+      "glyphs": 1041,
+      "groups": 145
+    },
+    {
+      "page": 426,
+      "file": "pages/426.qpg",
+      "sha256": "809ec0b27668b532e069776e7eee364e9393a00cd3d88fe771f01cda0be3b90f",
+      "glyphs": 1072,
+      "groups": 134
+    },
+    {
+      "page": 427,
+      "file": "pages/427.qpg",
+      "sha256": "93ea52e7c9cc024e0340abecc2660a3aadf365b0c74431e2e3e52b2dafb56373",
+      "glyphs": 1128,
+      "groups": 139
+    },
+    {
+      "page": 428,
+      "file": "pages/428.qpg",
+      "sha256": "44122d9431b8c30069e403ce0465fc84121286dec40fc15aae967759e5014979",
+      "glyphs": 957,
+      "groups": 131
+    },
+    {
+      "page": 429,
+      "file": "pages/429.qpg",
+      "sha256": "0d6fdbd9e72ce352aa8dd288bf9bb70e2a7b1ff8e9f28b10ae40ee8643e5ee46",
+      "glyphs": 1116,
+      "groups": 148
+    },
+    {
+      "page": 430,
+      "file": "pages/430.qpg",
+      "sha256": "133e0fe254fa1d2029206bc405179b47e55d7c6db6555f0bf3b8f7c1e18390bf",
+      "glyphs": 1068,
+      "groups": 144
+    },
+    {
+      "page": 431,
+      "file": "pages/431.qpg",
+      "sha256": "6fe1a51b5f0d6613c3e8a4d39e97e503d4e872c8d3ae1b07542bc49ac76f9af0",
+      "glyphs": 1038,
+      "groups": 138
+    },
+    {
+      "page": 432,
+      "file": "pages/432.qpg",
+      "sha256": "52b25ace8e997e5c063733fc957f5311ced37d8cba60bca6f07d0fb6b8290b03",
+      "glyphs": 1133,
+      "groups": 140
+    },
+    {
+      "page": 433,
+      "file": "pages/433.qpg",
+      "sha256": "77c69077175607590fdabf39bcb5243dcd5817d9bed87687c8c5ca4aa3f60271",
+      "glyphs": 1142,
+      "groups": 151
+    },
+    {
+      "page": 434,
+      "file": "pages/434.qpg",
+      "sha256": "d95bff449f42fa6e307ce7c13f50b37980a4a438fc0344f5ef7f9bd2a2258098",
+      "glyphs": 1037,
+      "groups": 147
+    },
+    {
+      "page": 435,
+      "file": "pages/435.qpg",
+      "sha256": "0db9161599b57768ae720af106cc10dfd0943f9f5958896ef54aa78d38319128",
+      "glyphs": 1172,
+      "groups": 155
+    },
+    {
+      "page": 436,
+      "file": "pages/436.qpg",
+      "sha256": "bd8781d24b0ee2cb0aae2c8b7d86dc8b21ba14d9d0b3cc780ade7c19fa952d30",
+      "glyphs": 1061,
+      "groups": 132
+    },
+    {
+      "page": 437,
+      "file": "pages/437.qpg",
+      "sha256": "77a8720b2ed37b2da5be0a0affd6a8fe02fd772d0e38225d9bc5d00de9002021",
+      "glyphs": 1056,
+      "groups": 138
+    },
+    {
+      "page": 438,
+      "file": "pages/438.qpg",
+      "sha256": "f1ebd44e9951bd84739e41c5ea985c245d23b5c1341a963ae7db9a0693c6753d",
+      "glyphs": 1036,
+      "groups": 136
+    },
+    {
+      "page": 439,
+      "file": "pages/439.qpg",
+      "sha256": "5288e0355133e9da009cdb1ca98387c003afea1e5f5d5c3165bc7be6166e7bec",
+      "glyphs": 1137,
+      "groups": 156
+    },
+    {
+      "page": 440,
+      "file": "pages/440.qpg",
+      "sha256": "1b73909e0b0620def41b20b9e69874f78d37a627e579fe32c11aa7e255a5498d",
+      "glyphs": 956,
+      "groups": 124
+    },
+    {
+      "page": 441,
+      "file": "pages/441.qpg",
+      "sha256": "b0e9df5f5e19ea22b8092879c4ca999b8b118cf1ad2ce55efccb358c1e364a2a",
+      "glyphs": 1084,
+      "groups": 139
+    },
+    {
+      "page": 442,
+      "file": "pages/442.qpg",
+      "sha256": "3151fc230aaf2e7841648ed44587037f06db7179d900918ad3f17a94d78bc6e7",
+      "glyphs": 1055,
+      "groups": 142
+    },
+    {
+      "page": 443,
+      "file": "pages/443.qpg",
+      "sha256": "1388e985a9f3497a68801fd5a02eededed44d7f38e353310ae26e7c6c7673165",
+      "glyphs": 1082,
+      "groups": 154
+    },
+    {
+      "page": 444,
+      "file": "pages/444.qpg",
+      "sha256": "1a39d6d84a04da5d795ba660e29d0854574028a490273a0cc2145800fce07a83",
+      "glyphs": 1069,
+      "groups": 139
+    },
+    {
+      "page": 445,
+      "file": "pages/445.qpg",
+      "sha256": "8062b5d23417b12e0eb948f67a9d14c6b383b318e134cfb374de0519db62699a",
+      "glyphs": 980,
+      "groups": 134
+    },
+    {
+      "page": 446,
+      "file": "pages/446.qpg",
+      "sha256": "9c81370c81c4ca5412f292f7957463fbe3b2c976f1a16649f7097d64d2e50436",
+      "glyphs": 1164,
+      "groups": 157
+    },
+    {
+      "page": 447,
+      "file": "pages/447.qpg",
+      "sha256": "d7df975a246e8ffaf457cf4026a83b9604c9d7e4195915bca1daeb29e1602ad1",
+      "glyphs": 1174,
+      "groups": 157
+    },
+    {
+      "page": 448,
+      "file": "pages/448.qpg",
+      "sha256": "0aec16e53474377fcd615d2378f96e2a7a3b358ca5d6c55d9d861771bbaf4534",
+      "glyphs": 1130,
+      "groups": 149
+    },
+    {
+      "page": 449,
+      "file": "pages/449.qpg",
+      "sha256": "d2537e91ba9dae4ab39ed2b50521a639280e9c3735f03ebae733041c785c0869",
+      "glyphs": 1171,
+      "groups": 161
+    },
+    {
+      "page": 450,
+      "file": "pages/450.qpg",
+      "sha256": "b58431a9f5870bacfff22e71e008d70b2abcbcfbc9bb98250afb9c6ba5d99485",
+      "glyphs": 1115,
+      "groups": 130
+    },
+    {
+      "page": 451,
+      "file": "pages/451.qpg",
+      "sha256": "4e23b00c98fc3a5fbe071932e1faa5b2ea773c9e911389e2425e77d16cecf8da",
+      "glyphs": 1137,
+      "groups": 142
+    },
+    {
+      "page": 452,
+      "file": "pages/452.qpg",
+      "sha256": "40a2f9a6a84afd1805c9b0d00b3d8f806d1729f0ef168767b28450fb71ac5ce0",
+      "glyphs": 1144,
+      "groups": 149
+    },
+    {
+      "page": 453,
+      "file": "pages/453.qpg",
+      "sha256": "ed4b717edb394d002cfc26ac1b20b722ba2a0ec18a64f6ef3a86d67d6b610e2e",
+      "glyphs": 1112,
+      "groups": 161
+    },
+    {
+      "page": 454,
+      "file": "pages/454.qpg",
+      "sha256": "5ae4294d4fb15e087045e83c484b4c94bcdfa40b425bf5f0fb4713778a3b0a4e",
+      "glyphs": 1196,
+      "groups": 156
+    },
+    {
+      "page": 455,
+      "file": "pages/455.qpg",
+      "sha256": "6f0c4f9478f612cb87e72cfa8bb522222afd0821b4b2280e9d98dfd318fe854c",
+      "glyphs": 1209,
+      "groups": 150
+    },
+    {
+      "page": 456,
+      "file": "pages/456.qpg",
+      "sha256": "2c32193fd771ed759722bc9a41198adf36a0a5552df27deb7008f85a740a75f6",
+      "glyphs": 1162,
+      "groups": 151
+    },
+    {
+      "page": 457,
+      "file": "pages/457.qpg",
+      "sha256": "20be3f7b44a21b3b4523191c9c7ac1700cc23b84369bb9c946916de07b9221b8",
+      "glyphs": 1206,
+      "groups": 166
+    },
+    {
+      "page": 458,
+      "file": "pages/458.qpg",
+      "sha256": "31448c8e5145f8133613bf4563518a6fe3244447fc23f78053bf6c0bb2f0d63f",
+      "glyphs": 980,
+      "groups": 131
+    },
+    {
+      "page": 459,
+      "file": "pages/459.qpg",
+      "sha256": "29c1dd5c0485093aee2e8d4767a2fc6a331ec3431cabee57c59d4b529da3ff73",
+      "glyphs": 1130,
+      "groups": 145
+    },
+    {
+      "page": 460,
+      "file": "pages/460.qpg",
+      "sha256": "067b0ad4a4f7637ff266a3abd96abb44023463fe114c083c04edbf060fb3b03b",
+      "glyphs": 1198,
+      "groups": 161
+    },
+    {
+      "page": 461,
+      "file": "pages/461.qpg",
+      "sha256": "a58dfffad0d3375dbf14bd3435bc720e6d5e7584a07510f5b3ee9f6ecfd2b741",
+      "glyphs": 1082,
+      "groups": 148
+    },
+    {
+      "page": 462,
+      "file": "pages/462.qpg",
+      "sha256": "0d429a2f117f3ca96224f421833dc412266b852d6983a38b16262438a1f45727",
+      "glyphs": 968,
+      "groups": 133
+    },
+    {
+      "page": 463,
+      "file": "pages/463.qpg",
+      "sha256": "25f8afb25bb6856edad5175c688db9bddef749af018488fd744397fb9ec24e85",
+      "glyphs": 1003,
+      "groups": 133
+    },
+    {
+      "page": 464,
+      "file": "pages/464.qpg",
+      "sha256": "63d7a664246de1387fb0ea8d753a735fa3b40261c9ee5ba8421d53e197c87d76",
+      "glyphs": 1043,
+      "groups": 147
+    },
+    {
+      "page": 465,
+      "file": "pages/465.qpg",
+      "sha256": "acd0900af0d7d3c501431f2817b53ac9f56f905a4090107bcdaa86de3714d18c",
+      "glyphs": 1016,
+      "groups": 132
+    },
+    {
+      "page": 466,
+      "file": "pages/466.qpg",
+      "sha256": "fbc17d5cd51b723c5a2eb1edb3c71eaa0696b3d46bb7546932988fab7a67645c",
+      "glyphs": 1203,
+      "groups": 148
+    },
+    {
+      "page": 467,
+      "file": "pages/467.qpg",
+      "sha256": "d3f91037f554fb47923aa2ac26a570cc4ce6fb64c1af1002b7761f8127b73ab1",
+      "glyphs": 838,
+      "groups": 107
+    },
+    {
+      "page": 468,
+      "file": "pages/468.qpg",
+      "sha256": "0dfcb4f3f3b5329cc2003730f4955fb5f729cee2876cf97132e574f21727201b",
+      "glyphs": 1036,
+      "groups": 132
+    },
+    {
+      "page": 469,
+      "file": "pages/469.qpg",
+      "sha256": "9d0b60b70d38e08e14341ea879d0e18d3d10863f60c2edc50a736d8cc4c5bb3f",
+      "glyphs": 1013,
+      "groups": 133
+    },
+    {
+      "page": 470,
+      "file": "pages/470.qpg",
+      "sha256": "c5d88a7cb879a198d7a378268cba38a95d1f02507c1f45f816e85e75619d0885",
+      "glyphs": 1041,
+      "groups": 146
+    },
+    {
+      "page": 471,
+      "file": "pages/471.qpg",
+      "sha256": "25cc17c044306dd5c04508324c3a6315ee71082869805c0d5ce1eb998703fb28",
+      "glyphs": 990,
+      "groups": 133
+    },
+    {
+      "page": 472,
+      "file": "pages/472.qpg",
+      "sha256": "38caf92234df4a1e9815428bbe668270793bb27b4c3b942ff65383e803b1eda7",
+      "glyphs": 991,
+      "groups": 135
+    },
+    {
+      "page": 473,
+      "file": "pages/473.qpg",
+      "sha256": "989b23ca846246abbb192dab3f11785daaa1e45a74fed6d7b342790790b29886",
+      "glyphs": 968,
+      "groups": 117
+    },
+    {
+      "page": 474,
+      "file": "pages/474.qpg",
+      "sha256": "45a48d1e2bd9722bef7f41bf076dae9b0c450334d00485e982684ce8f3d5cf18",
+      "glyphs": 917,
+      "groups": 126
+    },
+    {
+      "page": 475,
+      "file": "pages/475.qpg",
+      "sha256": "6eb6dd61706401cf9fc5ec9988ce35c4cd74b609e6a40225122ac8647db1ffef",
+      "glyphs": 1028,
+      "groups": 141
+    },
+    {
+      "page": 476,
+      "file": "pages/476.qpg",
+      "sha256": "9a0abd198235dc3566c379a9927392aa88832f2908aaa6916e0ec5feb7f5852f",
+      "glyphs": 1026,
+      "groups": 135
+    },
+    {
+      "page": 477,
+      "file": "pages/477.qpg",
+      "sha256": "7b38f0cd15905f2d4a4b27a496de8e1bfa751f8cad86cda36127b53c813f66e1",
+      "glyphs": 1048,
+      "groups": 134
+    },
+    {
+      "page": 478,
+      "file": "pages/478.qpg",
+      "sha256": "229630b10552931191fd1cff5903fc7f7a69d4c79485e751cbe53e7cd7f1da30",
+      "glyphs": 1176,
+      "groups": 141
+    },
+    {
+      "page": 479,
+      "file": "pages/479.qpg",
+      "sha256": "380eb61951e13d38cc1bd4c9eb1d071319ce8f402a5c975907e5c1bba8829364",
+      "glyphs": 1140,
+      "groups": 140
+    },
+    {
+      "page": 480,
+      "file": "pages/480.qpg",
+      "sha256": "cd7319d65245f7ed7fffb512734f2f04e7759507fecfc3f51950e7e43aff5e22",
+      "glyphs": 1016,
+      "groups": 132
+    },
+    {
+      "page": 481,
+      "file": "pages/481.qpg",
+      "sha256": "386bc85a120d03b4bf64edf063c75de8836a00b5672a2fe46c96cfd11e55042a",
+      "glyphs": 1145,
+      "groups": 152
+    },
+    {
+      "page": 482,
+      "file": "pages/482.qpg",
+      "sha256": "ca29bb79937f6060bee6cc7c0b9ee787ad484bdd6babd06fe81adb348773a8b8",
+      "glyphs": 1043,
+      "groups": 149
+    },
+    {
+      "page": 483,
+      "file": "pages/483.qpg",
+      "sha256": "514d738341475d464316b221b2f35a4b7bff71d36e1c177607dac2ab6796c6c7",
+      "glyphs": 1034,
+      "groups": 140
+    },
+    {
+      "page": 484,
+      "file": "pages/484.qpg",
+      "sha256": "1ca0fafafe12278508363205c9192f9fc7a3c667f73c736b99d58f264b869909",
+      "glyphs": 1091,
+      "groups": 136
+    },
+    {
+      "page": 485,
+      "file": "pages/485.qpg",
+      "sha256": "8f832a7363fdfcef71348ec89cc6f05af5ee0911273262fa08bcca3712629ebd",
+      "glyphs": 988,
+      "groups": 134
+    },
+    {
+      "page": 486,
+      "file": "pages/486.qpg",
+      "sha256": "fe4d25f9cfb496c31a643ee928b891bd7a56f0b8a8c53588556313badd0aeb4d",
+      "glyphs": 1142,
+      "groups": 151
+    },
+    {
+      "page": 487,
+      "file": "pages/487.qpg",
+      "sha256": "afaf321e86a7dc32dcc753f11e6c454aa64b8cf665243fd61bb819a520d8b8d4",
+      "glyphs": 1219,
+      "groups": 153
+    },
+    {
+      "page": 488,
+      "file": "pages/488.qpg",
+      "sha256": "8a959403d2dc151f39de0cd2f9b76151953fb414d2fdad7e4643d39a14eb95d0",
+      "glyphs": 1028,
+      "groups": 146
+    },
+    {
+      "page": 489,
+      "file": "pages/489.qpg",
+      "sha256": "7c673407ae46aecdc9142ca7503c0004c4bc4abb840018e86b6dac5f7012111d",
+      "glyphs": 927,
+      "groups": 128
+    },
+    {
+      "page": 490,
+      "file": "pages/490.qpg",
+      "sha256": "6c1f6e26235154e2c75230dd68e2eb35bd9d3018fc332d09589e27242dfc7319",
+      "glyphs": 1086,
+      "groups": 142
+    },
+    {
+      "page": 491,
+      "file": "pages/491.qpg",
+      "sha256": "716d9362b0f5a5137a4791bfcccb54e2b5101fbd2ece0c8dcde06155e8d63054",
+      "glyphs": 1149,
+      "groups": 142
+    },
+    {
+      "page": 492,
+      "file": "pages/492.qpg",
+      "sha256": "671747eca634729cba91da8fa6e267c33ce91afb60f3bb248869eef8032ce849",
+      "glyphs": 1095,
+      "groups": 139
+    },
+    {
+      "page": 493,
+      "file": "pages/493.qpg",
+      "sha256": "8ce9e48bc12ca493ab3d4bdd7e05645d61bbe5b202928dee29f2829a8852c860",
+      "glyphs": 1042,
+      "groups": 141
+    },
+    {
+      "page": 494,
+      "file": "pages/494.qpg",
+      "sha256": "d392e7743e0800d86a9e5e41b91887460d3e779b9dd23effd5335f8824562a2e",
+      "glyphs": 1026,
+      "groups": 128
+    },
+    {
+      "page": 495,
+      "file": "pages/495.qpg",
+      "sha256": "9477dc61c8895c613fc8def0c0851fa4d9f4ca1efb6cf024fe0096b29535d817",
+      "glyphs": 1140,
+      "groups": 148
+    },
+    {
+      "page": 496,
+      "file": "pages/496.qpg",
+      "sha256": "d91fce91ba10a6d1bfc2c5fddb46329ae70ca9e3f6a44be597ebebbb0bad20f4",
+      "glyphs": 982,
+      "groups": 136
+    },
+    {
+      "page": 497,
+      "file": "pages/497.qpg",
+      "sha256": "8cc68675fdcd1a624dbafb77a4dff6f53c4c6447ec606e8104ac1cecc292a3d6",
+      "glyphs": 1145,
+      "groups": 149
+    },
+    {
+      "page": 498,
+      "file": "pages/498.qpg",
+      "sha256": "892cf055fda41c7e2069fc3d45d1bab55b4ce838eb8a9906c7d7601242bdb987",
+      "glyphs": 890,
+      "groups": 120
+    },
+    {
+      "page": 499,
+      "file": "pages/499.qpg",
+      "sha256": "17b82b9c8934e60f9a57c1ea48ad44486074b6939f6be65fc1af6556aa21099b",
+      "glyphs": 1195,
+      "groups": 157
+    },
+    {
+      "page": 500,
+      "file": "pages/500.qpg",
+      "sha256": "02bc8488c030cbfe8e33314017ebd0d460d8b8291c320b409030ff9517711ab4",
+      "glyphs": 1099,
+      "groups": 137
+    },
+    {
+      "page": 501,
+      "file": "pages/501.qpg",
+      "sha256": "c89e59d7b4f21df26115b520ae9377a417f0f344f817ad7bb752ac641a3637f3",
+      "glyphs": 1277,
+      "groups": 168
+    },
+    {
+      "page": 502,
+      "file": "pages/502.qpg",
+      "sha256": "7b0c1b071d49dd20950b42150016e46e9e39f9818ac9cf0210e5d9000cf15d23",
+      "glyphs": 1059,
+      "groups": 138
+    },
+    {
+      "page": 503,
+      "file": "pages/503.qpg",
+      "sha256": "d14c63fec5e7611a88961b6e950804a2dc065bf19b4ce9507ad2677dacffaffd",
+      "glyphs": 1188,
+      "groups": 160
+    },
+    {
+      "page": 504,
+      "file": "pages/504.qpg",
+      "sha256": "ac1be9e4dea549415944ec998a454e2f5e3233963005eb12e0cf37d15b8e93b3",
+      "glyphs": 1205,
+      "groups": 148
+    },
+    {
+      "page": 505,
+      "file": "pages/505.qpg",
+      "sha256": "324605346f7576ae1ab08e6299a43e831792c8e6b6227887807a621acc2142db",
+      "glyphs": 1152,
+      "groups": 149
+    },
+    {
+      "page": 506,
+      "file": "pages/506.qpg",
+      "sha256": "f32588be27c333758aed25df842650124eb8eb6aa75378e14ae2550dc711addc",
+      "glyphs": 1082,
+      "groups": 143
+    },
+    {
+      "page": 507,
+      "file": "pages/507.qpg",
+      "sha256": "2aa2695b7e5d0d3e080acd31ee69c14f8cd41010839171ffe1d8d13f33db8c2e",
+      "glyphs": 1258,
+      "groups": 162
+    },
+    {
+      "page": 508,
+      "file": "pages/508.qpg",
+      "sha256": "486038c13904cf84e07450c819342138e22f08bbb304c1b70778272853077927",
+      "glyphs": 1281,
+      "groups": 156
+    },
+    {
+      "page": 509,
+      "file": "pages/509.qpg",
+      "sha256": "df9647d261b5612e711e1b1b8c37c6e8c51bc9c71ca7840922be60df02c0899b",
+      "glyphs": 1042,
+      "groups": 131
+    },
+    {
+      "page": 510,
+      "file": "pages/510.qpg",
+      "sha256": "622cd8992b3609d0a39492df55937cd29b3d07faee9435e10def9f4cb810799c",
+      "glyphs": 1133,
+      "groups": 132
+    },
+    {
+      "page": 511,
+      "file": "pages/511.qpg",
+      "sha256": "b8fbd3a94e36be06e346568470c0b337ad4eb2eaa7610d90ed8db37658e4dfa3",
+      "glyphs": 999,
+      "groups": 122
+    },
+    {
+      "page": 512,
+      "file": "pages/512.qpg",
+      "sha256": "51b01f2f7df314216b2b6836c859154669e8fce2310d49acf9f1f0d8a9d5da4e",
+      "glyphs": 1066,
+      "groups": 140
+    },
+    {
+      "page": 513,
+      "file": "pages/513.qpg",
+      "sha256": "e26640ea57d03a27c1fc0572eec3adfeaa104b5630b8e9f9ab8b39e901a4dd57",
+      "glyphs": 1090,
+      "groups": 144
+    },
+    {
+      "page": 514,
+      "file": "pages/514.qpg",
+      "sha256": "be85d026811707da95f065cf14946f274eb4752c5005dbf0056f67b7afe3e031",
+      "glyphs": 1081,
+      "groups": 134
+    },
+    {
+      "page": 515,
+      "file": "pages/515.qpg",
+      "sha256": "25636bd0dbf22fbd346bef22dd79ee92312f4b4efffe740f25603ef548f5a66f",
+      "glyphs": 1054,
+      "groups": 132
+    },
+    {
+      "page": 516,
+      "file": "pages/516.qpg",
+      "sha256": "600af197e1df54b6537e130590568568ffd0c1acaba6c09ee67533a3a5a45ade",
+      "glyphs": 1214,
+      "groups": 149
+    },
+    {
+      "page": 517,
+      "file": "pages/517.qpg",
+      "sha256": "70ae1d365f093f25843dd9c9d7e2cc4c97afd46e529ab9ac7bde499005a72384",
+      "glyphs": 1125,
+      "groups": 148
+    },
+    {
+      "page": 518,
+      "file": "pages/518.qpg",
+      "sha256": "964a312160cd35b87bf9709d3c4cb2be0351d6c18a8cc0fa4c79ac67abe8046d",
+      "glyphs": 1038,
+      "groups": 138
+    },
+    {
+      "page": 519,
+      "file": "pages/519.qpg",
+      "sha256": "f9f1b9936159bb5ae79efab606b93fbf7fb4448ce6a080057e70c10e6770d73e",
+      "glyphs": 1217,
+      "groups": 172
+    },
+    {
+      "page": 520,
+      "file": "pages/520.qpg",
+      "sha256": "145b9c7a7d202c54b70e329b9ae4b1eb2d98f8929a1e83ebda198ac536be8bce",
+      "glyphs": 1008,
+      "groups": 137
+    },
+    {
+      "page": 521,
+      "file": "pages/521.qpg",
+      "sha256": "a7a63ccde7cd664259df0ee2e5e816c30a3f367c02c3e399631baa2dd07a8d9e",
+      "glyphs": 1192,
+      "groups": 158
+    },
+    {
+      "page": 522,
+      "file": "pages/522.qpg",
+      "sha256": "90e4536d076d50e9ea9a3196b2048839a9833735c4e234f6f22e8403f2122857",
+      "glyphs": 1224,
+      "groups": 162
+    },
+    {
+      "page": 523,
+      "file": "pages/523.qpg",
+      "sha256": "df1a9737e221b25d6a9d9cbc7a74b7d5725d280949c4fa6672a2492f6ac7e398",
+      "glyphs": 1003,
+      "groups": 143
+    },
+    {
+      "page": 524,
+      "file": "pages/524.qpg",
+      "sha256": "ddecff4f4c0db6e6c62e352a74428741bcd2d2dca68499b17115fa613cebae7e",
+      "glyphs": 1136,
+      "groups": 147
+    },
+    {
+      "page": 525,
+      "file": "pages/525.qpg",
+      "sha256": "54d288a828bd0a747b2bb18521d29dd363900dcbc160d701e50b230c71568744",
+      "glyphs": 1104,
+      "groups": 150
+    },
+    {
+      "page": 526,
+      "file": "pages/526.qpg",
+      "sha256": "d1e5d1be78967a0e094b721fc4adaf70c575ac1dce5ff7cc009d6bb57a77a52b",
+      "glyphs": 1058,
+      "groups": 142
+    },
+    {
+      "page": 527,
+      "file": "pages/527.qpg",
+      "sha256": "c65c2f6119ab10bd441ecd14d5ebfc19f8f59540e32ad0ff004502519d1350ca",
+      "glyphs": 1441,
+      "groups": 200
+    },
+    {
+      "page": 528,
+      "file": "pages/528.qpg",
+      "sha256": "64aa0b465e1d2acbb578a070f77e3c0a9ed754c0a270a86f973d82511c10f168",
+      "glyphs": 1067,
+      "groups": 139
+    },
+    {
+      "page": 529,
+      "file": "pages/529.qpg",
+      "sha256": "2e7fb0cc666944018d274bf3143b6a3120eba3006036eb53055e011feeb493b0",
+      "glyphs": 1199,
+      "groups": 154
+    },
+    {
+      "page": 530,
+      "file": "pages/530.qpg",
+      "sha256": "f41a0223c5d110640b4acb0ad88df7761262905df0f483d62e3070e404200eb6",
+      "glyphs": 1210,
+      "groups": 155
+    },
+    {
+      "page": 531,
+      "file": "pages/531.qpg",
+      "sha256": "0e8f7b622e3b8ae0411f85e0947241a0ae904328469f77c17482119ff11eaad0",
+      "glyphs": 897,
+      "groups": 119
+    },
+    {
+      "page": 532,
+      "file": "pages/532.qpg",
+      "sha256": "bf6c89a93fba3ac41d41ce26cad3bf97764241e1922b6182b25a822842926b73",
+      "glyphs": 1199,
+      "groups": 150
+    },
+    {
+      "page": 533,
+      "file": "pages/533.qpg",
+      "sha256": "56dd95a7b92222a30d0036ae383b95aa2e4b8ed75a2196d0859db87033a08f3a",
+      "glyphs": 1174,
+      "groups": 144
+    },
+    {
+      "page": 534,
+      "file": "pages/534.qpg",
+      "sha256": "9e32901cf1787f92f943477c310f857fadf0d2046121f661a868c8433bb88b57",
+      "glyphs": 1031,
+      "groups": 134
+    },
+    {
+      "page": 535,
+      "file": "pages/535.qpg",
+      "sha256": "6f2a31e48a583f95b29ffc913da808ffadebff7d448350953f4b18e63abdc58e",
+      "glyphs": 1142,
+      "groups": 152
+    },
+    {
+      "page": 536,
+      "file": "pages/536.qpg",
+      "sha256": "e8294f6449df98472d9d0a69ba19a0f9c30e011b2aa607c8e374143d98e6d97d",
+      "glyphs": 1171,
+      "groups": 146
+    },
+    {
+      "page": 537,
+      "file": "pages/537.qpg",
+      "sha256": "1c51d0a44369fceec8bf93342e89fe08e1aeab5e77b7434206437cbe123ccbbf",
+      "glyphs": 1037,
+      "groups": 146
+    },
+    {
+      "page": 538,
+      "file": "pages/538.qpg",
+      "sha256": "cc96e0fd8ec8938aa951cfdc683337ddab547e152b598cc684509b4972d2675e",
+      "glyphs": 1160,
+      "groups": 153
+    },
+    {
+      "page": 539,
+      "file": "pages/539.qpg",
+      "sha256": "882b23b270a270d2b9cf29f60147e0825dc70136b1093b8e0535766a96343d59",
+      "glyphs": 1215,
+      "groups": 144
+    },
+    {
+      "page": 540,
+      "file": "pages/540.qpg",
+      "sha256": "603c6e1bc95eb1a1d64de706fffcfcba13ef4c846cf5264fd0ac96a8061afe57",
+      "glyphs": 1099,
+      "groups": 136
+    },
+    {
+      "page": 541,
+      "file": "pages/541.qpg",
+      "sha256": "ed3365d78fad4f56c8f6ba40618addfd36ebcf09048a9ea7c1f41887d18115eb",
+      "glyphs": 1082,
+      "groups": 128
+    },
+    {
+      "page": 542,
+      "file": "pages/542.qpg",
+      "sha256": "9ce0d1feb2fc0aef095fa6943f6b0ece2526ca74c776c40f39e92f90e162e101",
+      "glyphs": 1033,
+      "groups": 136
+    },
+    {
+      "page": 543,
+      "file": "pages/543.qpg",
+      "sha256": "1191243829602e14af0fdb7f1a31219f51e34b451febe681df4839320ed6b0b5",
+      "glyphs": 1214,
+      "groups": 153
+    },
+    {
+      "page": 544,
+      "file": "pages/544.qpg",
+      "sha256": "bdebcc967c7085e9d0714dc89a5a1f2090f63fbb27bab3ae1f7d3319e8bfd421",
+      "glyphs": 1215,
+      "groups": 159
+    },
+    {
+      "page": 545,
+      "file": "pages/545.qpg",
+      "sha256": "d94872e91bdcd1f7a5365e046a5691fa5607f64535659304e1ba14f39e19f2fe",
+      "glyphs": 979,
+      "groups": 127
+    },
+    {
+      "page": 546,
+      "file": "pages/546.qpg",
+      "sha256": "9bd96c0614f94ce4c8384e33124abdaa027f10de0715ef1467f519031e43e01c",
+      "glyphs": 1120,
+      "groups": 142
+    },
+    {
+      "page": 547,
+      "file": "pages/547.qpg",
+      "sha256": "b5fa11694444ba7dd9ec0075b8952fa8192be4492fd530742133145826fa9965",
+      "glyphs": 1035,
+      "groups": 136
+    },
+    {
+      "page": 548,
+      "file": "pages/548.qpg",
+      "sha256": "df7a46ace7df93e511ff7ac570db8565c6f5c4a8430d4bb5f464628762c867bb",
+      "glyphs": 984,
+      "groups": 120
+    },
+    {
+      "page": 549,
+      "file": "pages/549.qpg",
+      "sha256": "66aa4a56a71c6735ab268a442a06b596612049430f51b40769bda61effd9e746",
+      "glyphs": 1240,
+      "groups": 153
+    },
+    {
+      "page": 550,
+      "file": "pages/550.qpg",
+      "sha256": "8994990257417725ab812d98851e7148a2129a82304b396cd3cecff1a2159c08",
+      "glyphs": 1257,
+      "groups": 151
+    },
+    {
+      "page": 551,
+      "file": "pages/551.qpg",
+      "sha256": "856abf39c5756e06e4496d6afd0fae5a9e7da0bf8768e8083788c1c806e7a72a",
+      "glyphs": 966,
+      "groups": 134
+    },
+    {
+      "page": 552,
+      "file": "pages/552.qpg",
+      "sha256": "3508e58c746da21ac1b4b84f340cce69355e25dbdd6cc79d6dd1fb8b401b4c26",
+      "glyphs": 1352,
+      "groups": 161
+    },
+    {
+      "page": 553,
+      "file": "pages/553.qpg",
+      "sha256": "e338929611478cf9f144aab4330156f39c5262b81393789afd89af4ecffeec59",
+      "glyphs": 1022,
+      "groups": 134
+    },
+    {
+      "page": 554,
+      "file": "pages/554.qpg",
+      "sha256": "3b853f5f212d4666fa5d25cbf4a4e566c55ffee49e1e3003e6f292aa43f1ebba",
+      "glyphs": 1052,
+      "groups": 135
+    },
+    {
+      "page": 555,
+      "file": "pages/555.qpg",
+      "sha256": "fadcaebb8f5ff4d14a0123974d21955617216bbbeb36af2102bea5d20a6d0224",
+      "glyphs": 955,
+      "groups": 124
+    },
+    {
+      "page": 556,
+      "file": "pages/556.qpg",
+      "sha256": "7d5d25c466de07c2054161280d459e2ea6e3db4589e7c3babc23432a1cf31ba2",
+      "glyphs": 1172,
+      "groups": 142
+    },
+    {
+      "page": 557,
+      "file": "pages/557.qpg",
+      "sha256": "6df0bd8f183664a8db8ecc1e03cbbf7904e070f13a659a1e11e2b4a13e7ab5b3",
+      "glyphs": 930,
+      "groups": 113
+    },
+    {
+      "page": 558,
+      "file": "pages/558.qpg",
+      "sha256": "193d5135adadfed4aecbb6eb3214a6825ab9f11b62e52da9ac29879a160bd6d1",
+      "glyphs": 1082,
+      "groups": 147
+    },
+    {
+      "page": 559,
+      "file": "pages/559.qpg",
+      "sha256": "7c235b725e96ab3fb4d0af25f4d47b15c9be1ee7a1acf25e78819c3e69cc8190",
+      "glyphs": 1219,
+      "groups": 155
+    },
+    {
+      "page": 560,
+      "file": "pages/560.qpg",
+      "sha256": "a8843887c6f95a9d70afe96745725e5f081376dc5a84308fde679e6d011a243c",
+      "glyphs": 1101,
+      "groups": 134
+    },
+    {
+      "page": 561,
+      "file": "pages/561.qpg",
+      "sha256": "80ca89fb2dee8dd59e8fb68437e8196ca12c66b170bcb0b14138306ac341f912",
+      "glyphs": 1043,
+      "groups": 128
+    },
+    {
+      "page": 562,
+      "file": "pages/562.qpg",
+      "sha256": "0717c90f2c1a5db193475be6815c5e52beee4ae226a4c70bdee507d915abb480",
+      "glyphs": 1129,
+      "groups": 144
+    },
+    {
+      "page": 563,
+      "file": "pages/563.qpg",
+      "sha256": "764b4e6ea8ee03e3dbd97b8134532c72672631951b731ba09f7eea4affc0ab53",
+      "glyphs": 1165,
+      "groups": 163
+    },
+    {
+      "page": 564,
+      "file": "pages/564.qpg",
+      "sha256": "d679fed87af63e1b73c253e882f0d2e6d7fcefa7501ebb603319a2b349e338f4",
+      "glyphs": 1004,
+      "groups": 138
+    },
+    {
+      "page": 565,
+      "file": "pages/565.qpg",
+      "sha256": "db089a3b0b542a8b4eab6f21a5a480a6b41a2ccbdf9cf6aae6db4947fa9e066f",
+      "glyphs": 1346,
+      "groups": 175
+    },
+    {
+      "page": 566,
+      "file": "pages/566.qpg",
+      "sha256": "a0323ebd3ba4d8dac3f14a46d7a0ef77efb85d623d551f982da644e3444ad2d8",
+      "glyphs": 1140,
+      "groups": 145
+    },
+    {
+      "page": 567,
+      "file": "pages/567.qpg",
+      "sha256": "1f31bf3714b604ad9a378a0339954361565d5a399de853c6f9e8d9f5edc1c5c9",
+      "glyphs": 1270,
+      "groups": 155
+    },
+    {
+      "page": 568,
+      "file": "pages/568.qpg",
+      "sha256": "c0b0dce8532a38f194e99eaebd3c78028abb352b523547eb7eea5b8b33740c3e",
+      "glyphs": 1099,
+      "groups": 158
+    },
+    {
+      "page": 569,
+      "file": "pages/569.qpg",
+      "sha256": "94c8cf2761fe0966b920663ad663919d2bef3e9e3fa6c6a6d8e36fd06520cd22",
+      "glyphs": 1236,
+      "groups": 161
+    },
+    {
+      "page": 570,
+      "file": "pages/570.qpg",
+      "sha256": "ac489a3d19d53a980537e3368713f4e605beae4a718b110d4c1d39fb2eeded4a",
+      "glyphs": 1123,
+      "groups": 149
+    },
+    {
+      "page": 571,
+      "file": "pages/571.qpg",
+      "sha256": "9ed854cf93a609a344735dd97f06ab6d1cc2a41f01f05fabe5db4bca5ba06239",
+      "glyphs": 1130,
+      "groups": 149
+    },
+    {
+      "page": 572,
+      "file": "pages/572.qpg",
+      "sha256": "5c766d577282ca8b27275a7524e40cfc2efbc25c0eca11bf1f80f41ca6f6e5ae",
+      "glyphs": 1051,
+      "groups": 157
+    },
+    {
+      "page": 573,
+      "file": "pages/573.qpg",
+      "sha256": "5e580d0bd773863e4e5e33881705dec2634765aae14a86a437248e7e2af86fe7",
+      "glyphs": 1136,
+      "groups": 162
+    },
+    {
+      "page": 574,
+      "file": "pages/574.qpg",
+      "sha256": "dcbf2ac8a029891a5e9d93fd630bdcb755725b026ba80ed32621b942f00991c9",
+      "glyphs": 1063,
+      "groups": 146
+    },
+    {
+      "page": 575,
+      "file": "pages/575.qpg",
+      "sha256": "8e07c6def79776baaebbda6dc8dd904208506b7db451fde1fa57621a21c186d2",
+      "glyphs": 1138,
+      "groups": 148
+    },
+    {
+      "page": 576,
+      "file": "pages/576.qpg",
+      "sha256": "e36709e786ca01a0871cbe5ad7566a3e0e8e819a8658ce9e6edec1fbd8a4d53f",
+      "glyphs": 1298,
+      "groups": 189
+    },
+    {
+      "page": 577,
+      "file": "pages/577.qpg",
+      "sha256": "af7a415afd41d7cf06babe7bfae4ee2529f2728ea6dde9bd67fb9fff6f2074d5",
+      "glyphs": 1157,
+      "groups": 161
+    },
+    {
+      "page": 578,
+      "file": "pages/578.qpg",
+      "sha256": "4d84a03e0750cd5e8393b03ac8385d6313ab379d94975b6502ae3ba65bd78205",
+      "glyphs": 1089,
+      "groups": 151
+    },
+    {
+      "page": 579,
+      "file": "pages/579.qpg",
+      "sha256": "1799a43891bfac98fdd249ebbb1fa47f7e60857f4a2c907b49c4446f5a934201",
+      "glyphs": 1350,
+      "groups": 174
+    },
+    {
+      "page": 580,
+      "file": "pages/580.qpg",
+      "sha256": "1a61ce30f208a18317ea38a10faf3c33d66f45fe35fda93a23cec2c6ea995fb4",
+      "glyphs": 1057,
+      "groups": 137
+    },
+    {
+      "page": 581,
+      "file": "pages/581.qpg",
+      "sha256": "1154e5331799af4d7edf2ca0d7823b93010a5f5f1770310cbecfc98babfd4d3c",
+      "glyphs": 1212,
+      "groups": 151
+    },
+    {
+      "page": 582,
+      "file": "pages/582.qpg",
+      "sha256": "161efcb34e927bc078b708bcab1347cc128d418989d39215853ca651e0f2c62b",
+      "glyphs": 1041,
+      "groups": 143
+    },
+    {
+      "page": 583,
+      "file": "pages/583.qpg",
+      "sha256": "44b3e150256eb3435313cf0ac79c58f17977298168955f102165095500676abc",
+      "glyphs": 1091,
+      "groups": 142
+    },
+    {
+      "page": 584,
+      "file": "pages/584.qpg",
+      "sha256": "70c91af4354b54d5dc143f9cbadfe6a7bb4ea92c3035bf9c72aab7271150c784",
+      "glyphs": 1283,
+      "groups": 164
+    },
+    {
+      "page": 585,
+      "file": "pages/585.qpg",
+      "sha256": "5aa87d47956ad521b6f831449ad323e5c8e446402983aecb302d6e0aa7f10877",
+      "glyphs": 1308,
+      "groups": 183
+    },
+    {
+      "page": 586,
+      "file": "pages/586.qpg",
+      "sha256": "7e11fc0f2b2dc274f57a652d828104160c3ff700e994ade42cb1e73b984bc9eb",
+      "glyphs": 979,
+      "groups": 141
+    },
+    {
+      "page": 587,
+      "file": "pages/587.qpg",
+      "sha256": "c1775c20cdda893f6c08d1956131800fc0fad962bf6043e2be5d48053f23a883",
+      "glyphs": 1043,
+      "groups": 143
+    },
+    {
+      "page": 588,
+      "file": "pages/588.qpg",
+      "sha256": "b999eaa12246b8d3ccbc92134f35a934458a4793c896aad619f0c911d9820dcb",
+      "glyphs": 1300,
+      "groups": 173
+    },
+    {
+      "page": 589,
+      "file": "pages/589.qpg",
+      "sha256": "0ea2a728b048a94f85eb662bf6e52891d2b1ff26985678942338992f6865435b",
+      "glyphs": 984,
+      "groups": 139
+    },
+    {
+      "page": 590,
+      "file": "pages/590.qpg",
+      "sha256": "6774944ff00200d30192885d0a0699e3cfec2d77091662e6fea66d288987d239",
+      "glyphs": 994,
+      "groups": 136
+    },
+    {
+      "page": 591,
+      "file": "pages/591.qpg",
+      "sha256": "aa23309fa1a22c6aaa628808fb3ddece6e1c6f3dbca2d154809524083870112a",
+      "glyphs": 1176,
+      "groups": 166
+    },
+    {
+      "page": 592,
+      "file": "pages/592.qpg",
+      "sha256": "28dca04edda7376f940f7468383bc42d84def116f74de8fa30d55c7e69adf261",
+      "glyphs": 1014,
+      "groups": 144
+    },
+    {
+      "page": 593,
+      "file": "pages/593.qpg",
+      "sha256": "f065067914fbcf7bc0e477a9280ebda4bb0a76308dd5f28f25555e5b9b783425",
+      "glyphs": 1005,
+      "groups": 142
+    },
+    {
+      "page": 594,
+      "file": "pages/594.qpg",
+      "sha256": "94aebe82ca015f2203d8fb5e75924127c0a64ab16aee53e60b1a25bcd0d55d5a",
+      "glyphs": 1020,
+      "groups": 143
+    },
+    {
+      "page": 595,
+      "file": "pages/595.qpg",
+      "sha256": "e7a7e88b298be2d613270e3123e405005262af57a8911a34f671fdb509d784a4",
+      "glyphs": 1398,
+      "groups": 175
+    },
+    {
+      "page": 596,
+      "file": "pages/596.qpg",
+      "sha256": "9691201ef9d94b6a91537e856c80f76cd971e9887ce7843c20e4d34be57ab210",
+      "glyphs": 688,
+      "groups": 101
+    },
+    {
+      "page": 597,
+      "file": "pages/597.qpg",
+      "sha256": "902f338ff24d13786c976f02e5cae176467789634de669239998e3393e7e84de",
+      "glyphs": 1062,
+      "groups": 150
+    },
+    {
+      "page": 598,
+      "file": "pages/598.qpg",
+      "sha256": "27591bec63fba52dd5e100527049a9a5f890fcb24c070b0d64a2c7d9fb84d0db",
+      "glyphs": 1129,
+      "groups": 153
+    },
+    {
+      "page": 599,
+      "file": "pages/599.qpg",
+      "sha256": "b3881a886dfa224c837b54dee7d739e4cbc15010fcc7ed96b2c98b8d1be8a3b0",
+      "glyphs": 781,
+      "groups": 112
+    },
+    {
+      "page": 600,
+      "file": "pages/600.qpg",
+      "sha256": "f907cda4c0ac0b40b5e0d917f9394e1caa715e655f0d1c385a7d6ea2126f0c97",
+      "glyphs": 704,
+      "groups": 98
+    },
+    {
+      "page": 601,
+      "file": "pages/601.qpg",
+      "sha256": "b3e443a6360c2b64519495f10582fbff5b645deede085f665072d5bfddffe9d6",
+      "glyphs": 776,
+      "groups": 102
+    },
+    {
+      "page": 602,
+      "file": "pages/602.qpg",
+      "sha256": "aade8f53de76242b4f7f377ae5056253ffd1b2860a56ea39491f65c81c351c65",
+      "glyphs": 640,
+      "groups": 87
+    },
+    {
+      "page": 603,
+      "file": "pages/603.qpg",
+      "sha256": "e83ac2e828c91ca3e4c643e4ea36cb8111bb0b2e287d10452967756b3099a46f",
+      "glyphs": 681,
+      "groups": 101
+    },
+    {
+      "page": 604,
+      "file": "pages/604.qpg",
+      "sha256": "8152cda4047c0296aa7046c64510b2305f68e428d42539e2574ea9c3bd89ec83",
+      "glyphs": 567,
+      "groups": 95
+    }
+  ]
+}
