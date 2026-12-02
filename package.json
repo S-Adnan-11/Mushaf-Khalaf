@@ -12,7 +12,7 @@
     "ios": "expo run:ios",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.ts",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.ts tests/*.test.mjs",
     "content:verify": "node scripts/verify-content.mjs",
     "check": "npm run typecheck && npm run lint && npm test && npm run content:verify",
     "prebuild": "expo prebuild"
