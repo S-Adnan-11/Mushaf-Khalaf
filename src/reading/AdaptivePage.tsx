@@ -1,19 +1,18 @@
-import React, { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { AccessibilityInfo, ActivityIndicator, FlatList, Pressable, View } from 'react-native';
-import Svg, { Defs, G, Path, Use } from 'react-native-svg';
+import React, { memo, useCallback, useLayoutEffect, useMemo, useRef } from 'react';
+import { ActivityIndicator, FlatList, Pressable, View } from 'react-native';
+import Svg from 'react-native-svg';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
-import { getGlyphPage, glyphDictionary, metadataFontPrefix } from './edition';
+import { metadataFontPrefix } from './edition';
 import { layoutPage, type GlyphPage, type GlyphWord, type ReadingRow } from './layout';
 import { Button, Txt } from '../ui';
 import { useReading } from '../store';
+import { GlyphDefinitions, GlyphDrawing } from './GlyphDrawing';
+import { useGlyphPage } from './useGlyphPage';
 
 const Row = memo(function Row({ row, onFocus }: { row: ReadingRow; onFocus: () => void }) {
-  const ids = [...new Set(row.words.flatMap(item => item.word.g.map(g => g[0])))];
   return <Pressable onPress={onFocus} accessible={false} style={{ width: row.width, height: row.height }}>
     <Svg width={row.width} height={row.height} viewBox={`0 0 ${row.width} ${row.height}`} accessible={false}>
-      <Defs>{ids.map(id => <Path id={id} key={id} d={glyphDictionary[id]!.d} />)}</Defs>
-      {row.words.map((item, index) => <G key={index}>{item.word.g.map(([id, x, y, size, color], i) => <Use key={i} href={`#${id}`} fill={color}
-        transform={`translate(${item.x + x * item.scale} ${row.baseline + y * item.scale}) scale(${size * item.scale / 1000} ${-size * item.scale / 1000})`} />)}</G>)}
+      <GlyphDefinitions rows={[row]} /><GlyphDrawing row={row} />
     </Svg>
   </Pressable>;
 });
@@ -60,15 +59,7 @@ export function AdaptivePage({ page, width, size, onTurn, onFocus, showOriginal 
   page: number; width: number; size: number; onTurn: (direction: number) => void; onFocus: () => void; showOriginal: () => void;
 }) {
   const { theme } = useReading();
-  const [loaded, setLoaded] = useState<GlyphPage | null>(null);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    let active = true;
-    getGlyphPage(page).then(value => {
-      if (active) { setLoaded(value); AccessibilityInfo.announceForAccessibility(`Page ${page}`); }
-    }).catch(() => { if (active) setFailed(true); });
-    return () => { active = false; };
-  }, [page]);
+  const { data: loaded, failed } = useGlyphPage(page);
   if (failed) return <View style={{ flex: 1, justifyContent: 'center', padding: 28, gap: 20 }}><Txt>This reading view could not be opened.</Txt><Button label="Open original page" onPress={showOriginal} /></View>;
   if (!loaded || loaded.page !== page) return <ActivityIndicator accessibilityLabel="Opening reading page" color={theme.accent} />;
   return <View style={{ flex: 1, width, backgroundColor: '#FFF' }}><LoadedPage page={loaded} width={width} size={size} onTurn={onTurn} onFocus={onFocus} /></View>;
