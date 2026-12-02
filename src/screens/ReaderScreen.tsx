@@ -24,6 +24,7 @@ function ZoomPage({ page, width, height, landscape, onTurn, onStep, onFocus, reg
   const [failed, setFailed] = useState(false);
   const [loading, setLoading] = useState(true);
   const [attempt, setAttempt] = useState(0);
+  const [glyphResolution, setGlyphResolution] = useState(1);
   const glyphs = useGlyphPage(page, view === 'mushaf');
   const entry = manifest.pages[page - 1]!;
   const sourceWidth = view === 'mushaf' ? MUSHAF_ASPECT * 1000 : entry.width;
@@ -52,16 +53,17 @@ function ZoomPage({ page, width, height, landscape, onTurn, onStep, onFocus, reg
   const zoom = useCallback((amount: number) => {
     const previous = scale.get();
     const target = amount === 0 ? (previous > 1.1 ? 1 : 2) : Math.max(1, Math.min(4, previous + amount));
+    if (view === 'mushaf') setGlyphResolution(Math.ceil(target));
     scale.set(withTiming(target, { duration: 180 }));
     const boundX = Math.max(0, (imageWidth * target - width) / 2);
     const boundY = Math.max(0, (imageHeight * target - height) / 2);
     x.set(withTiming(Math.max(-boundX, Math.min(boundX, x.get() * target / previous)), { duration: 180 }));
     y.set(withTiming(Math.max(-boundY, Math.min(boundY, y.get() * target / previous)), { duration: 180 }));
     AccessibilityInfo.announceForAccessibility(`Zoom ${Math.round(target * 100)} percent`);
-  }, [height, imageHeight, imageWidth, scale, width, x, y]);
+  }, [height, imageHeight, imageWidth, scale, view, width, x, y]);
   useEffect(() => { registerZoom(zoom); }, [registerZoom, zoom]);
   const pinch = usePinchGesture({
-    onActivate: e => { baseScale.set(scale.get()); baseX.set(x.get()); baseY.set(y.get()); focalX.set(e.focalX - width / 2); focalY.set(e.focalY - height / 2); },
+    onActivate: e => { baseScale.set(scale.get()); baseX.set(x.get()); baseY.set(y.get()); focalX.set(e.focalX - width / 2); focalY.set(e.focalY - height / 2); if (view === 'mushaf') scheduleOnRN(setGlyphResolution, 4); },
     onUpdate: e => {
       const target = Math.max(1, Math.min(4, baseScale.get() * e.scale));
       const ratio = target / baseScale.get();
@@ -69,6 +71,7 @@ function ZoomPage({ page, width, height, landscape, onTurn, onStep, onFocus, reg
       x.set(constrain((baseX.get() - focalX.get()) * ratio + focalX.get(), (imageWidth * target - width) / 2));
       y.set(constrain((baseY.get() - focalY.get()) * ratio + focalY.get(), (imageHeight * target - height) / 2));
     },
+    onDeactivate: () => { if (view === 'mushaf') scheduleOnRN(setGlyphResolution, Math.ceil(scale.get())); },
   });
   const pan = usePanGesture({
     minDistance: 12, maxPointers: 1,
@@ -99,7 +102,7 @@ function ZoomPage({ page, width, height, landscape, onTurn, onStep, onFocus, reg
       }
     }} style={{ width, height, justifyContent: 'center', alignItems: 'center' }}>
       <Animated.View style={[{ width: imageWidth, height: imageHeight, backgroundColor: '#FFF', borderRadius: 2 }, style]}>
-        {view === 'mushaf' ? glyphs.data && <MushafPage page={glyphs.data} width={imageWidth} height={imageHeight} />
+        {view === 'mushaf' ? glyphs.data && <MushafPage page={glyphs.data} width={imageWidth} height={imageHeight} resolution={glyphResolution} />
           : <Image key={attempt} source={pageAssets[page]} recyclingKey={`${page}-${attempt}`} style={{ width: '100%', height: '100%' }} contentFit="contain" transition={0} cachePolicy="memory" allowDownscaling={false} onLoad={() => setLoading(false)} onError={() => { setLoading(false); setFailed(true); }} />}
       </Animated.View>
     </View></GestureDetector>
