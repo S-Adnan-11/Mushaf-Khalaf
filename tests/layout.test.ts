@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { layoutPage, type GlyphPage, type GlyphWord } from '../src/reading/layout.ts';
+
+const word = (id: string, width: number, top = -14, bottom = 5): GlyphWord => ({
+  x: 0, w: width, t: top, b: bottom, g: [[id, 0, 0, 14, '#ff0000']],
+});
+
+test('narrow reading layouts wrap whole groups in RTL order without losing marks or colours', () => {
+  const words = [word('a', 31), word('b', 38, -20, 7), word('c', 44), word('d', 26)];
+  const page: GlyphPage = { page: 1, lines: [{ y: 120, centered: false, words }] };
+  const rows = layoutPage(page, 180, 32);
+  assert.ok(rows.length > 1);
+  assert.deepEqual(rows.flatMap(row => row.words.map(item => item.word)), words);
+  for (const row of rows) {
+    for (const [i, item] of row.words.entries()) {
+      assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= row.width + .001);
+      assert.ok(row.baseline + item.word.t * item.scale >= 0);
+      assert.ok(row.baseline + item.word.b * item.scale <= row.height);
+      if (i) assert.ok(item.x < row.words[i - 1]!.x);
+    }
+  }
+});
+
+test('large source ligatures fit intact and centred lines retain balanced margins', () => {
+  const phrase = word('phrase', 160, -21, 7);
+  const rows = layoutPage({ page: 2, lines: [{ y: 40, centered: true, words: [phrase] }] }, 280, 56);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0]!.words[0]!.word, phrase);
+  assert.ok(Math.abs(rows[0]!.words[0]!.x) < .001);
+  const centred = layoutPage({ page: 1, lines: [{ y: 10, centered: true, words: [word('a', 20), word('b', 20)] }] }, 320, 24)[0]!;
+  const first = centred.words[0]!; const last = centred.words.at(-1)!;
+  assert.ok(Math.abs((320 - first.x - first.word.w * first.scale) - last.x) < .001);
+});
+
+test('resizing and rotation change wrapping while preserving every source group', () => {
+  const words = Array.from({ length: 60 }, (_, i) => word(String(i), 15 + i % 8));
+  const page: GlyphPage = { page: 604, lines: [{ y: 10, centered: false, words }] };
+  const narrow = layoutPage(page, 288, 48);
+  const wide = layoutPage(page, 720, 32);
+  assert.ok(narrow.length > wide.length);
+  assert.deepEqual(narrow.flatMap(r => r.words.map(w => w.word.g)), wide.flatMap(r => r.words.map(w => w.word.g)));
+  for (const width of [NaN, 0, -1, Infinity]) assert.throws(() => layoutPage(page, width, 32));
+  assert.throws(() => layoutPage(page, 320, NaN));
+});
