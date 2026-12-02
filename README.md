@@ -2,10 +2,10 @@
 
 An offline Qur'an reader for Khalaf 'an Hamzah, built for Android and iOS with Expo and React Native.
 
-- Adaptive reading with larger, reflowable lettering and the original recitation markings.
-- All 604 printed pages remain available in Original view.
+- Traditional Mushaf pages with crisp lettering, the edition's printed line breaks and original recitation markings.
+- Large-text reading with adjustable, reflowable lettering; all 604 original scans remain available for reference.
 - Arabic and English surah index; search names, meanings, or chapter numbers.
-- Continuous page navigation, adjustable reading size, original-page pinch/pan and focus mode.
+- Continuous page navigation, adjustable reading size, page pinch/pan and focus mode.
 - Automatic reading-place restore and saved pages with personal labels.
 - Light, dark, and system appearance; configurable page-turning direction and screen wake behavior.
 - No account, advertisements, analytics, backend, or runtime downloads.
