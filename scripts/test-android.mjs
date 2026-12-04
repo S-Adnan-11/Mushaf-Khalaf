@@ -23,7 +23,16 @@ async function nodes() {
   try { lastXml = shell('cat', hierarchyPath); }
   catch { throw new HierarchyUnavailable('Android did not produce a fresh hierarchy'); }
   if (!lastXml.includes('<hierarchy') || !lastXml.includes('</hierarchy>')) throw new HierarchyUnavailable('Invalid Android hierarchy');
-  return [...lastXml.matchAll(/<node\b([^>]+)>/g)].map(match => Object.fromEntries([...match[1].matchAll(/([\w-]+)="([^"]*)"/g)].map(a => [a[1], decode(a[2])])));
+  const items = [...lastXml.matchAll(/<node\b([^>]+)>/g)].map(match => Object.fromEntries([...match[1].matchAll(/([\w-]+)="([^"]*)"/g)].map(a => [a[1], decode(a[2])])));
+  const fullscreenTip = items.some(n => n.text === 'Viewing full screen');
+  const acknowledge = fullscreenTip && items.find(n => n.text === 'Got it');
+  if (acknowledge) {
+    const b = acknowledge.bounds.match(/\d+/g).map(Number);
+    shell('input', 'tap', String(Math.round((b[0] + b[2]) / 2)), String(Math.round((b[1] + b[3]) / 2)));
+    await pause(350);
+    return nodes();
+  }
+  return items;
 }
 const area = node => { const b = node.bounds.match(/-?\d+/g).map(Number); return Math.max(0, b[2] - b[0]) * Math.max(0, b[3] - b[1]); };
 const matching = (items, label) => {
