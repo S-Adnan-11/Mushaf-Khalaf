@@ -87,6 +87,21 @@ test('source structure identifies every chapter heading and basmalah without col
   assert.ok(rows.some(row => row.kind === 'body'));
 });
 
+test('Al-Fath title is green and centered even though the source line is not flagged centered', () => {
+  const page = load(511);
+  assert.equal(page.lines[0]!.centered, false);
+  const rows = layoutViewportPage(page, 364, 719, prefix);
+  assert.deepEqual(rows.slice(0, 3).map(row => row.kind), ['heading', 'metadata', 'basmala']);
+  assert.deepEqual(rows[0]!.words.map(item => item.word), page.lines[0]!.words);
+  const row = rows[0]!, left = Math.min(...row.words.map(item => item.x));
+  const right = Math.max(...row.words.map(item => item.x + item.word.w * item.scale));
+  assert.ok(Math.abs(left - (364 - right)) < .001);
+  const svg = glyphSvg(rows, dictionary, 364, 719);
+  const actual = [...svg.matchAll(/<use xlink:href="#g([^"]+)" fill="([^"]+)"/g)];
+  const titleGlyphs = page.lines[0]!.words.reduce((count, word) => count + word.g.length, 0);
+  assert.ok(actual.slice(0, titleGlyphs).every(g => g[2] === READING_GREEN));
+});
+
 test('the native SVG document retains the complete original glyph sequence and colour spans', () => {
   const page = load(329);
   const rows = layoutViewportPage(page, 364, 719, prefix);

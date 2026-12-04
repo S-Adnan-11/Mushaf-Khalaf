@@ -2,14 +2,14 @@
   "expo": {
     "name": "Mushaf Khalaf",
     "slug": "mushaf-khalaf",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "orientation": "default",
     "icon": "./assets/brand/icon.png",
     "scheme": "mushafkhalaf",
     "userInterfaceStyle": "automatic",
     "ios": {
       "bundleIdentifier": "org.mushafkhalaf.app",
-      "buildNumber": "5",
+      "buildNumber": "6",
       "supportsTablet": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
@@ -29,7 +29,7 @@
     },
     "android": {
       "package": "org.mushafkhalaf.app",
-      "versionCode": 5,
+      "versionCode": 6,
       "allowBackup": false,
       "adaptiveIcon": {
         "foregroundImage": "./assets/brand/adaptive-icon.png",
