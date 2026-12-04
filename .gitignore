@@ -30,6 +30,15 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# Windows and local editor state
+Thumbs.db
+Desktop.ini
+.vscode/
+
+# Optional Python tooling environments
+.venv/
+venv/
+
 # local env files
 .env
 .env.*

@@ -1,0 +1,36 @@
+name: Bug or content discrepancy
+description: Report a reproducible app problem or an edition-page discrepancy.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain the actual and expected results. For content, include the page number and comparison source.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the reading page, appearance, fullscreen state, and gestures when relevant.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Find it under Settings → About app. For source builds, include the commit.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and OS
+      description: Include the model, OS version, and whether this was an emulator.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or additional details
+      description: Optional. Remove personal bookmark labels and private information from attachments.

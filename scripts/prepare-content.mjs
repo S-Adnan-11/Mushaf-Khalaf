@@ -3,7 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import sharp from 'sharp';
 
-// Original JPEGs stay untouched. Only these generated, optimized assets are bundled.
+// Original JPEGs stay untouched. WebPs are reference assets; the app bundles glyph data.
 const root = path.resolve(import.meta.dirname, '..');
 const hash = (bytes) => crypto.createHash('sha256').update(bytes).digest('hex');
 const sources = new Map();

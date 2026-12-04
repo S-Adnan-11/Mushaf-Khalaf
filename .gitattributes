@@ -7,6 +7,8 @@
 *.md text eol=lf
 *.yml text eol=lf
 *.ps1 text eol=lf
+*.py text eol=lf
+LICENSE text eol=lf
 *.jpg binary
 *.webp binary
 *.png binary

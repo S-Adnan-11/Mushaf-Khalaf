@@ -1,0 +1,22 @@
+name: Feature proposal
+description: Suggest a focused improvement to reading or development.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the reading or development task and its current difficulty.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Explain the intended result and any alternatives considered.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Content or platform considerations
+      description: Mention effects on the edition, offline operation, local data, or platforms if applicable.
