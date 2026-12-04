@@ -1,6 +1,6 @@
 # Edition data
 
-Adaptive reading uses positioned glyph outlines extracted from the same Khalaf 'an Hamzah edition as the original pages. It preserves the drawn Qur'an lettering, diacritics and per-glyph colours. Original view retains the printed pages.
+Mushaf and Large text use positioned glyph outlines extracted from the same Khalaf 'an Hamzah edition as the original pages. Both preserve the drawn Qur'an lettering, diacritics and per-glyph colours. Scans retains the original printed images.
 
 This is **glyph data**, not a normal Arabic Unicode transcription. The old PDF's custom font codes cannot safely be treated as Arabic characters. Copying verses, full-text search and speech output need a separately verified semantic text layer. No OCR text is used by this reader.
 
@@ -18,6 +18,10 @@ The source SHA-256 is `332f7c051172158d4ab03e93b09f1d3a9b7d0dd15b37c0aa625cc5143
 - `src/data/glyphPageAssets.ts`: static Metro asset references.
 
 Groups break only at source spaces that do not cross drawn ink. Some source ligatures contain several words; these stay intact and fit to the viewport. The glyph IDs provide drawing identity, not surah/ayah/word semantics. Consecutive body lines flow together when resized; centred source lines remain separate. Wrapping stays within the original page boundaries.
+
+Mushaf view preserves every source line and the horizontal positioning of its glyph groups. It uses a uniform page scale, balanced additional leading on full pages, and centred text blocks on sparse opening pages. Letterforms are never stretched. This edition has variable printed line counts; the renderer does not impose a different 15-line layout. Frame and folio are interface decoration, separate from the source lettering.
+
+Android SVG page detail refreshes for zoom and pinch, with an eight-megapixel and 4,094-pixel dimension budget. This keeps the cached glyph surface sharper when enlarged without allocating an unbounded page bitmap.
 
 Qur'anic letterforms come from the embedded source outlines. Unembedded ASCII chapter-count punctuation and digits use the existing SIL-licensed Noto Naskh Arabic font. Chapter-count lines retain their source spacing and fit on one row. They are metadata; the extractor refuses to substitute that font for Quranic letters or recitation marks. Original font software is not included as new application fonts.
 
