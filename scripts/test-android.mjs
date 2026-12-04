@@ -64,7 +64,7 @@ async function screenshot(name) {
   await fs.writeFile(path.join(output, `${name}.png`), call('exec-out', 'screencap', '-p'));
 }
 async function controls() {
-  if (matching(await nodes(), 'Show reading controls')) await tap('Show reading controls');
+  if (!matching(await nodes(), 'Close reader')) await tap(/^Typeset Mushaf, page \d+\./);
   await waitFor('Close reader');
 }
 async function adjust(label) {
@@ -94,13 +94,16 @@ try {
   await jumpPage(604); await waitFor(/^Typeset Mushaf, page 604\./); await screenshot('02-full-page-604');
   const quietBounds = (await waitFor(/^Typeset Mushaf, page 604\./)).bounds;
   await controls(); assert.equal((await waitFor('Next page')).enabled, 'false');
-  assert.equal((await waitFor(/^Typeset Mushaf, page 604\./)).bounds, quietBounds, 'Controls must not reflow the page');
+  assert.ok(area(await waitFor(/^Typeset Mushaf, page 604\./)) < area({ bounds: quietBounds }), 'Fullscreen gives the page the space occupied by normal controls');
   await tap('Reading options');
   assert.ok(!(await nodes()).some(n => /reading view$/.test(n['content-desc'] || '') || /Large text|Lettering size/.test(n.text || '')), 'Reading options contain no alternate views');
   await tap('Close dialog');
   await adjust('Zoom in'); await screenshot('03-zoom'); await adjust('Zoom out');
-  await tap('Enter focus mode'); await waitFor('Show reading controls'); await screenshot('04-focus'); await controls();
-  pass('Full-page layout, compact controls, accessible zoom and stable focus geometry');
+  await tap('Enter focus mode');
+  assert.equal((await waitFor(/^Typeset Mushaf, page 604\./)).bounds, quietBounds, 'Fullscreen restores the complete page viewport');
+  assert.ok(!matching(await nodes(), 'Close reader') && !matching(await nodes(), 'Next page'), 'Fullscreen contains only the reading surface');
+  await screenshot('04-focus'); await controls();
+  pass('Page-only fullscreen, normal controls, accessible zoom and fullscreen transitions');
   await tap('Previous page');
   const page603 = await waitFor(/^Typeset Mushaf, page 603\./);
   const b = page603.bounds.match(/\d+/g).map(Number), y = Math.round((b[1] + b[3]) / 2);
@@ -148,6 +151,7 @@ try {
   await tap('A guide to reading'); await screenshot('12-help-large-text'); await tap('Close dialog');
   pass('Large system text and reading guidance');
   await tap('About app'); await waitFor('Developer'); await screenshot('13-about-app');
+  await waitFor('Mushaf Khalaf app logo');
   assert.ok(!(await nodes()).some(n => /Made for quiet|Large text/.test(n.text || '')), 'Retired copy is absent');
   for (const [name, url] of [['GitHub', 'https://github.com/S-Adnan-11'], ['Website', 'https://s-adnan.dev']]) {
     await tap(`S. Adnan, ${name}, opens in browser`); await pause(800);
