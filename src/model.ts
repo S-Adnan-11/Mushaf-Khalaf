@@ -1,11 +1,8 @@
-import { DEFAULT_READING_SIZE, MAX_READING_SIZE, MIN_READING_SIZE } from './reading/layout.ts';
-
 export const TOTAL_PAGES = 604;
 export type Appearance = 'system' | 'light' | 'dark';
 export type Bookmark = { page: number; label: string; createdAt: string };
 export type Settings = {
   appearance: Appearance; keepAwake: boolean; haptics: boolean; rightToLeft: boolean;
-  readingView: 'mushaf' | 'adaptive'; readingSize: number;
 };
 export type ReadingState = {
   version: 1;
@@ -16,8 +13,7 @@ export type ReadingState = {
 };
 export const initialState: ReadingState = {
   version: 1, lastPage: null, lastReadAt: null, bookmarks: [],
-  settings: { appearance: 'system', keepAwake: true, haptics: true, rightToLeft: true,
-    readingView: 'mushaf', readingSize: DEFAULT_READING_SIZE },
+  settings: { appearance: 'system', keepAwake: true, haptics: true, rightToLeft: true },
 };
 export const isPage = (value: unknown): value is number => typeof value === 'number' && Number.isInteger(value) && value >= 1 && value <= TOTAL_PAGES;
 export const clampPage = (value: number) => Number.isFinite(value) ? Math.min(TOTAL_PAGES, Math.max(1, Math.round(value))) : 1;
@@ -56,9 +52,6 @@ export function decodeState(raw: string | null): ReadingState {
       keepAwake: typeof settings.keepAwake === 'boolean' ? settings.keepAwake : true,
       haptics: typeof settings.haptics === 'boolean' ? settings.haptics : true,
       rightToLeft: typeof settings.rightToLeft === 'boolean' ? settings.rightToLeft : true,
-      readingView: settings.readingView === 'adaptive' ? 'adaptive' : 'mushaf',
-      readingSize: typeof settings.readingSize === 'number' && Number.isFinite(settings.readingSize)
-        ? Math.max(MIN_READING_SIZE, Math.min(MAX_READING_SIZE, settings.readingSize)) : DEFAULT_READING_SIZE,
     },
   };
 }

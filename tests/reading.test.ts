@@ -38,20 +38,16 @@ test('malformed records do not become navigation targets or duplicate bookmarks'
   assert.equal(reducer(state, { type: 'read', page: -1, at: '' }), state);
 });
 
-test('existing saved places migrate to reading-view preferences without changing bookmarks', () => {
+test('retired reader preferences are discarded without losing saved places or other settings', () => {
   const old = { version: 1, lastPage: 192, bookmarks: [{ page: 604, label: 'Saved', createdAt: '2026-12-02T10:00:00Z' }], settings: { appearance: 'dark', rightToLeft: false } };
   const restored = decodeState(JSON.stringify(old));
   assert.equal(restored.lastPage, 192); assert.equal(restored.bookmarks[0]?.label, 'Saved');
-  assert.equal(restored.settings.readingView, 'mushaf'); assert.equal(restored.settings.readingSize, 32);
   assert.equal(restored.settings.appearance, 'dark'); assert.equal(restored.settings.rightToLeft, false);
-  const original = decodeState(JSON.stringify({ ...old, settings: { ...old.settings, readingView: 'original', readingSize: 44 } }));
-  assert.equal(original.settings.readingView, 'mushaf');
-  assert.equal(original.settings.readingSize, 44);
-  assert.deepEqual(original.bookmarks, restored.bookmarks);
-  assert.equal(decodeState(JSON.stringify({ ...old, settings: { readingSize: 10000 } })).settings.readingSize, 56);
-  for (const readingView of ['adaptive', 'mushaf'] as const) {
-    const saved = reducer(restored, { type: 'settings', settings: { readingView, readingSize: 40 } });
-    assert.deepEqual(decodeState(JSON.stringify(saved)), saved);
+  for (const readingView of ['original', 'adaptive', 'mushaf', null]) {
+    const saved = decodeState(JSON.stringify({ ...old, settings: { ...old.settings, readingView, readingSize: 10000 } }));
+    assert.deepEqual(saved, restored);
+    assert.ok(!Object.hasOwn(saved.settings, 'readingView'));
+    assert.ok(!Object.hasOwn(saved.settings, 'readingSize'));
   }
 });
 

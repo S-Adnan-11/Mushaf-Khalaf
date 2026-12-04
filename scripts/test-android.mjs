@@ -62,19 +62,16 @@ async function screenshot(name) {
   await pause(500);
   await fs.writeFile(path.join(output, `${name}.png`), call('exec-out', 'screencap', '-p'));
 }
-async function selectView(view) {
-  await tap('Change reading view'); await tap(`${view} reading view`);
-}
 async function controls() {
   if (matching(await nodes(), 'Show reading controls')) await tap('Show reading controls');
   await waitFor('Close reader');
 }
 async function adjust(label) {
-  await controls(); await tap('Change reading view'); await tap(label);
+  await controls(); await tap('Reading options'); await tap(label);
   if (matching(await nodes(), 'Close dialog')) await tap('Close dialog');
 }
 async function jumpPage(number) {
-  const current = (await nodes()).find(n => /^Typeset Mushaf, page |^Adaptive reading, page /.test(n['content-desc'] || ''));
+  const current = (await nodes()).find(n => /^Typeset Mushaf, page |^Loading Mushaf, page /.test(n['content-desc'] || ''));
   if (current) { await controls(); await tap(/^Page \d+ of 604\. Go to page$/); }
   else await tap('Go to a page');
   await tap('Page number'); shell('input', 'text', String(number)); await tap('Open page');
@@ -97,8 +94,8 @@ try {
   const quietBounds = (await waitFor(/^Typeset Mushaf, page 604\./)).bounds;
   await controls(); assert.equal((await waitFor('Next page')).enabled, 'false');
   assert.equal((await waitFor(/^Typeset Mushaf, page 604\./)).bounds, quietBounds, 'Controls must not reflow the page');
-  await tap('Change reading view');
-  assert.ok(!(await nodes()).some(n => n['content-desc'] === 'original reading view'), 'Source scans are excluded from runtime views');
+  await tap('Reading options');
+  assert.ok(!(await nodes()).some(n => /reading view$/.test(n['content-desc'] || '') || /Large text|Lettering size/.test(n.text || '')), 'Reading options contain no alternate views');
   await tap('Close dialog');
   await adjust('Zoom in'); await screenshot('03-zoom'); await adjust('Zoom out');
   await tap('Enter focus mode'); await waitFor('Show reading controls'); await screenshot('04-focus'); await controls();
@@ -110,18 +107,7 @@ try {
   await waitFor(/^Typeset Mushaf, page 604\./); pass('Prepared right-to-left page swipe and last-page boundary');
   await tap('Close reader'); shell('am', 'force-stop', pkg); shell('am', 'start', '-n', `${pkg}/.MainActivity`);
   const continued = await waitFor(/^Continue reading .*page 604$/); await tap(continued['content-desc']);
-  await waitFor(/^Typeset Mushaf, page 604\./); await controls(); pass('Page and Mushaf preference survive cold start');
-  await selectView('adaptive'); await waitFor('Adaptive reading, page 604'); await screenshot('05-large-text');
-  await adjust('Increase reading size'); await adjust('Increase reading size'); await screenshot('05-large-text-resized');
-  const rb = (await waitFor('Adaptive reading, page 604')).bounds.match(/\d+/g).map(Number), rx = Math.round((rb[0] + rb[2]) / 2);
-  shell('input', 'swipe', String(rx), String(rb[3] - 70), String(rx), String(rb[1] + 70), '500');
-  await adjust('Decrease reading size'); await screenshot('05-large-text-scroll-anchor');
-  await tap('Enter focus mode'); await waitFor('Show reading controls'); await controls();
-  pass('Adjustable large text, scrolling, resize anchor and focus');
-  await tap('Previous page'); await waitFor('Adaptive reading, page 603');
-  const ab = (await waitFor('Adaptive reading, page 603')).bounds.match(/\d+/g).map(Number), ay = Math.round((ab[1] + ab[3]) / 2);
-  shell('input', 'swipe', String(ab[0] + 45), String(ay), String(ab[2] - 45), String(ay), '350');
-  await waitFor('Adaptive reading, page 604'); pass('Large-text page swipe');
+  await waitFor(/^Typeset Mushaf, page 604\./); await controls(); pass('Page survives cold start in the single Mushaf reader');
   await tap('Bookmark page 604'); await waitFor('Remove bookmark from page 604');
   await tap('Close reader'); await tap('Saved'); await tap('Edit bookmark for page 604'); await tap('Bookmark label');
   shell('input', 'text', 'Evening%srecitation'); await tap('Save label'); await waitFor('Evening recitation'); await screenshot('06-saved');
@@ -131,9 +117,9 @@ try {
   await tap('Saved'); await waitFor('Evening recitation'); await tap('Settings');
   assert.equal((await waitFor('dark appearance')).checked, 'true');
   assert.equal((await waitFor('Turn pages left to right')).checked, 'true');
-  assert.equal((await waitFor('adaptive reading view')).checked, 'true');
-  pass('Cold-start persistence of bookmark, label, theme, view and reading direction');
-  await tap('mushaf reading view'); await tap('Mushaf'); await tap('Search surahs by name or number'); shell('input', 'text', 'Ghafir');
+  assert.ok(!(await nodes()).some(n => /reading view$/.test(n['content-desc'] || '')), 'Settings contain no reading-view picker');
+  pass('Cold-start persistence of bookmark, label, theme and reading direction');
+  await tap('Mushaf'); await tap('Search surahs by name or number'); shell('input', 'text', 'Ghafir');
   await waitFor('The Forgiver'); await screenshot('08-search'); await tap('Clear search'); shell('input', 'keyevent', 'KEYCODE_BACK');
   pass('Surah search and corrected metadata');
   await jumpPage(1); await waitFor(/^Typeset Mushaf, page 1\./); await controls();
@@ -151,10 +137,6 @@ try {
   await waitFor(/^Typeset Mushaf, page 515\./); await screenshot('10-landscape-panned');
   shell('settings', 'put', 'system', 'user_rotation', '0'); await pause(1000); await waitFor(/^Typeset Mushaf, page 515\./);
   pass('Shared-surah page, rotation and landscape vertical panning');
-  await selectView('adaptive'); await waitFor('Adaptive reading, page 515');
-  shell('settings', 'put', 'system', 'user_rotation', '1'); await pause(1400); await waitFor('Adaptive reading, page 515'); await screenshot('11-large-text-landscape');
-  shell('settings', 'put', 'system', 'user_rotation', '0'); await pause(1000);
-  pass('Large-text rotation');
   await tap('Close reader'); shell('settings', 'put', 'system', 'font_scale', '1.5'); await pause(900);
   await tap('Settings'); await screenshot('12-large-system-text');
   for (let i = 0; i < 6 && !matching(await nodes(), 'A guide to reading'); i++) {
@@ -164,6 +146,16 @@ try {
   }
   await tap('A guide to reading'); await screenshot('12-help-large-text'); await tap('Close dialog');
   pass('Large system text and reading guidance');
+  await tap('About app'); await waitFor('Developer'); await screenshot('13-about-app');
+  assert.ok(!(await nodes()).some(n => /Made for quiet|Large text/.test(n.text || '')), 'Retired copy is absent');
+  for (const [name, url] of [['GitHub', 'https://github.com/S-Adnan-11'], ['Website', 'https://s-adnan.dev']]) {
+    await tap(`S. Adnan, ${name}, opens in browser`); await pause(800);
+    const activity = shell('dumpsys', 'activity', 'activities');
+    assert.ok(activity.includes(url), `${name} must open the correct browser URL`);
+    await fs.writeFile(path.join(output, `link-${name.toLowerCase()}.txt`), activity);
+    shell('input', 'keyevent', 'KEYCODE_BACK'); await waitFor('Developer');
+  }
+  await tap('Close dialog'); pass('About app, developer links and external browser intents');
   const pid = shell('pidof', pkg).trim(); assert.ok(pid, 'Application remains alive');
   const logs = call('logcat', '-d', `--pid=${pid}`, '-t', '1500').toString();
   await fs.writeFile(path.join(output, 'app-logcat.txt'), logs);

@@ -5,9 +5,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useReading } from './store';
 import { fonts } from './theme';
 
-export type IconName = 'book' | 'bookmark' | 'settings' | 'search' | 'left' | 'right' | 'close' | 'check' | 'sun' | 'moon' | 'expand' | 'plus' | 'minus' | 'grid' | 'info' | 'edit' | 'arrow' | 'leaf' | 'type';
+export type IconName = 'book' | 'bookmark' | 'settings' | 'search' | 'left' | 'right' | 'close' | 'check' | 'sun' | 'moon' | 'expand' | 'plus' | 'minus' | 'grid' | 'info' | 'edit' | 'arrow' | 'leaf' | 'github' | 'globe';
 const paths: Record<IconName, string> = {
-  type: 'M3 19 9 5l6 14M5 14h8M17 11h5M19.5 11v8',
+  github: 'M9 19c-4.3 1.4-4.3-2.5-6-3M15 22v-3.9a3.4 3.4 0 0 0-1-2.6c3.3-.4 6.7-1.6 6.7-7.3A5.7 5.7 0 0 0 19 4.3a5.3 5.3 0 0 0-.1-3.8S17.6.1 15 1.9a13.4 13.4 0 0 0-7 0C5.4.1 4.1.5 4.1.5A5.3 5.3 0 0 0 4 4.3a5.7 5.7 0 0 0-1.7 4c0 5.7 3.4 6.9 6.7 7.3A3.4 3.4 0 0 0 8 18.1V22',
+  globe: 'M2 12h20M12 2a17 17 0 0 1 0 20 17 17 0 0 1 0-20Z',
   book: 'M12 5C9 3 5.5 2.8 2 3.5v15C5.5 17.8 9 18 12 20c3-2 6.5-2.2 10-1.5v-15C18.5 2.8 15 3 12 5Zm0 0v15M5 7c1.5 0 3 .3 4 1M15 8c1-.7 2.5-1 4-1',
   bookmark: 'M6 3h12v18l-6-4-6 4V3Z',
   settings: 'M10 3h4l.6 3 2.4 1.4 2.9-1 2 3.4-2.3 2v2.8l2.3 2-2 3.4-2.9-1-2.4 1.4-.6 3h-4l-.6-3L7 19l-2.9 1-2-3.4 2.3-2v-2.8l-2.3-2 2-3.4 2.9 1L9.4 6 10 3Z',
@@ -24,6 +25,7 @@ export function Icon({ name, size = 22, color, filled = false }: { name: IconNam
   return <Svg width={size} height={size} viewBox="0 0 24 24" fill="none" accessible={false}>
     <Path d={paths[name]} stroke={color || theme.ink} fill={filled && name === 'bookmark' ? color || theme.ink : 'none'} strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
     {(name === 'sun' || name === 'settings' || name === 'info') && <Circle cx="12" cy={name === 'settings' ? '13' : '12'} r={name === 'info' ? 10 : 4} stroke={color || theme.ink} strokeWidth={1.6} />}
+    {name === 'globe' && <Circle cx="12" cy="12" r="10" stroke={color || theme.ink} strokeWidth={1.6} />}
   </Svg>;
 }
 export function Txt({ style, ...props }: TextProps) {
