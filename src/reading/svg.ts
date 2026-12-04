@@ -10,7 +10,7 @@ export function readingColor(kind: ReadingRow['kind'], color: string): string {
   return kind !== 'body' && color === '#000000' ? READING_GREEN : color;
 }
 
-// Render on one native surface while retaining every source outline and colour.
+// Draw original outlines with source body colours and green headings/basmalah.
 export function glyphSvg(rows: ReadingRow[], dictionary: GlyphDictionary, width: number, height: number, pixels = 1): string {
   const ids = [...new Set(rows.flatMap(row => row.words.flatMap(item => item.word.g.map(g => g[0]))))];
   const definitions = ids.map(id => `<path id="g${id}" d="${dictionary[id]!.d}"/>`).join('');
