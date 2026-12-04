@@ -16,6 +16,8 @@ The script generates the native project, verifies source and content, builds a s
 
 The generated project uses development signing. Configure a secure production upload key or managed signing before submitting a store build. Keep keys, passwords and provisioning credentials outside source control. The local bundle command alone does not configure production signing.
 
+For direct APK updates, keep the package ID and signing certificate unchanged and increment `android.versionCode`. A different certificate prevents normal installation over the existing app. Keep the signing identity available for future updates; generating a new key for each build breaks that continuity. See [Android app signing](https://developer.android.com/studio/publish/app-signing).
+
 ## EAS and iOS
 
 `eas.json` defines an internal APK profile and a production App Bundle/iOS profile. Configure the EAS project and platform credentials in your own developer account before using these profiles. For a local iOS build, run `npm run ios` on macOS with a supported Xcode toolchain.

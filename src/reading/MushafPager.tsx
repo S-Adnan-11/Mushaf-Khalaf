@@ -138,6 +138,8 @@ export function MushafPager({ page, width, height, rightToLeft, onPage, onFocus,
   const gestures = useCompetingGestures(useSimultaneousGestures(pinch, pan), useExclusiveGestures(doubleTap, tap));
   return <View style={{ width, height }}><GestureDetector gesture={gestures}><View collapsable={false} accessible accessibilityRole="image"
     accessibilityLabel={`${loaded.includes(page) ? 'Typeset Mushaf' : 'Loading Mushaf'}, page ${page}. ${pageTitle(page)}. Pinch or use reading options to zoom.`}
+    accessibilityHint="Tap once to show or hide reading controls."
+    onAccessibilityTap={onFocus}
     accessibilityActions={[{ name: 'activate', label: 'Show or hide reading controls' }, { name: 'increment', label: 'Next page' }, { name: 'decrement', label: 'Previous page' }, { name: 'panDown', label: 'Read further down this page' }, { name: 'panUp', label: 'Read further up this page' }]}
     onAccessibilityAction={event => {
       const name = event.nativeEvent.actionName;

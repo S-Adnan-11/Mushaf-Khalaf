@@ -2,9 +2,8 @@ import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { validatePage } from '../src/reading/validate.ts';
-import { layoutPage } from '../src/reading/layout.ts';
 import { layoutViewportPage } from '../src/reading/pageLayout.ts';
-import { glyphSvg } from '../src/reading/svg.ts';
+import { glyphSvg, readingColor } from '../src/reading/svg.ts';
 
 const root = new URL('../assets/edition/', import.meta.url);
 const read = file => fs.readFile(new URL(file, root));
@@ -36,13 +35,6 @@ for (const [i, entry] of manifest.pages.entries()) {
   const count = page.lines.reduce((total, line) => total + line.words.reduce((sum, word) => sum + word.g.length, 0), 0);
   assert.equal(count, entry.glyphs);
   assert.ok(references.includes(`${entry.page}: require('../../assets/edition/${entry.file}')`));
-  const rows = layoutPage(page, 288, 56, `${manifest.metadataFontSha256.slice(0, 16)}-`);
-  assert.equal(rows.reduce((sum, row) => sum + row.words.reduce((n, item) => n + item.word.g.length, 0), 0), count);
-  for (const row of rows) for (const item of row.words) {
-    assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= 288.001);
-    assert.ok(row.baseline + item.word.t * item.scale >= 0);
-    assert.ok(row.baseline + item.word.b * item.scale <= row.height);
-  }
   glyphs += count;
   for (const [width, height] of [[288, 520], [360, 720], [760, 1080], [320, 240]]) {
     const composed = layoutViewportPage(page, width, height, `${manifest.metadataFontSha256.slice(0, 16)}-`);
@@ -54,7 +46,7 @@ for (const [i, entry] of manifest.pages.entries()) {
     if (width === 360) {
       const svg = glyphSvg(composed, dictionary, width, height);
       assert.deepEqual([...svg.matchAll(/<use xlink:href="#g([^"]+)" fill="([^"]+)"/g)].map(match => [match[1], match[2]]),
-        page.lines.flatMap(line => line.words.flatMap(word => word.g.map(g => [g[0], g[4]]))));
+        composed.flatMap(row => row.words.flatMap(item => item.word.g.map(g => [g[0], readingColor(row.kind, g[4])]))));
     }
   }
 }

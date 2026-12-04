@@ -7,3 +7,5 @@ The app stores your last reading page, bookmarks, bookmark labels, and reading p
 The Qur’an pages and interface fonts are bundled with the app. No content downloads or network connection are required. The Android release does not request internet access. The app does not request access to your microphone, camera, contacts, location, photos, or notifications.
 
 The app does not operate a service that collects personal data. App stores and operating systems may separately process diagnostics under their own privacy settings and policies.
+
+The About app panel includes links to the developer's GitHub profile and website. These open in your browser when tapped. The external sites use their own privacy policies; no reading history or saved pages are included in those links.
