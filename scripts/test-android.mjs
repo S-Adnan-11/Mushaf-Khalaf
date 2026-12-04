@@ -72,6 +72,18 @@ async function screenshot(name) {
   await pause(500);
   await fs.writeFile(path.join(output, `${name}.png`), call('exec-out', 'screencap', '-p'));
 }
+async function revealSheetItem(label) {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const items = await nodes(), item = matching(items, label);
+    if (item) { const b = item.bounds.match(/\d+/g).map(Number); if (b[3] - b[1] >= 32) return; }
+    const scroll = items.find(n => n.scrollable === 'true');
+    assert.ok(scroll, `A scrollable sheet must reveal ${label}`);
+    const b = scroll.bounds.match(/\d+/g).map(Number), x = Math.round((b[0] + b[2]) / 2);
+    shell('input', 'swipe', String(x), String(b[3] - 80), String(x), String(b[1] + 80), '400');
+    await pause(350);
+  }
+  throw Error(`Sheet item is not reachable: ${label}`);
+}
 async function controls() {
   if (!matching(await nodes(), 'Close reader')) await tap(/^Typeset Mushaf, page \d+\./);
   await waitFor('Close reader');
@@ -170,15 +182,16 @@ try {
   }
   await tap('A guide to reading'); await screenshot('12-help-large-text'); await tap('Close dialog');
   pass('Large system text and reading guidance');
-  await tap('About app'); await waitFor('Developer'); await screenshot('13-about-app');
-  await waitFor('Mushaf Khalaf app logo');
+  await tap('About app'); await waitFor('Mushaf Khalaf app logo'); await screenshot('13-about-app');
+  await revealSheetItem('Developer');
   assert.ok(!(await nodes()).some(n => /Made for quiet|Large text/.test(n.text || '')), 'Retired copy is absent');
   for (const [name, url] of [['GitHub', 'https://github.com/S-Adnan-11'], ['Website', 'https://s-adnan.dev']]) {
+    await revealSheetItem(`S. Adnan, ${name}, opens in browser`);
     await tap(`S. Adnan, ${name}, opens in browser`); await pause(800);
     const activity = shell('dumpsys', 'activity', 'activities');
     assert.ok(activity.includes(url), `${name} must open the correct browser URL`);
     await fs.writeFile(path.join(output, `link-${name.toLowerCase()}.txt`), activity);
-    shell('input', 'keyevent', 'KEYCODE_BACK'); await waitFor('Developer');
+    shell('input', 'keyevent', 'KEYCODE_BACK'); await waitFor('About app');
   }
   await tap('Close dialog'); pass('About app, developer links and external browser intents');
   const pid = shell('pidof', pkg).trim(); assert.ok(pid, 'Application remains alive');
