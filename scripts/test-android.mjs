@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 const serial = process.env.ANDROID_SERIAL || 'emulator-5556';
 const adb = process.env.ADB_PATH || path.join(process.env.ANDROID_HOME || '', 'platform-tools', process.platform === 'win32' ? 'adb.exe' : 'adb');
 const pkg = 'org.mushafkhalaf.app';
+const hierarchyPath = '/data/local/tmp/mushaf-review.xml';
 const output = process.env.MUSHAF_REVIEW_OUTPUT
   ? path.resolve(process.env.MUSHAF_REVIEW_OUTPUT)
   : await fs.mkdtemp(path.join(os.tmpdir(), 'mushaf-android-'));
@@ -17,9 +18,9 @@ const decode = s => s.replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&
 let lastXml = '';
 class HierarchyUnavailable extends Error {}
 async function nodes() {
-  shell('rm', '-f', '/sdcard/mushaf-review.xml');
-  shell('uiautomator', 'dump', '/sdcard/mushaf-review.xml');
-  try { lastXml = shell('cat', '/sdcard/mushaf-review.xml'); }
+  shell('rm', '-f', hierarchyPath);
+  shell('uiautomator', 'dump', hierarchyPath);
+  try { lastXml = shell('cat', hierarchyPath); }
   catch { throw new HierarchyUnavailable('Android did not produce a fresh hierarchy'); }
   if (!lastXml.includes('<hierarchy') || !lastXml.includes('</hierarchy>')) throw new HierarchyUnavailable('Invalid Android hierarchy');
   return [...lastXml.matchAll(/<node\b([^>]+)>/g)].map(match => Object.fromEntries([...match[1].matchAll(/([\w-]+)="([^"]*)"/g)].map(a => [a[1], decode(a[2])])));
