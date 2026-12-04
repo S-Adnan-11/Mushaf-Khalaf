@@ -10,9 +10,9 @@ export function SavedScreen({ openPage }: { openPage: (page: number) => void }) 
   const { state, dispatch, theme, feedback } = useReading();
   const [editing, setEditing] = useState<Bookmark | null>(null);
   const [label, setLabel] = useState('');
-  return <View style={{ flex: 1 }}><PageHeader title="Saved pages" subtitle="RETURN WITH EASE" />
+  return <View style={{ flex: 1 }}><PageHeader title="Saved pages" subtitle="" />
     <FlatList data={state.bookmarks} keyExtractor={item => String(item.page)} contentContainerStyle={{ padding: 24, paddingTop: 0, gap: 12, flexGrow: 1 }} showsVerticalScrollIndicator={false}
-      ListHeaderComponent={<Txt style={{ color: theme.muted, fontSize: 13, marginBottom: 14 }}>{state.bookmarks.length ? `${state.bookmarks.length} saved ${state.bookmarks.length === 1 ? 'page' : 'pages'} · kept on this device` : 'Your places in the Qur’an, kept close.'}</Txt>}
+      ListHeaderComponent={state.bookmarks.length ? <Txt style={{ color: theme.muted, fontSize: 13, marginBottom: 14 }}>{state.bookmarks.length} saved {state.bookmarks.length === 1 ? 'page' : 'pages'}</Txt> : undefined}
       ListEmptyComponent={<View style={{ flex: 1, justifyContent: 'center', paddingBottom: 80 }}><EmptyState icon="bookmark" title="Keep a place to return" detail="Tap the bookmark in the reader to save a page. Add a personal label to find it again easily." action={<Button label={state.lastPage ? 'Return to reading' : 'Begin reading'} icon="book" onPress={() => openPage(state.lastPage || 1)} />} /></View>}
       renderItem={({ item }) => <View style={{ borderWidth: 1, borderColor: theme.line, backgroundColor: theme.surface, borderRadius: 18, flexDirection: 'row', alignItems: 'center', padding: 12 }}>
         <Pressable accessibilityRole="button" accessibilityLabel={`Read saved page ${item.page}, ${item.label || pageTitle(item.page)}`} onPress={() => openPage(item.page)} style={({ pressed }) => ({ flexDirection: 'row', alignItems: 'center', flex: 1, gap: 15, padding: 4, opacity: pressed ? 0.5 : 1 })}>

@@ -12,6 +12,8 @@ import manifest from '../data/content-manifest.json';
 import { useReading } from '../store';
 import { fonts } from '../theme';
 import { Button, Eyebrow, IconButton, Txt } from '../ui';
+import { AdaptivePage } from '../reading/AdaptivePage';
+import { MAX_READING_SIZE, MIN_READING_SIZE } from '../reading/layout';
 
 function ZoomPage({ page, width, height, landscape, onTurn, onStep, onFocus, registerZoom }: { page: number; width: number; height: number; landscape: boolean; onTurn: (delta: number) => void; onStep: (delta: number) => void; onFocus: () => void; registerZoom: (fn: (amount: number) => void) => void }) {
   const { theme } = useReading();
@@ -107,6 +109,13 @@ export function ReaderScreen({ page, setPage, close, jump, focus, setFocus }: { 
   const [announcement, setAnnouncement] = useState('');
   const registerZoom = useCallback((fn: (amount: number) => void) => setZoomFn(() => fn), []);
   const selected = state.bookmarks.some(b => b.page === page);
+  const adaptive = state.settings.readingView === 'adaptive';
+  const resize = (amount: number) => {
+    if (!adaptive) { zoomFn(amount * .5); return; }
+    const readingSize = Math.max(MIN_READING_SIZE, Math.min(MAX_READING_SIZE, state.settings.readingSize + amount * 4));
+    dispatch({ type: 'settings', settings: { readingSize } });
+    AccessibilityInfo.announceForAccessibility(`Reading size ${readingSize}`);
+  };
   const chapter = chaptersAt(page)[0];
   const move = useCallback((delta: number) => {
     const target = page + delta;
@@ -130,10 +139,12 @@ export function ReaderScreen({ page, setPage, close, jump, focus, setFocus }: { 
   return <View style={{ flex: 1, backgroundColor: theme.bg }}>
     {!focus && <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 10, paddingVertical: landscape ? 2 : 9, borderBottomWidth: 1, borderColor: theme.line }}>
       <IconButton icon="left" label="Close reader" onPress={close} /><Pressable accessibilityRole="button" accessibilityLabel={`Page ${page}. Go to a page`} onPress={jump} style={{ flex: 1, paddingHorizontal: 8 }}><Txt numberOfLines={1} style={{ fontFamily: fonts.bold, fontSize: 14 }}>{pageTitle(page)}</Txt><Txt style={{ fontSize: 10, color: theme.muted, lineHeight: 16, letterSpacing: 0.8 }}>KHALAF ‘AN HAMZAH · PAGE {page}</Txt></Pressable>
+      <IconButton icon={adaptive ? 'book' : 'grid'} label={adaptive ? 'Show original page' : 'Use adaptive reading'} onPress={() => { dispatch({ type: 'settings', settings: { readingView: adaptive ? 'original' : 'adaptive' } }); feedback(); }} />
       <IconButton icon="bookmark" label={selected ? `Remove bookmark from page ${page}` : `Bookmark page ${page}`} selected={selected} onPress={() => { dispatch({ type: 'toggleBookmark', page, at: new Date().toISOString() }); feedback(); const message = selected ? 'Bookmark removed' : 'Page saved to bookmarks'; setAnnouncement(message); AccessibilityInfo.announceForAccessibility(message); }} />
     </View>}
     <View onLayout={e => { const { width, height } = e.nativeEvent.layout; setViewport({ width, height }); }} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
-      <ZoomPage key={`${page}-${viewport.width}`} page={page} width={viewport.width} height={viewport.height} landscape={landscape} onTurn={swipe} onStep={move} onFocus={() => setFocus(!focus)} registerZoom={registerZoom} />
+      {adaptive ? <AdaptivePage key={page} page={page} width={viewport.width} size={state.settings.readingSize} onTurn={swipe} onFocus={() => setFocus(!focus)} showOriginal={() => dispatch({ type: 'settings', settings: { readingView: 'original' } })} />
+        : <ZoomPage key={`${page}-${viewport.width}`} page={page} width={viewport.width} height={viewport.height} landscape={landscape} onTurn={swipe} onStep={move} onFocus={() => setFocus(!focus)} registerZoom={registerZoom} />}
       {!!announcement && <View pointerEvents="none" style={{ position: 'absolute', bottom: 14, paddingHorizontal: 18, paddingVertical: 10, borderRadius: 30, backgroundColor: theme.hero }}><Txt accessibilityLiveRegion="polite" style={{ color: theme.heroText, fontSize: 12 }}>{announcement}</Txt></View>}
     </View>
     {focus ? <Pressable accessibilityRole="button" accessibilityLabel="Show reading controls" onPress={() => setFocus(false)} style={{ position: 'absolute', right: 12, bottom: 14, minHeight: 44, minWidth: 72, borderRadius: 22, paddingHorizontal: 14, backgroundColor: theme.surface, borderWidth: 1, borderColor: theme.line, justifyContent: 'center', alignItems: 'center', opacity: 0.85 }}><Txt style={{ fontSize: 11 }}>{page} / {TOTAL_PAGES}</Txt></Pressable> : landscape ? <View style={{ flexDirection: 'row', alignItems: 'center', borderTopWidth: 1, borderColor: theme.line, paddingHorizontal: 14, paddingVertical: 5, gap: 12 }}>
@@ -143,7 +154,7 @@ export function ReaderScreen({ page, setPage, close, jump, focus, setFocus }: { 
         <IconButton icon={state.settings.rightToLeft ? 'left' : 'right'} label="Next page" disabled={page === TOTAL_PAGES} onPress={() => move(1)} />
       </View>
       <View style={{ width: 1, height: 24, backgroundColor: theme.line }} />
-      <IconButton icon="minus" label="Zoom out" onPress={() => zoomFn(-0.5)} /><IconButton icon="plus" label="Zoom in" onPress={() => zoomFn(0.5)} /><IconButton icon="expand" label="Enter focus mode" onPress={() => setFocus(true)} />
+      <IconButton icon="minus" label={adaptive ? 'Decrease reading size' : 'Zoom out'} disabled={adaptive && state.settings.readingSize <= MIN_READING_SIZE} onPress={() => resize(-1)} /><IconButton icon="plus" label={adaptive ? 'Increase reading size' : 'Zoom in'} disabled={adaptive && state.settings.readingSize >= MAX_READING_SIZE} onPress={() => resize(1)} /><IconButton icon="expand" label="Enter focus mode" onPress={() => setFocus(true)} />
     </View> : <View style={{ borderTopWidth: 1, borderColor: theme.line, paddingHorizontal: 20, paddingTop: 10, paddingBottom: 8 }}>
       <View style={{ flexDirection: state.settings.rightToLeft ? 'row-reverse' : 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
         <IconButton icon={state.settings.rightToLeft ? 'right' : 'left'} label="Previous page" disabled={page === 1} onPress={() => move(-1)} style={{ backgroundColor: theme.soft }} />
@@ -151,7 +162,7 @@ export function ReaderScreen({ page, setPage, close, jump, focus, setFocus }: { 
         <IconButton icon={state.settings.rightToLeft ? 'left' : 'right'} label="Next page" disabled={page === TOTAL_PAGES} onPress={() => move(1)} style={{ backgroundColor: theme.soft }} />
       </View>
       <View accessible accessibilityRole="progressbar" accessibilityLabel="Position in the Mushaf" accessibilityValue={{ min: 1, max: TOTAL_PAGES, now: page }} style={{ height: 3, borderRadius: 3, backgroundColor: theme.line, marginTop: 11, marginBottom: 7, overflow: 'hidden', flexDirection: state.settings.rightToLeft ? 'row-reverse' : 'row' }}><View style={{ width: `${page / TOTAL_PAGES * 100}%`, backgroundColor: theme.accent, height: 3 }} /></View>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}><View style={{ flexDirection: 'row' }}><IconButton icon="minus" label="Zoom out" onPress={() => zoomFn(-0.5)} /><IconButton icon="plus" label="Zoom in" onPress={() => zoomFn(0.5)} /></View><Eyebrow>PINCH TO ZOOM</Eyebrow><IconButton icon="expand" label="Enter focus mode" onPress={() => setFocus(true)} /></View>
+      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}><View style={{ flexDirection: 'row' }}><IconButton icon="minus" label={adaptive ? 'Decrease reading size' : 'Zoom out'} disabled={adaptive && state.settings.readingSize <= MIN_READING_SIZE} onPress={() => resize(-1)} /><IconButton icon="plus" label={adaptive ? 'Increase reading size' : 'Zoom in'} disabled={adaptive && state.settings.readingSize >= MAX_READING_SIZE} onPress={() => resize(1)} /></View><Eyebrow>{adaptive ? 'READING SIZE' : 'PINCH TO ZOOM'}</Eyebrow><IconButton icon="expand" label="Enter focus mode" onPress={() => setFocus(true)} /></View>
     </View>}
   </View>;
 }

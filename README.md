@@ -2,9 +2,10 @@
 
 An offline Qur'an reader for Khalaf 'an Hamzah, built for Android and iOS with Expo and React Native.
 
-- All 604 scanned pages included, with the original recitation markings.
+- Adaptive reading with larger, reflowable lettering and the original recitation markings.
+- All 604 printed pages remain available in Original view.
 - Arabic and English surah index; search names, meanings, or chapter numbers.
-- Continuous page navigation, pinch/pan, double-tap zoom, accessible zoom controls, and focus mode.
+- Continuous page navigation, adjustable reading size, original-page pinch/pan and focus mode.
 - Automatic reading-place restore and saved pages with personal labels.
 - Light, dark, and system appearance; configurable page-turning direction and screen wake behavior.
 - No account, advertisements, analytics, backend, or runtime downloads.
@@ -33,7 +34,9 @@ The installable preview appears in the ignored artifacts directory. It supports 
 
 ## Content
 
-The original JPEG scans are retained in quran_pages. The runtime packages one optimized WebP per page, about 151 MiB in total. The content manifest records original and packaged SHA-256 hashes, image dimensions, and scan numbering. Regenerate assets with `node scripts/prepare-content.mjs`; validate them with `npm run content:verify`.
+The original JPEG scans are retained in quran_pages. Original view packages one optimized WebP per page, about 151 MiB in total. The scan manifest records original and packaged SHA-256 hashes, image dimensions, and scan numbering. Regenerate scans with `node scripts/prepare-content.mjs`; validate both representations with `npm run content:verify`.
+
+Adaptive view uses the edition's positioned glyph outlines and colours. It wraps source groups at larger sizes without OCR or substituting another riwayah. Glyph pages are bundled as separate assets and loaded through a bounded cache. This is a glyph representation, with no verified Arabic Unicode transcription or verse text search. See [the edition data format](docs/EDITION-DATA.md).
 
 The scans identify Khalaf 'an Hamzah and include attribution to Islamweb (islamweb.net). Their original filenames identify Noor Book as the download source. Automated checks verify page integrity and ordering; they do not certify the text or recitation markings.
 
@@ -44,7 +47,8 @@ Search operates on chapter metadata. The reader does not include verse text sear
 - src/screens: index, reader, saved pages, and preferences.
 - src/model.ts: validated reading state, search normalization, and ordered persistence writes.
 - src/store.tsx: local state, lifecycle persistence, and appearance.
-- src/data: chapter index, content manifest, and generated asset references.
+- src/reading: glyph rendering, RTL layout, validation and bounded page loading.
+- src/data: chapter index, content manifests, and generated asset references.
 - assets/pages: packaged offline pages.
 - scripts: content, branding, verification, and Android builds.
 

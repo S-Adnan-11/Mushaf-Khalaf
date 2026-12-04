@@ -38,6 +38,17 @@ test('malformed records do not become navigation targets or duplicate bookmarks'
   assert.equal(reducer(state, { type: 'read', page: -1, at: '' }), state);
 });
 
+test('existing saved places migrate to reading-view preferences without changing bookmarks', () => {
+  const old = { version: 1, lastPage: 192, bookmarks: [{ page: 604, label: 'Saved', createdAt: '2026-12-02T10:00:00Z' }], settings: { appearance: 'dark', rightToLeft: false } };
+  const restored = decodeState(JSON.stringify(old));
+  assert.equal(restored.lastPage, 192); assert.equal(restored.bookmarks[0]?.label, 'Saved');
+  assert.equal(restored.settings.readingView, 'adaptive'); assert.equal(restored.settings.readingSize, 32);
+  assert.equal(restored.settings.appearance, 'dark'); assert.equal(restored.settings.rightToLeft, false);
+  const original = reducer(restored, { type: 'settings', settings: { readingView: 'original', readingSize: 44 } });
+  assert.deepEqual(decodeState(JSON.stringify(original)), original);
+  assert.equal(decodeState(JSON.stringify({ ...old, settings: { readingSize: 10000 } })).settings.readingSize, 56);
+});
+
 test('fast navigation writes in order and recovers after a failed storage write', async () => {
   const pages: number[] = [];
   let release: () => void = () => {};

@@ -42,6 +42,8 @@ yarn-error.*
 app-example
 
 # Build caches and generated outputs
+__pycache__/
+*.py[cod]
 .local/
 artifacts/
 android/
