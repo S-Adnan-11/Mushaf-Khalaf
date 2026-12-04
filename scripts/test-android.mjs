@@ -111,7 +111,18 @@ try {
   await tap('Enter focus mode');
   assert.equal((await waitFor(/^Typeset Mushaf, page 604\./)).bounds, quietBounds, 'Fullscreen restores the complete page viewport');
   assert.ok(!matching(await nodes(), 'Close reader') && !matching(await nodes(), 'Next page'), 'Fullscreen contains only the reading surface');
-  await screenshot('04-focus'); await controls();
+  await screenshot('04-focus');
+  const cutoutOverlay = 'com.android.internal.display.cutout.emulation.tall';
+  if (shell('cmd', 'overlay', 'list').includes(`[ ] ${cutoutOverlay}`)) {
+    try {
+      shell('cmd', 'overlay', 'enable', '--user', '0', cutoutOverlay); await pause(1200);
+      const withCutout = await waitFor(/^Typeset Mushaf, page 604\./);
+      assert.ok(withCutout.bounds.match(/\d+/g).map(Number)[1] > quietBounds.match(/\d+/g).map(Number)[1], 'Fullscreen keeps reading below the display cutout');
+      assert.ok(!matching(await nodes(), 'Close reader'), 'The cutout inset does not restore reader bars');
+      await screenshot('04-focus-cutout'); pass('Fullscreen display-cutout safe area');
+    } finally { shell('cmd', 'overlay', 'disable', '--user', '0', cutoutOverlay); await pause(1200); }
+  } else console.log('SKIP display-cutout fixture is unavailable or already enabled');
+  await controls();
   pass('Page-only fullscreen, normal controls, accessible zoom and fullscreen transitions');
   await tap('Previous page');
   const page603 = await waitFor(/^Typeset Mushaf, page 603\./);

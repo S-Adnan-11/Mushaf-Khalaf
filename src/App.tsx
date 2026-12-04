@@ -72,7 +72,7 @@ function AppContent() {
   if ((!loaded && !fontError) || !ready) return <SafeAreaView style={{ flex: 1, backgroundColor: theme.bg, alignItems: 'center', justifyContent: 'center', padding: 30, gap: 20 }}><StatusBar style={theme.dark ? 'light' : 'dark'} />{issue ? <><Txt>{issue}</Txt><Button label="Retry opening saved reading" onPress={retry} /></> : <ActivityIndicator color={theme.accent} accessibilityLabel="Opening Mushaf" />}</SafeAreaView>;
   const tabs: { key: Tab; label: string; icon: IconName }[] = [{ key: 'mushaf', label: 'Mushaf', icon: 'book' }, { key: 'saved', label: 'Saved', icon: 'bookmark' }, { key: 'settings', label: 'Settings', icon: 'settings' }];
   const fullscreen = page !== null && focus;
-  return <SafeAreaView edges={fullscreen ? ['left', 'right'] : ['top', 'left', 'right']} style={{ flex: 1, backgroundColor: page === null ? theme.bg : fullscreen ? READING_PAPER : theme.readingBar }}>
+  return <SafeAreaView edges={['top', 'left', 'right']} style={{ flex: 1, backgroundColor: page === null ? theme.bg : fullscreen ? READING_PAPER : theme.readingBar }}>
     <StatusBar hidden={fullscreen && !jumping} style={theme.dark ? 'light' : 'dark'} /><NavigationBar hidden={fullscreen && !jumping} style={theme.dark ? 'light' : 'dark'} />
     {!!issue && <Pressable accessibilityRole="button" accessibilityLabel={issue} onPress={retry} style={{ padding: 12, backgroundColor: theme.soft }}><Txt accessibilityLiveRegion="polite" style={{ fontSize: 12, textAlign: 'center' }}>{issue}</Txt></Pressable>}
     <View style={{ flex: 1, width: '100%', maxWidth: page === null ? 760 : undefined, alignSelf: 'center' }}>
