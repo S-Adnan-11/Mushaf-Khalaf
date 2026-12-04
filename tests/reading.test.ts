@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { clampPage, createWriter, decodeState, initialState, isPage, normalizeSearch, parsePageInput, reducer } from '../src/model.ts';
 
-test('reader accepts only real scan pages and clamps navigation safely', () => {
+test('reader accepts only real pages and clamps navigation safely', () => {
   for (const invalid of [-1, 0, 605, 1.5, NaN, Infinity, '2', null]) assert.equal(isPage(invalid), false);
   assert.equal(isPage(1), true); assert.equal(isPage(604), true);
   assert.equal(clampPage(605), 604); assert.equal(clampPage(-20), 1); assert.equal(clampPage(NaN), 1);
@@ -44,10 +44,12 @@ test('existing saved places migrate to reading-view preferences without changing
   assert.equal(restored.lastPage, 192); assert.equal(restored.bookmarks[0]?.label, 'Saved');
   assert.equal(restored.settings.readingView, 'mushaf'); assert.equal(restored.settings.readingSize, 32);
   assert.equal(restored.settings.appearance, 'dark'); assert.equal(restored.settings.rightToLeft, false);
-  const original = reducer(restored, { type: 'settings', settings: { readingView: 'original', readingSize: 44 } });
-  assert.deepEqual(decodeState(JSON.stringify(original)), original);
+  const original = decodeState(JSON.stringify({ ...old, settings: { ...old.settings, readingView: 'original', readingSize: 44 } }));
+  assert.equal(original.settings.readingView, 'mushaf');
+  assert.equal(original.settings.readingSize, 44);
+  assert.deepEqual(original.bookmarks, restored.bookmarks);
   assert.equal(decodeState(JSON.stringify({ ...old, settings: { readingSize: 10000 } })).settings.readingSize, 56);
-  for (const readingView of ['adaptive', 'original', 'mushaf'] as const) {
+  for (const readingView of ['adaptive', 'mushaf'] as const) {
     const saved = reducer(restored, { type: 'settings', settings: { readingView, readingSize: 40 } });
     assert.deepEqual(decodeState(JSON.stringify(saved)), saved);
   }

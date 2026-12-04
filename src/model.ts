@@ -5,7 +5,7 @@ export type Appearance = 'system' | 'light' | 'dark';
 export type Bookmark = { page: number; label: string; createdAt: string };
 export type Settings = {
   appearance: Appearance; keepAwake: boolean; haptics: boolean; rightToLeft: boolean;
-  readingView: 'mushaf' | 'adaptive' | 'original'; readingSize: number;
+  readingView: 'mushaf' | 'adaptive'; readingSize: number;
 };
 export type ReadingState = {
   version: 1;
@@ -56,7 +56,7 @@ export function decodeState(raw: string | null): ReadingState {
       keepAwake: typeof settings.keepAwake === 'boolean' ? settings.keepAwake : true,
       haptics: typeof settings.haptics === 'boolean' ? settings.haptics : true,
       rightToLeft: typeof settings.rightToLeft === 'boolean' ? settings.rightToLeft : true,
-      readingView: settings.readingView === 'original' || settings.readingView === 'adaptive' ? settings.readingView : 'mushaf',
+      readingView: settings.readingView === 'adaptive' ? 'adaptive' : 'mushaf',
       readingSize: typeof settings.readingSize === 'number' && Number.isFinite(settings.readingSize)
         ? Math.max(MIN_READING_SIZE, Math.min(MAX_READING_SIZE, settings.readingSize)) : DEFAULT_READING_SIZE,
     },

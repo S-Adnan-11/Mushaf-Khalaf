@@ -3,7 +3,8 @@ import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { validatePage } from '../src/reading/validate.ts';
 import { layoutPage } from '../src/reading/layout.ts';
-import { layoutMushafPage, MUSHAF_ASPECT } from '../src/reading/mushafLayout.ts';
+import { layoutViewportPage } from '../src/reading/pageLayout.ts';
+import { glyphSvg } from '../src/reading/svg.ts';
 
 const root = new URL('../assets/edition/', import.meta.url);
 const read = file => fs.readFile(new URL(file, root));
@@ -43,18 +44,18 @@ for (const [i, entry] of manifest.pages.entries()) {
     assert.ok(row.baseline + item.word.b * item.scale <= row.height);
   }
   glyphs += count;
-  for (const width of [288, 360, 760]) {
-    const height = width / MUSHAF_ASPECT;
-    const printed = layoutMushafPage(page, width, height);
-    assert.equal(printed.length, page.lines.length, `Printed line count on page ${page.page}`);
-    for (const [index, row] of printed.entries()) {
-      assert.deepEqual(row.words.map(item => item.word), page.lines[index].words);
-      for (const item of row.words) {
-        assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= width + .001);
-        assert.ok(row.baseline + item.word.t * item.scale >= -.001);
-        assert.ok(row.baseline + item.word.b * item.scale <= height + .001);
-      }
+  for (const [width, height] of [[288, 520], [360, 720], [760, 1080], [320, 240]]) {
+    const composed = layoutViewportPage(page, width, height, `${manifest.metadataFontSha256.slice(0, 16)}-`);
+    assert.deepEqual(composed.flatMap(row => row.words.map(item => item.word)), page.lines.flatMap(line => line.words));
+    for (const row of composed) for (const item of row.words) {
+      assert.ok(item.x >= -.001 && item.x + item.word.w * item.scale <= width + .001, `Page ${page.page} horizontal bounds`);
+      assert.ok(row.baseline + item.word.t * item.scale >= -.001 && row.baseline + item.word.b * item.scale <= height + .001, `Page ${page.page} vertical bounds`);
+    }
+    if (width === 360) {
+      const svg = glyphSvg(composed, dictionary, width, height);
+      assert.deepEqual([...svg.matchAll(/<use xlink:href="#g([^"]+)" fill="([^"]+)"/g)].map(match => [match[1], match[2]]),
+        page.lines.flatMap(line => line.words.flatMap(word => word.g.map(g => [g[0], g[4]]))));
     }
   }
 }
-console.log(`Verified 604 glyph pages, ${glyphs} placements, hashes, large-text wrapping and traditional phone/tablet layouts.`);
+console.log(`Verified 604 glyph pages, ${glyphs} placements, hashes, native SVG sequence/colours and phone/tablet layouts.`);

@@ -37,6 +37,8 @@ App.js
 SurahMap.json
 imageMap.js
 generateImageMap.js
-android
-ios
+/android
+/ios
+modules/**/android/build
+modules/**/android/.gradle
 tests

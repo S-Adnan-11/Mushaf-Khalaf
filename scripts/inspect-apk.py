@@ -17,13 +17,13 @@ with apk.open('rb') as raw, zipfile.ZipFile(apk) as archive:
     entries = archive.infolist()
     pages = [expected_pages[digest] for entry in entries if entry.filename.endswith('.webp')
              if (digest := hashlib.sha256(archive.read(entry)).hexdigest()) in expected_pages]
-    assert len(pages) == 604, f'Expected 604 offline pages, got {len(pages)}'
-    assert sorted(pages) == list(range(1, 605)), 'Offline page set is incomplete or duplicated'
+    assert not pages, f'Source reference scans must not be packaged: {len(pages)}'
     assert not any(entry.filename.endswith('.jpg') for entry in entries), 'Duplicate original JPEGs bundled'
     glyph_pages = [expected_glyph_pages[digest] for entry in entries if entry.filename.endswith('.qpg')
                    if (digest := hashlib.sha256(archive.read(entry)).hexdigest()) in expected_glyph_pages]
     assert sorted(glyph_pages) == list(range(1, 605)), 'Offline glyph pages are incomplete or duplicated'
     assert archive.getinfo('assets/index.android.bundle').file_size > 100_000, 'Missing standalone JS bundle'
+    assert any(b'KhalafGlyphRenderer' in archive.read(entry) for entry in entries if entry.filename.endswith('.dex')), 'Missing native glyph renderer'
     assert sum(entry.filename.endswith('.ttf') for entry in entries) == 5, 'Expected five bundled interface fonts'
     for entry in entries:
         if not entry.filename.endswith('.so'):

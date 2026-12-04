@@ -2,8 +2,8 @@
 
 An offline Qur'an reader for Khalaf 'an Hamzah, built for Android and iOS with Expo and React Native.
 
-- Traditional Mushaf pages with crisp lettering, the edition's printed line breaks and original recitation markings.
-- Large-text reading with adjustable, reflowable lettering; all 604 original scans remain available for reference.
+- Full Mushaf pages composed for the reading screen, with the original Khalaf lettering and recitation markings.
+- Large-text reading with adjustable, reflowable lettering inside the same 604 page boundaries.
 - Arabic and English surah index; search names, meanings, or chapter numbers.
 - Continuous page navigation, adjustable reading size, page pinch/pan and focus mode.
 - Automatic reading-place restore and saved pages with personal labels.
@@ -34,9 +34,9 @@ The installable preview appears in the ignored artifacts directory. It supports 
 
 ## Content
 
-The original JPEG scans are retained in quran_pages. Original view packages one optimized WebP per page, about 151 MiB in total. The scan manifest records original and packaged SHA-256 hashes, image dimensions, and scan numbering. Regenerate scans with `node scripts/prepare-content.mjs`; validate both representations with `npm run content:verify`.
+The original JPEG scans and optimized WebPs are retained as source references and excluded from the application package. The scan manifest records SHA-256 hashes, image dimensions and numbering. Regenerate reference WebPs with `node scripts/prepare-content.mjs`; validate the source and glyph representations with `npm run content:verify`.
 
-Adaptive view uses the edition's positioned glyph outlines and colours. It wraps source groups at larger sizes without OCR or substituting another riwayah. Glyph pages are bundled as separate assets and loaded through a bounded cache. This is a glyph representation, with no verified Arabic Unicode transcription or verse text search. See [the edition data format](docs/EDITION-DATA.md).
+Both reading views use the edition's positioned glyph outlines and colours without OCR or substituting another riwayah. Glyph pages are bundled separately and loaded through a bounded cache. The page reader keeps its immediate neighbours ready and animates the prepared surfaces on the UI thread. This is a glyph representation, with no verified Arabic Unicode transcription or verse text search. See [the edition data format](docs/EDITION-DATA.md).
 
 The scans identify Khalaf 'an Hamzah and include attribution to Islamweb (islamweb.net). Their original filenames identify Noor Book as the download source. Automated checks verify page integrity and ordering; they do not certify the text or recitation markings.
 
@@ -49,7 +49,9 @@ Search operates on chapter metadata. The reader does not include verse text sear
 - src/store.tsx: local state, lifecycle persistence, and appearance.
 - src/reading: glyph rendering, RTL layout, validation and bounded page loading.
 - src/data: chapter index, content manifests, and generated asset references.
-- assets/pages: packaged offline pages.
+- assets/edition: packaged offline glyph outlines, page placements and integrity manifest.
+- assets/pages: reference WebPs for source verification, excluded from the runtime import graph.
+- modules/khalaf-glyph-renderer: Android background rendering of antialiased reading surfaces.
 - scripts: content, branding, verification, and Android builds.
 
 [Privacy policy](docs/PRIVACY.md) · [Build instructions](docs/BUILDING.md)
